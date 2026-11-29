@@ -7,22 +7,202 @@
       "tytul": "24 XII każdego roku",
       "title": "24 XII każdego roku",
       "autorzy_i_informacje": [
-        "muz. Zbigniew Prainert",
-        "sł.",
-        "wyk."
+        "muz. Zbigniew Preisner",
+        "sł. Szymon Mucha",
+        "wyk. Beata Rybotycka"
       ],
-      "tekst": "A cóż z tą Dzieciną będziemy czynili\nPastuszkowie mili, że się nam kwili?",
-      "lyrics": "A cóż z tą Dzieciną będziemy czynili\nPastuszkowie mili, że się nam kwili?",
+      "tekst": "A nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nDaj nam wiarę, że to ma sens.\nŻe nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są - dobrze im jest,\nBo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć,\nI tym razem będą żyć wiecznie.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.\nA nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie .\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.",
+      "lyrics": "A nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nDaj nam wiarę, że to ma sens.\nŻe nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są - dobrze im jest,\nBo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć,\nI tym razem będą żyć wiecznie.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.\nA nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie .\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.",
       "wersy": [
         {
           "typ": "zwrotka",
-          "tekst": "A cóż z tą Dzieciną będziemy czynili",
+          "tekst": "A nadzieja znów wstąpi w nas.",
           "styl_zrodlowy": "Zwrotka1",
           "odstep_przed": false
         },
         {
           "typ": "zwrotka",
-          "tekst": "Pastuszkowie mili, że się nam kwili?",
+          "tekst": "Nieobecnych pojawią się cienie.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Uwierzymy kolejny raz,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W jeszcze jedno Boże Narodzenie.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I choć przygasł świąteczny gwar,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Bo zabrakło znów czyjegoś głosu,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Przyjdź tu do nas i z nami trwaj,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Wbrew tak zwanej ironii losu.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Daj nam wiarę, że to ma sens.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Że nie trzeba żałować przyjaciół.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Że gdziekolwiek są - dobrze im jest,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Bo są z nami choć w innej postaci.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I przekonaj, że tak ma być,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Że po głosach tych wciąż drży powietrze.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Że odeszli po to by żyć,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I tym razem będą żyć wiecznie.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Przyjdź na świat, by wyrównać rachunki strat,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Żeby zająć wśród nas puste miejsce przy stole.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Jeszcze raz pozwól cieszyć się dzieckiem w nas,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I zapomnieć, że są puste miejsca przy stole.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "A nadzieja znów wstąpi w nas.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nieobecnych pojawią się cienie.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Uwierzymy kolejny raz,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W jeszcze jedno Boże Narodzenie .",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I choć przygasł świąteczny gwar,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Bo zabrakło znów czyjegoś głosu,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Przyjdź tu do nas i z nami trwaj,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Wbrew tak zwanej ironii losu.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Przyjdź na świat, by wyrównać rachunki strat,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Żeby zająć wśród nas puste miejsce przy stole.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Jeszcze raz pozwól cieszyć się dzieckiem w nas,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I zapomnieć, że są puste miejsca przy stole.",
           "styl_zrodlowy": "Zwrotka1",
           "odstep_przed": false
         }
@@ -1702,29 +1882,227 @@
       "tytul": "Całą noc padał śnieg",
       "title": "Całą noc padał śnieg",
       "autorzy_i_informacje": [
-        "sł.",
-        "muz.",
-        "wyk."
+        "sł. Marian Hemar",
+        "muz. Zbigniew Preisner",
+        "wyk. Beata Rybotycka (1999)"
       ],
-      "tekst": "Bracie, patrzcie jeno,\njak niebo goreje!\nw szopie przy Betlejem, przy Betlejem.",
-      "lyrics": "Bracie, patrzcie jeno,\njak niebo goreje!\nw szopie przy Betlejem, przy Betlejem.",
+      "tekst": "Całą noc padał śnieg\nCichy, cichy, cichuteńki\nPrzyszedł świt, a tu świat\nCały biały, bielusieńki\nJakby ktoś świata skroń\nGładził chłodem białej ręki\nI powiedział szeptem doń:\nNic się nie bój, mój maleńki.\nNiech cię głowa już nie boli\nNiech cię smutna myśl nie trapi\nBo od dziś, bo od dziś\nPokój ludziom dobrej woli.\nOtwórz oczy, znów się zbudź\nZ mroku czarnej melancholii\nI ptaszęcym głosem nuć:\nPokój ludziom dobrej woli!\nW słońcu patrz skrzy się śnieg,\nSzron na drzewach jak koronki.\nSpoza gór, spoza rzek,\nSpoza łąki i rozłąki\nSpoza leśnych, srebrnych cisz,\nJakby dzwony, skądś dzwoniły\nI mówiły światu: słysz!\nNic się nie bój świecie miły!\nNiech cię głowa już nie boli\nWszystkim żalom połóż kres,\nDosyć trosk i dosyć łez\nPokój ludziom dobrej woli!\nNową drogę zacznij stąd,\nJuż za tobą dni niedoli!\nDzisiaj w dzień wesołych świąt:\nPokój ludziom dobrej woli!\nTak po cichu i powoli\nBiałym śniegiem nuci mu,\nChoćby dziś w tym jednym dniu:\nPokój ludziom dobrej woli!",
+      "lyrics": "Całą noc padał śnieg\nCichy, cichy, cichuteńki\nPrzyszedł świt, a tu świat\nCały biały, bielusieńki\nJakby ktoś świata skroń\nGładził chłodem białej ręki\nI powiedział szeptem doń:\nNic się nie bój, mój maleńki.\nNiech cię głowa już nie boli\nNiech cię smutna myśl nie trapi\nBo od dziś, bo od dziś\nPokój ludziom dobrej woli.\nOtwórz oczy, znów się zbudź\nZ mroku czarnej melancholii\nI ptaszęcym głosem nuć:\nPokój ludziom dobrej woli!\nW słońcu patrz skrzy się śnieg,\nSzron na drzewach jak koronki.\nSpoza gór, spoza rzek,\nSpoza łąki i rozłąki\nSpoza leśnych, srebrnych cisz,\nJakby dzwony, skądś dzwoniły\nI mówiły światu: słysz!\nNic się nie bój świecie miły!\nNiech cię głowa już nie boli\nWszystkim żalom połóż kres,\nDosyć trosk i dosyć łez\nPokój ludziom dobrej woli!\nNową drogę zacznij stąd,\nJuż za tobą dni niedoli!\nDzisiaj w dzień wesołych świąt:\nPokój ludziom dobrej woli!\nTak po cichu i powoli\nBiałym śniegiem nuci mu,\nChoćby dziś w tym jednym dniu:\nPokój ludziom dobrej woli!",
       "wersy": [
         {
           "typ": "zwrotka",
-          "tekst": "Bracie, patrzcie jeno,",
+          "tekst": "Całą noc padał śnieg",
           "styl_zrodlowy": "Zwrotka1",
           "odstep_przed": false
         },
         {
           "typ": "zwrotka",
-          "tekst": "jak niebo goreje!",
+          "tekst": "Cichy, cichy, cichuteńki",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Przyszedł świt, a tu świat",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Cały biały, bielusieńki",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Jakby ktoś świata skroń",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Gładził chłodem białej ręki",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I powiedział szeptem doń:",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nic się nie bój, mój maleńki.",
           "styl_zrodlowy": "Zwrotka1",
           "odstep_przed": false
         },
         {
           "typ": "refren",
-          "tekst": "w szopie przy Betlejem, przy Betlejem.",
+          "tekst": "Niech cię głowa już nie boli",
           "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Niech cię smutna myśl nie trapi",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Bo od dziś, bo od dziś",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Pokój ludziom dobrej woli.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Otwórz oczy, znów się zbudź",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Z mroku czarnej melancholii",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "I ptaszęcym głosem nuć:",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Pokój ludziom dobrej woli!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W słońcu patrz skrzy się śnieg,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Szron na drzewach jak koronki.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Spoza gór, spoza rzek,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Spoza łąki i rozłąki",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Spoza leśnych, srebrnych cisz,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Jakby dzwony, skądś dzwoniły",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I mówiły światu: słysz!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nic się nie bój świecie miły!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Niech cię głowa już nie boli",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Wszystkim żalom połóż kres,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Dosyć trosk i dosyć łez",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Pokój ludziom dobrej woli!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Nową drogę zacznij stąd,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Już za tobą dni niedoli!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Dzisiaj w dzień wesołych świąt:",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Pokój ludziom dobrej woli!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Tak po cichu i powoli",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Białym śniegiem nuci mu,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Choćby dziś w tym jednym dniu:",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Pokój ludziom dobrej woli!",
+          "styl_zrodlowy": "Zwrotka1",
           "odstep_przed": false
         }
       ],
@@ -2595,23 +2973,143 @@
       "tytul": "Dalej, dalej pędzą sanie",
       "title": "Dalej, dalej pędzą sanie",
       "autorzy_i_informacje": [
-        "sł.",
+        "sł. Jadwiga Has",
         "muz. Seweryn Krajewski",
-        "wyk. Czerwone Gitary"
+        "wyk. Czerwone Gitary (1976)"
       ],
-      "tekst": "Dzisiaj w Betlejem, dzisiaj w Betlejem\nwesoła nowina.",
-      "lyrics": "Dzisiaj w Betlejem, dzisiaj w Betlejem\nwesoła nowina.",
+      "tekst": "Nadchodzi już Pasterki czas,\nWięc konie zaprzęgajmy - na nas czas!\nIlu nas tu zebranych znów!\nSaniami pojedziemy wraz.\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nPochodni blask, dzwoneczków brzęk,\nGwiazdami z nieba sypie, sypie śnieg.\nA wkoło krąg przyjaznych rąk.\nZ daleka słychać kolęd śpiew.\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nŚpiewamy wam, gdy ktoś jest sam –\nPo niego zajedziemy w kilka sań.\nWięc wyjdź za próg na jedną z dróg,\nZa chwilę już będziemy tam!\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!",
+      "lyrics": "Nadchodzi już Pasterki czas,\nWięc konie zaprzęgajmy - na nas czas!\nIlu nas tu zebranych znów!\nSaniami pojedziemy wraz.\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nPochodni blask, dzwoneczków brzęk,\nGwiazdami z nieba sypie, sypie śnieg.\nA wkoło krąg przyjaznych rąk.\nZ daleka słychać kolęd śpiew.\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nŚpiewamy wam, gdy ktoś jest sam –\nPo niego zajedziemy w kilka sań.\nWięc wyjdź za próg na jedną z dróg,\nZa chwilę już będziemy tam!\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!",
       "wersy": [
         {
           "typ": "zwrotka",
-          "tekst": "Dzisiaj w Betlejem, dzisiaj w Betlejem",
+          "tekst": "Nadchodzi już Pasterki czas,",
           "styl_zrodlowy": "Zwrotka1",
           "odstep_przed": false
         },
         {
           "typ": "zwrotka",
-          "tekst": "wesoła nowina.",
+          "tekst": "Więc konie zaprzęgajmy - na nas czas!",
           "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Ilu nas tu zebranych znów!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Saniami pojedziemy wraz.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Dalej, dalej pędzą sanie.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Pędzą, pędzą w dal. Bis",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolęda, kolęda!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Pochodni blask, dzwoneczków brzęk,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Gwiazdami z nieba sypie, sypie śnieg.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "A wkoło krąg przyjaznych rąk.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Z daleka słychać kolęd śpiew.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Dalej, dalej pędzą sanie.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Pędzą, pędzą w dal. Bis",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolęda, kolęda!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Śpiewamy wam, gdy ktoś jest sam –",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Po niego zajedziemy w kilka sań.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Więc wyjdź za próg na jedną z dróg,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Za chwilę już będziemy tam!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Dalej, dalej pędzą sanie.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Pędzą, pędzą w dal. Bis",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolęda, kolęda!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolęda, kolęda!",
+          "styl_zrodlowy": "Refren",
           "odstep_przed": false
         }
       ],
@@ -7668,8 +8166,8 @@
     {
       "id": "ss-001",
       "title": "24 XII każdego roku",
-      "author": "muz. Zbigniew Prainert | sł. | wyk.",
-      "lyrics": "A cóż z tą Dzieciną będziemy czynili\nPastuszkowie mili, że się nam kwili?"
+      "author": "muz. Zbigniew Preisner | sł. Szymon Mucha | wyk. Beata Rybotycka",
+      "lyrics": "A nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nDaj nam wiarę, że to ma sens.\nŻe nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są - dobrze im jest,\nBo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć,\nI tym razem będą żyć wiecznie.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.\nA nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie .\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole."
     },
     {
       "id": "ss-002",
@@ -7710,8 +8208,8 @@
     {
       "id": "ss-008",
       "title": "Całą noc padał śnieg",
-      "author": "sł. | muz. | wyk.",
-      "lyrics": "Bracie, patrzcie jeno,\njak niebo goreje!\nw szopie przy Betlejem, przy Betlejem."
+      "author": "sł. Marian Hemar | muz. Zbigniew Preisner | wyk. Beata Rybotycka (1999)",
+      "lyrics": "Całą noc padał śnieg\nCichy, cichy, cichuteńki\nPrzyszedł świt, a tu świat\nCały biały, bielusieńki\nJakby ktoś świata skroń\nGładził chłodem białej ręki\nI powiedział szeptem doń:\nNic się nie bój, mój maleńki.\nNiech cię głowa już nie boli\nNiech cię smutna myśl nie trapi\nBo od dziś, bo od dziś\nPokój ludziom dobrej woli.\nOtwórz oczy, znów się zbudź\nZ mroku czarnej melancholii\nI ptaszęcym głosem nuć:\nPokój ludziom dobrej woli!\nW słońcu patrz skrzy się śnieg,\nSzron na drzewach jak koronki.\nSpoza gór, spoza rzek,\nSpoza łąki i rozłąki\nSpoza leśnych, srebrnych cisz,\nJakby dzwony, skądś dzwoniły\nI mówiły światu: słysz!\nNic się nie bój świecie miły!\nNiech cię głowa już nie boli\nWszystkim żalom połóż kres,\nDosyć trosk i dosyć łez\nPokój ludziom dobrej woli!\nNową drogę zacznij stąd,\nJuż za tobą dni niedoli!\nDzisiaj w dzień wesołych świąt:\nPokój ludziom dobrej woli!\nTak po cichu i powoli\nBiałym śniegiem nuci mu,\nChoćby dziś w tym jednym dniu:\nPokój ludziom dobrej woli!"
     },
     {
       "id": "ss-009",
@@ -7740,8 +8238,8 @@
     {
       "id": "ss-013",
       "title": "Dalej, dalej pędzą sanie",
-      "author": "sł. | muz. Seweryn Krajewski | wyk. Czerwone Gitary",
-      "lyrics": "Dzisiaj w Betlejem, dzisiaj w Betlejem\nwesoła nowina."
+      "author": "sł. Jadwiga Has | muz. Seweryn Krajewski | wyk. Czerwone Gitary (1976)",
+      "lyrics": "Nadchodzi już Pasterki czas,\nWięc konie zaprzęgajmy - na nas czas!\nIlu nas tu zebranych znów!\nSaniami pojedziemy wraz.\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nPochodni blask, dzwoneczków brzęk,\nGwiazdami z nieba sypie, sypie śnieg.\nA wkoło krąg przyjaznych rąk.\nZ daleka słychać kolęd śpiew.\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nŚpiewamy wam, gdy ktoś jest sam –\nPo niego zajedziemy w kilka sań.\nWięc wyjdź za próg na jedną z dróg,\nZa chwilę już będziemy tam!\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!"
     },
     {
       "id": "ss-014",
