@@ -3799,7 +3799,8 @@
       "title": "Gdy śliczna Panna",
       "autorzy_i_informacje": [
         "sł. XVIII w.",
-        "muz. XVII w"
+        "muz. XVII w",
+        "wyk. Magdalena Kupińska"
       ],
       "tekst": "Gdy śliczna Panna Syna kołysała,\nwielkim weselem tak jemu śpiewała:\nLili, lili laj, moje Dzieciąteczko,\nLili, lili laj, śliczne Paniąteczko.\nWszystko stworzenie, śpiewaj Panu swemu,\nPomóż radości wielkiej sercu memu.\nLi li li li laj, wielki królewicu,\nLi li li li laj, niebieski dziedzicu!\nSypcie się z nieba, śliczni aniołowie,\nŚpiewajcie Panu, niebiescy duchowie:\nLi li li li laj, mój wonny kwiateczku,\nLi li li li laj, w ubogim żłobeczku.",
       "lyrics": "Gdy śliczna Panna Syna kołysała,\nwielkim weselem tak jemu śpiewała:\nLili, lili laj, moje Dzieciąteczko,\nLili, lili laj, śliczne Paniąteczko.\nWszystko stworzenie, śpiewaj Panu swemu,\nPomóż radości wielkiej sercu memu.\nLi li li li laj, wielki królewicu,\nLi li li li laj, niebieski dziedzicu!\nSypcie się z nieba, śliczni aniołowie,\nŚpiewajcie Panu, niebiescy duchowie:\nLi li li li laj, mój wonny kwiateczku,\nLi li li li laj, w ubogim żłobeczku.",
@@ -3876,7 +3877,8 @@
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         }
-      ]
+      ],
+      "mp3": "gdy-sliczna-panna.mp3"
     },
     {
       "id": "ss-017",
@@ -3884,10 +3886,11 @@
       "title": "Gdy ziemię cichym snem",
       "autorzy_i_informacje": [
         "sł. ks. Hieronim Chamski",
-        "muz. austriacka"
+        "muz. austriacka",
+        "wyk. Chór „Milenium”"
       ],
-      "tekst": "Gdy ziemię cichym snem okryła noc\nokazał nam Bóg dobroć swą i moc.\nPrzychodzi Boży Syn i stał się cud,\nŚwiat poznał, że zbawiony ludzki ród.\nKłaniamy się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nW stajence Dziecię śpi, to Boży Syn,\nOn życie dał na okup naszych win.\nMaryjo uproś nam, by Syn Twój Bóg\nOddalał od nas wszelki ból i głód.\nKłaniamy się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.",
-      "lyrics": "Gdy ziemię cichym snem okryła noc\nokazał nam Bóg dobroć swą i moc.\nPrzychodzi Boży Syn i stał się cud,\nŚwiat poznał, że zbawiony ludzki ród.\nKłaniamy się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nW stajence Dziecię śpi, to Boży Syn,\nOn życie dał na okup naszych win.\nMaryjo uproś nam, by Syn Twój Bóg\nOddalał od nas wszelki ból i głód.\nKłaniamy się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.",
+      "tekst": "Gdy ziemię cichym snem okryła noc\nokazał nam Bóg dobroć swą i moc.\nPrzychodzi Boży Syn i stał się cud,\nŚwiat poznał, że zbawiony ludzki ród.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy Ci się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.\nW stajence Dziecię śpi, to Boży Syn,\nOn życie dał na okup naszych win.\nMaryjo uproś nam, by Syn Twój Bóg\nOddalał od nas wszelki ból i głód.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy Ci się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.",
+      "lyrics": "Gdy ziemię cichym snem okryła noc\nokazał nam Bóg dobroć swą i moc.\nPrzychodzi Boży Syn i stał się cud,\nŚwiat poznał, że zbawiony ludzki ród.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy Ci się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.\nW stajence Dziecię śpi, to Boży Syn,\nOn życie dał na okup naszych win.\nMaryjo uproś nam, by Syn Twój Bóg\nOddalał od nas wszelki ból i głód.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy Ci się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.",
       "wersy": [
         {
           "typ": "zwrotka",
@@ -3915,25 +3918,25 @@
         },
         {
           "typ": "refren",
-          "tekst": "Kłaniamy się Chryste, Panie nasz,",
+          "tekst": "Venite a doremus Dominum!",
           "styl_zrodlowy": "Refren",
           "odstep_przed": true
         },
         {
           "typ": "refren",
+          "tekst": "Venite a doremus Dominum!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Kłaniamy Ci się Chryste, Panie nasz,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
           "tekst": "Bo pragniesz zbawić nas i cały świat.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Venite a doremus Dominum!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Venite a doremus Dominum!",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -3963,31 +3966,19 @@
         },
         {
           "typ": "refren",
-          "tekst": "Kłaniamy się Chryste, Panie nasz,",
+          "tekst": "Venite a doremus Dominum!",
           "styl_zrodlowy": "Refren",
           "odstep_przed": true
         },
         {
           "typ": "refren",
-          "tekst": "Bo pragniesz zbawić nas i cały świat.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
           "tekst": "Venite a doremus Dominum!",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
         {
           "typ": "refren",
-          "tekst": "Venite a doremus Dominum!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Kłaniamy się Chryste, Panie nasz,",
+          "tekst": "Kłaniamy Ci się Chryste, Panie nasz,",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -3997,7 +3988,8 @@
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         }
-      ]
+      ],
+      "mp3": "gdy-ziemie-cichym-snem.mp3"
     },
     {
       "id": "ss-018",
@@ -4005,10 +3997,11 @@
       "title": "Hej, w dzień narodzenia",
       "autorzy_i_informacje": [
         "sł. XVII w.",
-        "muz. XVIII w."
+        "muz. XVIII w.",
+        "wyk. Amelia Sobczyk"
       ],
-      "tekst": "Hej, w dzień narodzenia Syna Jedynego.\nOjca przedwiecznego, Boga prawdziwego.\nWesoło śpiewajmy,\nchwałę Bogu Dajmy.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nPanna porodziła niebieskie Dzieciątko.\nW żłobie położyła małe Pacholątko.\nPasterze śpiewają,\nna multankach grają.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nSkoro pastuszkowie o tym usłyszeli,\nzaraz do Betlejem czem prędzej bieżeli.\nWitając Dzieciątko,\nmałe Pacholątko.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nKuba nieboraczek nierychło przybieżał.\nŚpieszno bardzo było, wszystkiego odbieżał.\nPanu nie miał co dać,\nkazali mu śpiewać.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nDobył tak wdzięcznego głosu baraniego,\nże się Józef stary przestraszył od niego,\nJuż uciekać myśli,\nale drudzy przyszli.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!",
-      "lyrics": "Hej, w dzień narodzenia Syna Jedynego.\nOjca przedwiecznego, Boga prawdziwego.\nWesoło śpiewajmy,\nchwałę Bogu Dajmy.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nPanna porodziła niebieskie Dzieciątko.\nW żłobie położyła małe Pacholątko.\nPasterze śpiewają,\nna multankach grają.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nSkoro pastuszkowie o tym usłyszeli,\nzaraz do Betlejem czem prędzej bieżeli.\nWitając Dzieciątko,\nmałe Pacholątko.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nKuba nieboraczek nierychło przybieżał.\nŚpieszno bardzo było, wszystkiego odbieżał.\nPanu nie miał co dać,\nkazali mu śpiewać.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nDobył tak wdzięcznego głosu baraniego,\nże się Józef stary przestraszył od niego,\nJuż uciekać myśli,\nale drudzy przyszli.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!",
+      "tekst": "Hej, w dzień narodzenia Syna Jedynego.\nOjca przedwiecznego, Boga prawdziwego.\nWesoło śpiewajmy,\nchwałę Bogu Dajmy.\nHej, kolęda, kolęda! (2x)\nPanna porodziła niebieskie Dzieciątko.\nW żłobie położyła małe Pacholątko.\nPasterze śpiewają,\nna multankach grają.\nHej, kolęda, kolęda! (2x)\nSkoro pastuszkowie o tym usłyszeli,\nzaraz do Betlejem czem prędzej bieżeli.\nWitając Dzieciątko,\nmałe Pacholątko.\nHej, kolęda, kolęda! (2x)\nKuba nieboraczek nierychło przybieżał.\nŚpieszno bardzo było, wszystkiego odbieżał.\nPanu nie miał co dać,\nkazali mu śpiewać.\nHej, kolęda, kolęda! (2x)\nDobył tak wdzięcznego głosu baraniego,\nże się Józef stary przestraszył od niego,\nJuż uciekać myśli,\nale drudzy przyszli.\nHej, kolęda, kolęda! (2x)",
+      "lyrics": "Hej, w dzień narodzenia Syna Jedynego.\nOjca przedwiecznego, Boga prawdziwego.\nWesoło śpiewajmy,\nchwałę Bogu Dajmy.\nHej, kolęda, kolęda! (2x)\nPanna porodziła niebieskie Dzieciątko.\nW żłobie położyła małe Pacholątko.\nPasterze śpiewają,\nna multankach grają.\nHej, kolęda, kolęda! (2x)\nSkoro pastuszkowie o tym usłyszeli,\nzaraz do Betlejem czem prędzej bieżeli.\nWitając Dzieciątko,\nmałe Pacholątko.\nHej, kolęda, kolęda! (2x)\nKuba nieboraczek nierychło przybieżał.\nŚpieszno bardzo było, wszystkiego odbieżał.\nPanu nie miał co dać,\nkazali mu śpiewać.\nHej, kolęda, kolęda! (2x)\nDobył tak wdzięcznego głosu baraniego,\nże się Józef stary przestraszył od niego,\nJuż uciekać myśli,\nale drudzy przyszli.\nHej, kolęda, kolęda! (2x)",
       "wersy": [
         {
           "typ": "zwrotka",
@@ -4036,13 +4029,7 @@
         },
         {
           "typ": "refren",
-          "tekst": "Hej, kolęda, kolęda!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Hej, kolęda, kolęda!",
+          "tekst": "Hej, kolęda, kolęda! (2x)",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -4072,13 +4059,7 @@
         },
         {
           "typ": "refren",
-          "tekst": "Hej, kolęda, kolęda!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Hej, kolęda, kolęda!",
+          "tekst": "Hej, kolęda, kolęda! (2x)",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -4108,13 +4089,7 @@
         },
         {
           "typ": "refren",
-          "tekst": "Hej, kolęda, kolęda!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Hej, kolęda, kolęda!",
+          "tekst": "Hej, kolęda, kolęda! (2x)",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -4144,13 +4119,7 @@
         },
         {
           "typ": "refren",
-          "tekst": "Hej, kolęda, kolęda!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Hej, kolęda, kolęda!",
+          "tekst": "Hej, kolęda, kolęda! (2x)",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -4180,17 +4149,12 @@
         },
         {
           "typ": "refren",
-          "tekst": "Hej, kolęda, kolęda!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Hej, kolęda, kolęda!",
+          "tekst": "Hej, kolęda, kolęda! (2x)",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         }
-      ]
+      ],
+      "mp3": "hej-w-dzien-narodzenia.mp3"
     },
     {
       "id": "ss-019",
@@ -8260,20 +8224,20 @@
     {
       "id": "ss-016",
       "title": "Gdy śliczna Panna",
-      "author": "sł. XVIII w. | muz. XVII w",
+      "author": "sł. XVIII w. | muz. XVII w | wyk. Magdalena Kupińska",
       "lyrics": "Gdy śliczna Panna Syna kołysała,\nwielkim weselem tak jemu śpiewała:\nLili, lili laj, moje Dzieciąteczko,\nLili, lili laj, śliczne Paniąteczko.\nWszystko stworzenie, śpiewaj Panu swemu,\nPomóż radości wielkiej sercu memu.\nLi li li li laj, wielki królewicu,\nLi li li li laj, niebieski dziedzicu!\nSypcie się z nieba, śliczni aniołowie,\nŚpiewajcie Panu, niebiescy duchowie:\nLi li li li laj, mój wonny kwiateczku,\nLi li li li laj, w ubogim żłobeczku."
     },
     {
       "id": "ss-017",
       "title": "Gdy ziemię cichym snem",
-      "author": "sł. ks. Hieronim Chamski | muz. austriacka",
-      "lyrics": "Gdy ziemię cichym snem okryła noc\nokazał nam Bóg dobroć swą i moc.\nPrzychodzi Boży Syn i stał się cud,\nŚwiat poznał, że zbawiony ludzki ród.\nKłaniamy się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nW stajence Dziecię śpi, to Boży Syn,\nOn życie dał na okup naszych win.\nMaryjo uproś nam, by Syn Twój Bóg\nOddalał od nas wszelki ból i głód.\nKłaniamy się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat."
+      "author": "sł. ks. Hieronim Chamski | muz. austriacka | wyk. Chór „Milenium”",
+      "lyrics": "Gdy ziemię cichym snem okryła noc\nokazał nam Bóg dobroć swą i moc.\nPrzychodzi Boży Syn i stał się cud,\nŚwiat poznał, że zbawiony ludzki ród.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy Ci się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.\nW stajence Dziecię śpi, to Boży Syn,\nOn życie dał na okup naszych win.\nMaryjo uproś nam, by Syn Twój Bóg\nOddalał od nas wszelki ból i głód.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy Ci się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat."
     },
     {
       "id": "ss-018",
       "title": "Hej, w dzień narodzenia",
-      "author": "sł. XVII w. | muz. XVIII w.",
-      "lyrics": "Hej, w dzień narodzenia Syna Jedynego.\nOjca przedwiecznego, Boga prawdziwego.\nWesoło śpiewajmy,\nchwałę Bogu Dajmy.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nPanna porodziła niebieskie Dzieciątko.\nW żłobie położyła małe Pacholątko.\nPasterze śpiewają,\nna multankach grają.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nSkoro pastuszkowie o tym usłyszeli,\nzaraz do Betlejem czem prędzej bieżeli.\nWitając Dzieciątko,\nmałe Pacholątko.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nKuba nieboraczek nierychło przybieżał.\nŚpieszno bardzo było, wszystkiego odbieżał.\nPanu nie miał co dać,\nkazali mu śpiewać.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!\nDobył tak wdzięcznego głosu baraniego,\nże się Józef stary przestraszył od niego,\nJuż uciekać myśli,\nale drudzy przyszli.\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!"
+      "author": "sł. XVII w. | muz. XVIII w. | wyk. Amelia Sobczyk",
+      "lyrics": "Hej, w dzień narodzenia Syna Jedynego.\nOjca przedwiecznego, Boga prawdziwego.\nWesoło śpiewajmy,\nchwałę Bogu Dajmy.\nHej, kolęda, kolęda! (2x)\nPanna porodziła niebieskie Dzieciątko.\nW żłobie położyła małe Pacholątko.\nPasterze śpiewają,\nna multankach grają.\nHej, kolęda, kolęda! (2x)\nSkoro pastuszkowie o tym usłyszeli,\nzaraz do Betlejem czem prędzej bieżeli.\nWitając Dzieciątko,\nmałe Pacholątko.\nHej, kolęda, kolęda! (2x)\nKuba nieboraczek nierychło przybieżał.\nŚpieszno bardzo było, wszystkiego odbieżał.\nPanu nie miał co dać,\nkazali mu śpiewać.\nHej, kolęda, kolęda! (2x)\nDobył tak wdzięcznego głosu baraniego,\nże się Józef stary przestraszył od niego,\nJuż uciekać myśli,\nale drudzy przyszli.\nHej, kolęda, kolęda! (2x)"
     },
     {
       "id": "ss-019",
