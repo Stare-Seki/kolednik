@@ -1,5 +1,5 @@
-// Kolędnik 1.0 — plik songs.json: sieć najpierw, kopia offline w razie braku internetu.
-const CACHE='kolednik-pwa-v100-20261127';
+// Kolędnik 1.1 — plik songs.json: sieć najpierw, kopia offline w razie braku internetu.
+const CACHE='kolednik-pwa-v110-20261208';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon.svg','./songs.json'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith("kolednik-pwa-")&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
