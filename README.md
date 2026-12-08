@@ -1,1 +1,1 @@
-Kolędnik v1.0 - pierwsze wydanie
+Kolędnik v1.1 - drugie wydanie
