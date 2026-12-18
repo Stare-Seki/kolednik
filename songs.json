@@ -4,213 +4,6 @@
   "piosenki": [
     {
       "id": "ss-001",
-      "tytul": "24 XII każdego roku",
-      "title": "24 XII każdego roku",
-      "autorzy_i_informacje": [
-        "muz. Zbigniew Preisner",
-        "sł. Szymon Mucha",
-        "wyk. Beata Rybotycka"
-      ],
-      "tekst": "A nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nDaj nam wiarę, że to ma sens.\nŻe nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są - dobrze im jest,\nBo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć,\nI tym razem będą żyć wiecznie.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.\nA nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie .\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.",
-      "lyrics": "A nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nDaj nam wiarę, że to ma sens.\nŻe nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są - dobrze im jest,\nBo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć,\nI tym razem będą żyć wiecznie.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.\nA nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie .\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.",
-      "wersy": [
-        {
-          "typ": "zwrotka",
-          "tekst": "A nadzieja znów wstąpi w nas.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Nieobecnych pojawią się cienie.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Uwierzymy kolejny raz,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "W jeszcze jedno Boże Narodzenie.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "I choć przygasł świąteczny gwar,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Bo zabrakło znów czyjegoś głosu,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Przyjdź tu do nas i z nami trwaj,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Wbrew tak zwanej ironii losu.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Daj nam wiarę, że to ma sens.",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": true
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Że nie trzeba żałować przyjaciół.",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Że gdziekolwiek są - dobrze im jest,",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Bo są z nami choć w innej postaci.",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "I przekonaj, że tak ma być,",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Że po głosach tych wciąż drży powietrze.",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Że odeszli po to by żyć,",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "I tym razem będą żyć wiecznie.",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Przyjdź na świat, by wyrównać rachunki strat,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": true
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Żeby zająć wśród nas puste miejsce przy stole.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Jeszcze raz pozwól cieszyć się dzieckiem w nas,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "I zapomnieć, że są puste miejsca przy stole.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "A nadzieja znów wstąpi w nas.",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": true
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Nieobecnych pojawią się cienie.",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Uwierzymy kolejny raz,",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "W jeszcze jedno Boże Narodzenie .",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "I choć przygasł świąteczny gwar,",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Bo zabrakło znów czyjegoś głosu,",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Przyjdź tu do nas i z nami trwaj,",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Wbrew tak zwanej ironii losu.",
-          "styl_zrodlowy": "Zwrotka2",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Przyjdź na świat, by wyrównać rachunki strat,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": true
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Żeby zająć wśród nas puste miejsce przy stole.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Jeszcze raz pozwól cieszyć się dzieckiem w nas,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "I zapomnieć, że są puste miejsca przy stole.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        }
-      ],
-      "mp3": "24-xii-kazdego-roku.mp3"
-    },
-    {
-      "id": "ss-002",
       "tytul": "A cóż z tą Dzieciną",
       "title": "A cóż z tą Dzieciną",
       "autorzy_i_informacje": [
@@ -465,7 +258,7 @@
       "mp3": "a-coz-z-ta-dziecina.mp3"
     },
     {
-      "id": "ss-003",
+      "id": "ss-002",
       "tytul": "A wczora z wieczora",
       "title": "A wczora z wieczora",
       "autorzy_i_informacje": [
@@ -720,7 +513,7 @@
       "mp3": "a-wczora-z-wieczora.mp3"
     },
     {
-      "id": "ss-004",
+      "id": "ss-003",
       "tytul": "Ach, ubogi w żłobie",
       "title": "Ach, ubogi w żłobie",
       "autorzy_i_informacje": [
@@ -915,7 +708,7 @@
       "mp3": "ach-ubogi-zlobie.mp3"
     },
     {
-      "id": "ss-005",
+      "id": "ss-004",
       "tytul": "Anioł pasterzom mówił",
       "title": "Anioł pasterzom mówił",
       "autorzy_i_informacje": [
@@ -1264,6 +1057,212 @@
         }
       ],
       "mp3": "aniol-pasterzom-mowil.mp3"
+    },
+    {
+      "id": "ss-005",
+      "tytul": "Bóg się rodzi dziś",
+      "title": "Bóg się rodzi dziś",
+      "autorzy_i_informacje": [
+        "muz. Marek Sobczyk",
+        "sł. Marzena Palka",
+        "wyk."
+      ],
+      "tekst": "Wszystko wokół noc spowiła.\nGwiazdy lśnią na niebie.\nCała ludzkość odpoczywa,\nnic nie wiedząc, że:\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWnet otwarły się niebiosa,\nAnioł zszedł na ziemię.\n,hce nowinę nam oznajmić,\nże cud zdarzył się.\nMały Jezus na świat przyszedł\nw stajence w Betlejem.\nMaria tuli Go w ramionach,\nJózef cieszy się.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWszyscy spieszmy do stajenki\nDzieciątko powitać.\nRadość wielką okazujmy,\nBo Pan wśród nas jest.\nBóg prawdziwy z nieba dany\nprzyszedł, by nas zbawić.\nŻyć w miłości nas nauczyć,\nw pył obrócić grzech.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.",
+      "lyrics": "Wszystko wokół noc spowiła.\nGwiazdy lśnią na niebie.\nCała ludzkość odpoczywa,\nnic nie wiedząc, że:\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWnet otwarły się niebiosa,\nAnioł zszedł na ziemię.\n,hce nowinę nam oznajmić,\nże cud zdarzył się.\nMały Jezus na świat przyszedł\nw stajence w Betlejem.\nMaria tuli Go w ramionach,\nJózef cieszy się.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWszyscy spieszmy do stajenki\nDzieciątko powitać.\nRadość wielką okazujmy,\nBo Pan wśród nas jest.\nBóg prawdziwy z nieba dany\nprzyszedł, by nas zbawić.\nŻyć w miłości nas nauczyć,\nw pył obrócić grzech.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Wszystko wokół noc spowiła.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Gwiazdy lśnią na niebie.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Cała ludzkość odpoczywa,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "nic nie wiedząc, że:",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Bóg się rodzi dziś, piękna to nowina.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Bóg się rodzi dziś, maleńka Dziecina.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Bóg się rodzi dziś, przyjdź powitać Go.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Padnij na kolana i oddaj Mu hołd.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Wnet otwarły się niebiosa,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Anioł zszedł na ziemię.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": ",hce nowinę nam oznajmić,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "że cud zdarzył się.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Mały Jezus na świat przyszedł",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "w stajence w Betlejem.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Maria tuli Go w ramionach,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Józef cieszy się.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Bóg się rodzi dziś, piękna to nowina.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Bóg się rodzi dziś, maleńka Dziecina.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Bóg się rodzi dziś, przyjdź powitać Go.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Padnij na kolana i oddaj Mu hołd.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Wszyscy spieszmy do stajenki",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Dzieciątko powitać.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Radość wielką okazujmy,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Bo Pan wśród nas jest.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Bóg prawdziwy z nieba dany",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "przyszedł, by nas zbawić.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Żyć w miłości nas nauczyć,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "w pył obrócić grzech.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Bóg się rodzi dziś, piękna to nowina.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Bóg się rodzi dziś, maleńka Dziecina.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Bóg się rodzi dziś, przyjdź powitać Go.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Padnij na kolana i oddaj Mu hołd.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        }
+      ]
     },
     {
       "id": "ss-006",
@@ -8139,33 +8138,33 @@
   "songs": [
     {
       "id": "ss-001",
-      "title": "24 XII każdego roku",
-      "author": "muz. Zbigniew Preisner | sł. Szymon Mucha | wyk. Beata Rybotycka",
-      "lyrics": "A nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nDaj nam wiarę, że to ma sens.\nŻe nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są - dobrze im jest,\nBo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć,\nI tym razem będą żyć wiecznie.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.\nA nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie .\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole."
-    },
-    {
-      "id": "ss-002",
       "title": "A cóż z tą Dzieciną",
       "author": "muz. tradycyjne | sł. tradycyjne | wyk. Martyna Jakubowicz",
       "lyrics": "A cóż z tą Dzieciną będziemy czynili\nPastuszkowie mili, że się nam kwili?\nZaśpiewajmy Mu wesoło\ni obróćmy się z Nim w koło,\nhoc hoc hoc hoc hoc.\nZaśpiewajmy Mu wesoło\ni obróćmy się z Nim w koło,\nhoc hoc hoc hoc hoc.\nPodobno Dzieciątko, że głodne płacze,\nDlatego tak z nami nierade skacze.\nWięc ja Mu dam kukiełeczkę\ni masełka osełeczkę.\nLa la la la la.\nWięc ja Mu dam kukiełeczkę\ni masełka osełeczkę.\nLa la la la la.\nJuż ci nie chce płakać Dziecina dłużej,\nAle ukojone oczęta mruży.\nWięc Go włóżmy w kolebeczkę,\nZaśpiewajmy Mu piosneczkę.\nLu lu lu lu lu.\nWięc Go włóżmy w kolebeczkę,\nZaśpiewajmy Mu piosneczkę.\nLu lu lu lu lu.\nAlbo Dziecięciu w dudki zagrajmy\nI na piszczałeczkach rozweselajmy.\nLi li li li, moje dudki,\nskacz Robaczku, mój malutki.\nLi li li li li.\nLi li li li, moje dudki,\nskacz Robaczku, mój malutki.\nLi li li li li.\nPókiż tego będzie? Dość tego dzieci,\nA czemuż nie idzie spać drugi, trzeci?\nDosyć osioł i wół beczy,\nbudzą Dziecię, nie do rzeczy.\nSpać, spać, spać, spać, spać.\nDosyć osioł i wół beczy,\nbudzą Dziecię, nie do rzeczy.\nSpać, spać, spać, spać, spać."
     },
     {
-      "id": "ss-003",
+      "id": "ss-002",
       "title": "A wczora z wieczora",
       "author": "muz. tradycyjne | sł. tradycyjne | wyk. Enej",
       "lyrics": "A wczora z wieczora, a wczora z wieczora\nz niebieskiego dwora, z niebieskiego dwora.\nPrzyszła nam nowina, przyszła nam nowina:\nPanna rodzi syna, panna rodzi syna.\nBoga prawdziwego, Boga prawdziwego\nnieogarnionego, nieogarnionego.\nZa wyrokiem Boskim, za wyrokiem Boskim,\nw Betlejem żydowskim, w Betlejem żydowskim.\nPastuszkowie mali, pastuszkowie mali,\nw polu wtenczas spali, w polu wtenczas spali.\nGdy Anioł z północy, gdy Anioł z północy,\nświatłość z nieba toczy, światłość z nieba toczy.\nChwałę oznajmując, chwałę oznajmując,\nszopę pokazując, szopę pokazując.\nChwałę Boga tego, chwałę Boga tego,\ndziś nam zrodzonego, dziś nam zrodzonego.\nTam Panna Dzieciątko, tam Panna Dzieciątko\nmiłe Niemowlątko, miłe Niemowlątko,\nuwija w pieluszki, uwija w pieluszki\npośpieszcie pastuszki, pośpieszcie pastuszki!\nNatychmiast pastuszy, natychmiast pastuszy\nśpieszą z całej duszy, śpieszą z całej duszy.\nWeseli bez miary, Weseli bez miary\nniosą z sobą dary, niosą z sobą dary.\nMądrości druhowie, mądrości druhowie\nz daleka królowie, z daleka królowie\npragną widzieć swego, pragną widzieć swego\nStwórcę przedwiecznego, Stwórcę przedwiecznego.\nDziś Mu pokłon dają, dziś Mu pokłon dają\nw ciele oglądają, w ciele oglądają.\nKażdy się dziwuje, każdy się dziwuje,\nże Bóg nas miłuje, że Bóg nas miłuje.\nI my też pośpieszmy, i my też pośpieszmy\nJezusa ucieszmy, Jezusa ucieszmy.\nZe serca darami, ze serca darami:\nmodlitwą, cnotami, modlitwą, cnotami.\nJezu najmilejszy, Jezu najmilejszy,\nze wszech najwdzięczniejszy, ze wszech najwdzięczniejszy\nzmiłuj się nad nami, zmiłuj się nad nami\ngrzesznymi sługami, grzesznymi sługami."
     },
     {
-      "id": "ss-004",
+      "id": "ss-003",
       "title": "Ach, ubogi w żłobie",
       "author": "sł. XVIII w. | muz. Piotr Studziński | wyk. Irena Santor",
       "lyrics": "Ach, ubogi w żłobie,\ncóż ja widzę w Tobie.\nDroższy widok niż ma niebo,\nw maleńkiej osobie,\nDroższy widok niż ma niebo,\nw maleńkiej osobie.\nZbawicielu drogi,\njakżeś to ubogi.\nOpuściłeś śliczne niebo,\nobrałeś barłogi.\nOpuściłeś śliczne niebo,\nobrałeś barłogi.\nCzyżeś nie mógł Sobie,\nw największej ozdobie,\nobrać pałacu drogiego,\nniż w tym leżeć żłobie?\nobrać pałacu drogiego,\nniż w tym leżeć żłobie?\nPrzed Tobą padamy,\nczołem uderzamy.\nWitając Cię w tej stajence\nmiędzy bydlętami.\nWitając Cię w tej stajence\nmiędzy bydlętami.\nGdy na świat przybywasz,\ngrzechy z niego zmywasz.\nA na zmycie tej sprośności,\ngorzkie łzy wylewasz.\nA na zmycie tej sprośności,\ngorzkie łzy wylewasz."
     },
     {
-      "id": "ss-005",
+      "id": "ss-004",
       "title": "Anioł pasterzom mówił",
       "author": "sł. XVI w. | muz. XVII w. | wyk. Stanisław Soyka",
       "lyrics": "Anioł pasterzom mówił,\nChrystus się wam narodził.\nW Betlejem, nie bardzo podłym mieście.\nNarodził się w ubóstwie.\nPan wszego stworzenia.\nW Betlejem, nie bardzo podłym mieście.\nNarodził się w ubóstwie.\nPan wszego stworzenia.\nChcąc się dowiedzieć tego\nposelstwa wesołego.\nBieżeli do Betlejem skwapliwie.\nZnaleźli dziecię w żłobie,\nMaryję z Józefem.\nBieżeli do Betlejem skwapliwie.\nZnaleźli dziecię w żłobie,\nMaryję z Józefem.\nTaki Pan chwały wielkiej.\nUniżył się Wysoki.\nPałacu kosztownego żadnego\nnie miał zbudowanego.\nPan waszego stworzenia.\nPałacu kosztownego żadnego\nnie miał zbudowanego.\nPan waszego stworzenia.\nO dziwne narodzenie,\nNigdy niewysławione!\nPoczęła Panna Syna w czystości,\nPorodziła w całości\nPanieństwa swojego.\nPoczęła Panna Syna w czystości,\nPorodziła w całości\nPanieństwa swojego.\nJuż się ono spełniło,\nCo pod figurą było:\nArona różdżka ona zielona\nStała się nam kwitnąca\nI owoc rodząca.\nArona różdżka ona zielona\nStała się nam kwitnąca\nI owoc rodząca.\nSłuchajcież Boga Ojca,\nJako wam Go zaleca:\nTen ci jest Syn najmilszy,\nJedyny, w raju wam obiecany,\nTego wy słuchajcie.\nTen ci jest Syn najmilszy,\nJedyny, w raju wam obiecany,\nTego wy słuchajcie.\nBogu bądź cześć i chwała,\nKtóra byś nie ustała,\nJako Ojcu, tak i Jego Synowi\nI Świętemu Duchowi,\nW Trójcy jedynemu.\nJako Ojcu, tak i Jego Synowi\nI Świętemu Duchowi,\nW Trójcy jedynemu."
+    },
+    {
+      "id": "ss-005",
+      "title": "Bóg się rodzi dziś",
+      "author": "muz. Marek Sobczyk | sł. Marzena Palka | wyk.",
+      "lyrics": "Wszystko wokół noc spowiła.\nGwiazdy lśnią na niebie.\nCała ludzkość odpoczywa,\nnic nie wiedząc, że:\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWnet otwarły się niebiosa,\nAnioł zszedł na ziemię.\n,hce nowinę nam oznajmić,\nże cud zdarzył się.\nMały Jezus na świat przyszedł\nw stajence w Betlejem.\nMaria tuli Go w ramionach,\nJózef cieszy się.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWszyscy spieszmy do stajenki\nDzieciątko powitać.\nRadość wielką okazujmy,\nBo Pan wśród nas jest.\nBóg prawdziwy z nieba dany\nprzyszedł, by nas zbawić.\nŻyć w miłości nas nauczyć,\nw pył obrócić grzech.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd."
     },
     {
       "id": "ss-006",
