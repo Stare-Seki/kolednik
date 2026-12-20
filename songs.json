@@ -1060,212 +1060,6 @@
     },
     {
       "id": "ss-005",
-      "tytul": "Bóg się rodzi dziś",
-      "title": "Bóg się rodzi dziś",
-      "autorzy_i_informacje": [
-        "muz. Marek Sobczyk",
-        "sł. Marzena Palka",
-        "wyk."
-      ],
-      "tekst": "Wszystko wokół noc spowiła.\nGwiazdy lśnią na niebie.\nCała ludzkość odpoczywa,\nnic nie wiedząc, że:\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWnet otwarły się niebiosa,\nAnioł zszedł na ziemię.\n,hce nowinę nam oznajmić,\nże cud zdarzył się.\nMały Jezus na świat przyszedł\nw stajence w Betlejem.\nMaria tuli Go w ramionach,\nJózef cieszy się.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWszyscy spieszmy do stajenki\nDzieciątko powitać.\nRadość wielką okazujmy,\nBo Pan wśród nas jest.\nBóg prawdziwy z nieba dany\nprzyszedł, by nas zbawić.\nŻyć w miłości nas nauczyć,\nw pył obrócić grzech.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.",
-      "lyrics": "Wszystko wokół noc spowiła.\nGwiazdy lśnią na niebie.\nCała ludzkość odpoczywa,\nnic nie wiedząc, że:\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWnet otwarły się niebiosa,\nAnioł zszedł na ziemię.\n,hce nowinę nam oznajmić,\nże cud zdarzył się.\nMały Jezus na świat przyszedł\nw stajence w Betlejem.\nMaria tuli Go w ramionach,\nJózef cieszy się.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWszyscy spieszmy do stajenki\nDzieciątko powitać.\nRadość wielką okazujmy,\nBo Pan wśród nas jest.\nBóg prawdziwy z nieba dany\nprzyszedł, by nas zbawić.\nŻyć w miłości nas nauczyć,\nw pył obrócić grzech.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.",
-      "wersy": [
-        {
-          "typ": "zwrotka",
-          "tekst": "Wszystko wokół noc spowiła.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Gwiazdy lśnią na niebie.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Cała ludzkość odpoczywa,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "nic nie wiedząc, że:",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Bóg się rodzi dziś, piękna to nowina.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": true
-        },
-        {
-          "typ": "refren",
-          "tekst": "Bóg się rodzi dziś, maleńka Dziecina.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Bóg się rodzi dziś, przyjdź powitać Go.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Padnij na kolana i oddaj Mu hołd.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Wnet otwarły się niebiosa,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": true
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Anioł zszedł na ziemię.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": ",hce nowinę nam oznajmić,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "że cud zdarzył się.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Mały Jezus na świat przyszedł",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": true
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "w stajence w Betlejem.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Maria tuli Go w ramionach,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Józef cieszy się.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Bóg się rodzi dziś, piękna to nowina.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": true
-        },
-        {
-          "typ": "refren",
-          "tekst": "Bóg się rodzi dziś, maleńka Dziecina.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Bóg się rodzi dziś, przyjdź powitać Go.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Padnij na kolana i oddaj Mu hołd.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Wszyscy spieszmy do stajenki",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": true
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Dzieciątko powitać.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Radość wielką okazujmy,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Bo Pan wśród nas jest.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Bóg prawdziwy z nieba dany",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": true
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "przyszedł, by nas zbawić.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Żyć w miłości nas nauczyć,",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "w pył obrócić grzech.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Bóg się rodzi dziś, piękna to nowina.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": true
-        },
-        {
-          "typ": "refren",
-          "tekst": "Bóg się rodzi dziś, maleńka Dziecina.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Bóg się rodzi dziś, przyjdź powitać Go.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Padnij na kolana i oddaj Mu hołd.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        }
-      ]
-    },
-    {
-      "id": "ss-006",
       "tytul": "Bóg się rodzi",
       "title": "Bóg się rodzi",
       "autorzy_i_informacje": [
@@ -1640,7 +1434,7 @@
       "mp3": "bog-sie-rodzi.mp3"
     },
     {
-      "id": "ss-007",
+      "id": "ss-006",
       "tytul": "Bracia, patrzcie jeno",
       "title": "Bracia, patrzcie jeno",
       "autorzy_i_informacje": [
@@ -1877,7 +1671,7 @@
       "mp3": "bracia-patrzcie-jeno.mp3"
     },
     {
-      "id": "ss-008",
+      "id": "ss-007",
       "tytul": "Całą noc padał śnieg",
       "title": "Całą noc padał śnieg",
       "autorzy_i_informacje": [
@@ -2108,7 +1902,7 @@
       "mp3": "cala-noc-padal-snieg.mp3"
     },
     {
-      "id": "ss-009",
+      "id": "ss-008",
       "tytul": "Cicha noc",
       "title": "Cicha noc",
       "autorzy_i_informacje": [
@@ -2267,7 +2061,7 @@
       "mp3": "cicha-noc.mp3"
     },
     {
-      "id": "ss-010",
+      "id": "ss-009",
       "tytul": "Cieszmy się",
       "title": "Cieszmy się",
       "autorzy_i_informacje": [
@@ -2474,7 +2268,7 @@
       "mp3": "cieszmy-sie-i-pod-niebiosy.mp3"
     },
     {
-      "id": "ss-011",
+      "id": "ss-010",
       "tytul": "Dnia jednego",
       "title": "Dnia jednego",
       "autorzy_i_informacje": [
@@ -2668,7 +2462,7 @@
       "mp3": "dnia-jednego.mp3"
     },
     {
-      "id": "ss-012",
+      "id": "ss-011",
       "tytul": "Do szopy, hej pasterze",
       "title": "Do szopy, hej pasterze",
       "autorzy_i_informacje": [
@@ -2970,7 +2764,7 @@
       "mp3": "do-szopy-hej-pasterze.mp3"
     },
     {
-      "id": "ss-013",
+      "id": "ss-012",
       "tytul": "Dalej, dalej pędzą sanie",
       "title": "Dalej, dalej pędzą sanie",
       "autorzy_i_informacje": [
@@ -3117,7 +2911,7 @@
       "mp3": "dalej-dalej-pedza-sanie.mp3"
     },
     {
-      "id": "ss-014",
+      "id": "ss-013",
       "tytul": "Dzisiaj w Betlejem",
       "title": "Dzisiaj w Betlejem",
       "autorzy_i_informacje": [
@@ -3491,7 +3285,7 @@
       "mp3": "dzisiaj-w-betlejem.mp3"
     },
     {
-      "id": "ss-015",
+      "id": "ss-014",
       "tytul": "Gdy się Chrystus rodzi",
       "title": "Gdy się Chrystus rodzi",
       "autorzy_i_informacje": [
@@ -3793,7 +3587,7 @@
       "mp3": "gdy-sie-chrystus-rodzi.mp3"
     },
     {
-      "id": "ss-016",
+      "id": "ss-015",
       "tytul": "Gdy śliczna Panna",
       "title": "Gdy śliczna Panna",
       "autorzy_i_informacje": [
@@ -3880,7 +3674,7 @@
       "mp3": "gdy-sliczna-panna.mp3"
     },
     {
-      "id": "ss-017",
+      "id": "ss-016",
       "tytul": "Gdy ziemię cichym snem",
       "title": "Gdy ziemię cichym snem",
       "autorzy_i_informacje": [
@@ -3991,9 +3785,9 @@
       "mp3": "gdy-ziemie-cichym-snem.mp3"
     },
     {
-      "id": "ss-018",
-      "tytul": "Hej, w dzień narodzenia",
-      "title": "Hej, w dzień narodzenia",
+      "id": "ss-017",
+      "tytul": "Hej kolęda, kolęda",
+      "title": "Hej kolęda, kolęda",
       "autorzy_i_informacje": [
         "sł. XVII w.",
         "muz. XVIII w.",
@@ -4156,7 +3950,7 @@
       "mp3": "hej-w-dzien-narodzenia.mp3"
     },
     {
-      "id": "ss-019",
+      "id": "ss-018",
       "tytul": "Jakaż to gwiazda",
       "title": "Jakaż to gwiazda",
       "autorzy_i_informacje": [
@@ -4315,7 +4109,7 @@
       "mp3": "jakaz-to-gwiazda.mp3"
     },
     {
-      "id": "ss-020",
+      "id": "ss-019",
       "tytul": "Jakieś światło nad Betlejem",
       "title": "Jakieś światło nad Betlejem",
       "autorzy_i_informacje": [
@@ -4546,7 +4340,7 @@
       "mp3": "jakies-swiatlo-nad-betlejem.mp3"
     },
     {
-      "id": "ss-021",
+      "id": "ss-020",
       "tytul": "Jezus malusieńki",
       "title": "Jezus malusieńki",
       "autorzy_i_informacje": [
@@ -4777,7 +4571,7 @@
       "mp3": "jezus-malusienki.mp3"
     },
     {
-      "id": "ss-022",
+      "id": "ss-021",
       "tytul": "Jezusa narodzonego",
       "title": "Jezusa narodzonego",
       "autorzy_i_informacje": [
@@ -4970,7 +4764,7 @@
       ]
     },
     {
-      "id": "ss-023",
+      "id": "ss-022",
       "tytul": "Kolęda dla nieobecnych",
       "title": "Kolęda dla nieobecnych",
       "autorzy_i_informacje": [
@@ -5201,7 +4995,7 @@
       "mp3": "koleda-dla-nieobecnych.mp3"
     },
     {
-      "id": "ss-024",
+      "id": "ss-023",
       "tytul": "Lulajże Jezuniu",
       "title": "Lulajże Jezuniu",
       "autorzy_i_informacje": [
@@ -5454,7 +5248,7 @@
       ]
     },
     {
-      "id": "ss-025",
+      "id": "ss-024",
       "tytul": "Mędrcy świata",
       "title": "Mędrcy świata",
       "autorzy_i_informacje": [
@@ -5659,7 +5453,7 @@
       ]
     },
     {
-      "id": "ss-026",
+      "id": "ss-025",
       "tytul": "Mizerna cicha stajenka licha",
       "title": "Mizerna cicha stajenka licha",
       "autorzy_i_informacje": [
@@ -5768,7 +5562,7 @@
       ]
     },
     {
-      "id": "ss-027",
+      "id": "ss-026",
       "tytul": "Nie było miejsca dla Ciebie",
       "title": "Nie było miejsca dla Ciebie",
       "autorzy_i_informacje": [
@@ -5925,7 +5719,7 @@
       ]
     },
     {
-      "id": "ss-028",
+      "id": "ss-027",
       "tytul": "Oj maluśki, maluśki...",
       "title": "Oj maluśki, maluśki...",
       "autorzy_i_informacje": [
@@ -6418,7 +6212,7 @@
       ]
     },
     {
-      "id": "ss-029",
+      "id": "ss-028",
       "tytul": "Pójdźmy wszyscy do stajenki",
       "title": "Pójdźmy wszyscy do stajenki",
       "autorzy_i_informacje": [
@@ -6791,7 +6585,7 @@
       ]
     },
     {
-      "id": "ss-030",
+      "id": "ss-029",
       "tytul": "Przybieżeli do Betlejem pasterze",
       "title": "Przybieżeli do Betlejem pasterze",
       "autorzy_i_informacje": [
@@ -7092,7 +6886,7 @@
       ]
     },
     {
-      "id": "ss-031",
+      "id": "ss-030",
       "tytul": "Triumfy Króla niebieskiego",
       "title": "Triumfy Króla niebieskiego",
       "autorzy_i_informacje": [
@@ -7315,7 +7109,7 @@
       ]
     },
     {
-      "id": "ss-032",
+      "id": "ss-031",
       "tytul": "W dzień Bożego Narodzenia",
       "title": "W dzień Bożego Narodzenia",
       "autorzy_i_informacje": [
@@ -7448,7 +7242,7 @@
       ]
     },
     {
-      "id": "ss-033",
+      "id": "ss-032",
       "tytul": "W żłobie leży",
       "title": "W żłobie leży",
       "autorzy_i_informacje": [
@@ -7629,7 +7423,7 @@
       ]
     },
     {
-      "id": "ss-034",
+      "id": "ss-033",
       "tytul": "Wesołą nowinę",
       "title": "Wesołą nowinę",
       "autorzy_i_informacje": [
@@ -7882,7 +7676,7 @@
       ]
     },
     {
-      "id": "ss-035",
+      "id": "ss-034",
       "tytul": "Wśród nocnej ciszy",
       "title": "Wśród nocnej ciszy",
       "autorzy_i_informacje": [
@@ -8133,6 +7927,201 @@
           "odstep_przed": false
         }
       ]
+    },
+    {
+      "id": "ss-035",
+      "tytul": "Z narodzenia Pana",
+      "title": "Z narodzenia Pana",
+      "autorzy_i_informacje": [
+        "sł. ….",
+        "muz. ….",
+        "wyk. Amelia Sobczyk"
+      ],
+      "tekst": "Z narodzenia Pana dzień dziś wesoły,\nWyśpiewują chwałę Bogu żywioły!\nRadość ludzi wszędzie słynie,\nAnioł budzi przy dolinie\nPasterzy, co paśli pod borem woły!\nWypada wśród nocy ogień z obłoku!\nDumają pasterze w takim widoku.\nKażdy pyta, co się dzieje,\nCzy nie świta, czy nie dnieje,\nSkąd ta łuna bije, tak miła oku?\nAle gdy anielskie głosy słyszeli,\nZaraz do Betlejem prosto bieżeli.\nTam witali w żłobie Pana,\nPoklękali na kolana\nI oddali dary, co z sobą wzięli.\nPotem wykrzyknęli w głos na przemiany:\n- Żyj, Jezu maleńki, na świat wydany.\nBądź Ci, Panie, od nas chwała\nNieustannie, wiecznie trwała.\nŻyj, żyj, Zbawicielu, z nieba zesłany.\nOdchodzą z Betlejem pełni wesela,\nŻe już Bóg wysłuchał próśb Izraela!\nGdyż tej nocy to widzieli,\nCo prorocy widzieć chcieli,\nW ciele ludzkim Boga i Zbawiciela.\nI my z pastuszkami dziś się radujmy,\nChwałę z aniołami wraz wyśpiewujmy!\nBo ten Jezus, z nieba dany,\nWeźmie nas między niebiany,\nTylko Go z całego serca miłujmy!",
+      "lyrics": "Z narodzenia Pana dzień dziś wesoły,\nWyśpiewują chwałę Bogu żywioły!\nRadość ludzi wszędzie słynie,\nAnioł budzi przy dolinie\nPasterzy, co paśli pod borem woły!\nWypada wśród nocy ogień z obłoku!\nDumają pasterze w takim widoku.\nKażdy pyta, co się dzieje,\nCzy nie świta, czy nie dnieje,\nSkąd ta łuna bije, tak miła oku?\nAle gdy anielskie głosy słyszeli,\nZaraz do Betlejem prosto bieżeli.\nTam witali w żłobie Pana,\nPoklękali na kolana\nI oddali dary, co z sobą wzięli.\nPotem wykrzyknęli w głos na przemiany:\n- Żyj, Jezu maleńki, na świat wydany.\nBądź Ci, Panie, od nas chwała\nNieustannie, wiecznie trwała.\nŻyj, żyj, Zbawicielu, z nieba zesłany.\nOdchodzą z Betlejem pełni wesela,\nŻe już Bóg wysłuchał próśb Izraela!\nGdyż tej nocy to widzieli,\nCo prorocy widzieć chcieli,\nW ciele ludzkim Boga i Zbawiciela.\nI my z pastuszkami dziś się radujmy,\nChwałę z aniołami wraz wyśpiewujmy!\nBo ten Jezus, z nieba dany,\nWeźmie nas między niebiany,\nTylko Go z całego serca miłujmy!",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Z narodzenia Pana dzień dziś wesoły,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Wyśpiewują chwałę Bogu żywioły!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Radość ludzi wszędzie słynie,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Anioł budzi przy dolinie",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Pasterzy, co paśli pod borem woły!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Wypada wśród nocy ogień z obłoku!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Dumają pasterze w takim widoku.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Każdy pyta, co się dzieje,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Czy nie świta, czy nie dnieje,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Skąd ta łuna bije, tak miła oku?",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Ale gdy anielskie głosy słyszeli,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Zaraz do Betlejem prosto bieżeli.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Tam witali w żłobie Pana,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Poklękali na kolana",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I oddali dary, co z sobą wzięli.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Potem wykrzyknęli w głos na przemiany:",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "- Żyj, Jezu maleńki, na świat wydany.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Bądź Ci, Panie, od nas chwała",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nieustannie, wiecznie trwała.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Żyj, żyj, Zbawicielu, z nieba zesłany.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Odchodzą z Betlejem pełni wesela,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Że już Bóg wysłuchał próśb Izraela!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Gdyż tej nocy to widzieli,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Co prorocy widzieć chcieli,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W ciele ludzkim Boga i Zbawiciela.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I my z pastuszkami dziś się radujmy,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Chwałę z aniołami wraz wyśpiewujmy!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Bo ten Jezus, z nieba dany,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Weźmie nas między niebiany,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Tylko Go z całego serca miłujmy!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        }
+      ],
+      "mp3": "hej-w-dzien-narodzenia.mp3"
     }
   ],
   "songs": [
@@ -8162,189 +8151,189 @@
     },
     {
       "id": "ss-005",
-      "title": "Bóg się rodzi dziś",
-      "author": "muz. Marek Sobczyk | sł. Marzena Palka | wyk.",
-      "lyrics": "Wszystko wokół noc spowiła.\nGwiazdy lśnią na niebie.\nCała ludzkość odpoczywa,\nnic nie wiedząc, że:\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWnet otwarły się niebiosa,\nAnioł zszedł na ziemię.\n,hce nowinę nam oznajmić,\nże cud zdarzył się.\nMały Jezus na świat przyszedł\nw stajence w Betlejem.\nMaria tuli Go w ramionach,\nJózef cieszy się.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd.\nWszyscy spieszmy do stajenki\nDzieciątko powitać.\nRadość wielką okazujmy,\nBo Pan wśród nas jest.\nBóg prawdziwy z nieba dany\nprzyszedł, by nas zbawić.\nŻyć w miłości nas nauczyć,\nw pył obrócić grzech.\nBóg się rodzi dziś, piękna to nowina.\nBóg się rodzi dziś, maleńka Dziecina.\nBóg się rodzi dziś, przyjdź powitać Go.\nPadnij na kolana i oddaj Mu hołd."
-    },
-    {
-      "id": "ss-006",
       "title": "Bóg się rodzi",
       "author": "muz. XIX w. | sł. Franciszek Karpiński | wyk. MAZOWSZE’1992",
       "lyrics": "Bóg się rodzi, moc truchleje,\nPan niebiosów obnażony.\nOgień krzepnie, blask ciemnieje,\nMa granice Nieskończony!\nWzgardzony okryty chwałą,\nŚmiertelny Król nad wiekami!\nA Słowo ciałem się stało\nI mieszkało między nami.\nWzgardzony okryty chwałą,\nŚmiertelny Król nad wiekami!\nA Słowo ciałem się stało\nI mieszkało między nami.\nCóż masz, niebo nad ziemiany?\nBóg porzucił szczęście swoje,\nWszedł między lud ukochany,\nDzieląc z nim trudy i znoje.\nNiemało cierpiał, niemało,\nŻeśmy byli winni sami,\nA Słowo ciałem się stało\nI mieszkało między nami.\nNiemało cierpiał, niemało,\nŻeśmy byli winni sami,\nA Słowo ciałem się stało\nI mieszkało między nami.\nPodnieś rękę, Boże Dziecię,\nBłogosław ojczyznę miłą,\nW dobrych radach, dobrym bycie,\nWspieraj jej siłę swą siłą.\nDom nasz i majętność całą,\nI wszystkie wioski z miastami,\nA Słowo ciałem się stało\nI mieszkało między nami.\nDom nasz i majętność całą,\nI wszystkie wioski z miastami,\nA Słowo ciałem się stało\nI mieszkało między nami.\nW nędznej szopie urodzony,\nŻłób Mu za kolebkę dano!\nCóż jest, czym był otoczony?\nBydło, pasterze i siano.\nUbodzy, was to spotkało,\nWitać Go przed bogaczami,\nA Słowo ciałem się stało\nI mieszkało między nami.\nUbodzy, was to spotkało,\nWitać Go przed bogaczami,\nA Słowo ciałem się stało\nI mieszkało między nami.\nPotem i króle widziani,\nCisną się między prostotą,\nNiosąc dary Panu w dani:\nMirrę, kadzidło i złoto.\nBóstwo to razem zmieszało,\nZ wieśniaczymi ofiarami,\nA Słowo ciałem się stało\nI mieszkało między nami.\nBóstwo to razem zmieszało,\nZ wieśniaczymi ofiarami,\nA Słowo ciałem się stało\nI mieszkało między nami."
     },
     {
-      "id": "ss-007",
+      "id": "ss-006",
       "title": "Bracia, patrzcie jeno",
       "author": "sł. tradycyjne | muz. ks. Antoni Dąbrowski | wyk. Andrzej Zaucha",
       "lyrics": "Bracie, patrzcie jeno,\njak niebo goreje!\nZnać, że coś dziwnego\nw Betlejem się dzieje.\nRzućmy budy, warty, stada,\nniechaj nimi Pan Bóg włada.\nA my do Betlejem, do Betlejem.\nRzućmy budy, warty, stada,\nniechaj nimi Pan Bóg włada.\nA my do Betlejem, do Betlejem.\nWszakże powiedziałem,\nże cuda ujrzymy:\nDziecię, Boga świata,\nw żłobie zobaczymy.\nPatrzcie, jak biednie okryte\nw żłobie Panię znakomite.\nW szopie przy Betlejem, przy Betlejem\nPatrzcie, jak biednie okryte\nw żłobie Panię znakomite.\nW szopie przy Betlejem, przy Betlejem\nPatrzcie, jak tam gwiazda\nświatłem swoim miga,\nPewnie dla uczczenia\nPana swego ściga.\nKrokiem śmiałym i wesołym\nśpieszmy i uderzmy czołem\nprzed Panem w Betlejem, w Betlejem.\nKrokiem śmiałym i wesołym\nśpieszmy i uderzmy czołem\nprzed Panem w Betlejem, w Betlejem.\nObchodząc pamiątkę\nodwiedzin pasterzy,\nKażdy czciciel Boga,\nco w Chrystusa wierzy,\nNiech się cieszy i raduje,\nże Zbawcę swego znajduje\nw szopie przy Betlejem, przy Betlejem."
     },
     {
-      "id": "ss-008",
+      "id": "ss-007",
       "title": "Całą noc padał śnieg",
       "author": "sł. Marian Hemar | muz. Zbigniew Preisner | wyk. Beata Rybotycka (1999)",
       "lyrics": "Całą noc padał śnieg\nCichy, cichy, cichuteńki\nPrzyszedł świt, a tu świat\nCały biały, bielusieńki\nJakby ktoś świata skroń\nGładził chłodem białej ręki\nI powiedział szeptem doń:\nNic się nie bój, mój maleńki.\nNiech cię głowa już nie boli\nNiech cię smutna myśl nie trapi\nBo od dziś, bo od dziś\nPokój ludziom dobrej woli.\nOtwórz oczy, znów się zbudź\nZ mroku czarnej melancholii\nI ptaszęcym głosem nuć:\nPokój ludziom dobrej woli!\nW słońcu patrz skrzy się śnieg,\nSzron na drzewach jak koronki.\nSpoza gór, spoza rzek,\nSpoza łąki i rozłąki\nSpoza leśnych, srebrnych cisz,\nJakby dzwony, skądś dzwoniły\nI mówiły światu: słysz!\nNic się nie bój świecie miły!\nNiech cię głowa już nie boli\nWszystkim żalom połóż kres,\nDosyć trosk i dosyć łez\nPokój ludziom dobrej woli!\nNową drogę zacznij stąd,\nJuż za tobą dni niedoli!\nDzisiaj w dzień wesołych świąt:\nPokój ludziom dobrej woli!\nTak po cichu i powoli\nBiałym śniegiem nuci mu,\nChoćby dziś w tym jednym dniu:\nPokój ludziom dobrej woli!"
     },
     {
-      "id": "ss-009",
+      "id": "ss-008",
       "title": "Cicha noc",
       "author": "sł. Piotr Maszyński | muz. Franz X. Gruber | wyk. Beata Kozidrak",
       "lyrics": "Cicha noc, Święta noc.\nPokój niesie ludziom wszem.\nA u żłóbka Matka Święta\nczuwa sama uśmiechnięta.\nNad Dzieciątka snem,\nnad Dzieciątka snem.\nCicha noc, Święta noc.\nPastuszkowie od swych trzód\nbiegną wielce zadziwieni,\nza anielskim głosem pieni.\nGdzie się spełnił cud,\ngdzie się spełnił cud.\nCicha noc, Święta noc.\nNarodzony Boży Syn,\npan wielkiego majestatu,\nniesie dziś całemu światu.\nOdkupienie win,\nodkupienie win.\nCicha noc, Święta noc.\nJakiż w tobie dzisiaj cud.\nW Betlejem Dziecina święta\nwznosi w górę swe rączęta.\nBłogosławi lud,\nbłogosławi lud."
     },
     {
-      "id": "ss-010",
+      "id": "ss-009",
       "title": "Cieszmy się",
       "author": "sł. XVIII w. | muz. XX w. | wyk. Dominika Szczygielska",
       "lyrics": "Cieszmy się i pod niebiosy\nwznośmy razem miłe głosy,\nbo wesoła dziś nowina:\nczysta Panna rodzi syna.\nBijcie w kotły, w Traby grajcie,\ni Jezusa przywitajcie Nowonarodzonego.\nBijcie w kotły, w Traby grajcie,\ni Jezusa przywitajcie Nowonarodzonego.\nZłożyła Go na sianeczku,\nmiędzy bydlęty w żłóbeczku,\nAniołowie Go witają,\nchwałę z wysoka śpiewają,\nBijcie w kotły, w Traby grajcie,\ni Jezusa przywitajcie Nowonarodzonego.\nBijcie w kotły, w Traby grajcie,\ni Jezusa przywitajcie Nowonarodzonego.\nTrzej królowie ode wschodu\nZ darami swego narodu,\nDo Betlejem pośpieszają,\nPokłon i dary Mu dają.\nBijcie w kotły, w Traby grajcie,\ni Jezusa przywitajcie Nowonarodzonego.\nBijcie w kotły, w Traby grajcie,\ni Jezusa przywitajcie Nowonarodzonego.\nPastuszkowie na znak dany,\nZnalazłszy Pana nad pany,\nZ pociechą serca witają,\nBogiem Go swoim wyznają.\nBijcie w kotły, w Traby grajcie,\ni Jezusa przywitajcie Nowonarodzonego.\nBijcie w kotły, w Traby grajcie,\ni Jezusa przywitajcie Nowonarodzonego."
     },
     {
-      "id": "ss-011",
+      "id": "ss-010",
       "title": "Dnia jednego",
       "author": "sł. XVIII w. | muz. XVIII w.",
       "lyrics": "Dnia jednego o północy,\ngdym zasnął w ciężkiej niemocy.\nNie wiem, czy na jawie, czy mi się śniło,\nże wedle mej budy słońce świeciło.\nNie wiem, czy na jawie, czy mi się śniło,\nże wedle mej budy słońce świeciło.\nSam się czym prędzej porwałem\ni na drugich zawołałem.\nNa Kubę, na Maćka i na Kaźmierza,\nby wstali, czym prędzej mówić pacierza.\nNa Kubę, na Maćka i na Kaźmierza,\nby wstali, czym prędzej mówić pacierza.\nNie zaraz się podźwignęli,\nbo byli twardo zasnęli;\nAlem ich po trochu wziął za czuprynę,\nby wstali, bieżeli, witać Dziecinę.\nAlem ich po trochu wziął za czuprynę,\nby wstali, bieżeli, witać Dziecinę.\nPorwali się, biegli drogą,\ngdzie widzieli jasność srogą:\nW Betlejem miasteczku, gdzie Dziecię było,\nktóre się dla wszystkich na świat zjawiło.\nW Betlejem miasteczku, gdzie Dziecię było,\nktóre się dla wszystkich na świat zjawiło.\nWbiegliśmy zaraz do szopy,\nuściskaliśmy Mu stopy;\nJam dobył fujary, a Kuba rogu,\ngraliśmy wesoło na chwałę Bogu.\nJam dobył fujary, a Kuba rogu,\ngraliśmy wesoło na chwałę Bogu."
     },
     {
-      "id": "ss-012",
+      "id": "ss-011",
       "title": "Do szopy, hej pasterze",
       "author": "sł. J.A. Gwoździkowski | muz. J.A. Gwoździkowski",
       "lyrics": "Do szopy, hej pasterze,\ndo szopy, bo tam cud!\nSyn Boży w żłobie leży,\nby zbawić ludzki ród.\nŚpiewajcie aniołowie,\npasterze grajcie Mu.\nKłaniajcie się królowie,\nnie budźcie Go ze snu.\nŚpiewajcie aniołowie,\npasterze grajcie Mu.\nKłaniajcie się królowie,\nnie budźcie Go ze snu.\nPadnijmy na kolana,\nTo Dziecię to nasz Bóg,\nWitajmy swego Pana;\nWdzięczności złóżmy dług.\nŚpiewajcie aniołowie,\npasterze grajcie Mu.\nKłaniajcie się królowie,\nnie budźcie Go ze snu.\nŚpiewajcie aniołowie,\npasterze grajcie Mu.\nKłaniajcie się królowie,\nnie budźcie Go ze snu.\nO Boże niepojęty, kto\nPojmie miłość Twą?\nNa sianie wśród bydlęty,\nMasz tron i służbę swą.\nŚpiewajcie aniołowie,\npasterze grajcie Mu.\nKłaniajcie się królowie,\nnie budźcie Go ze snu.\nŚpiewajcie aniołowie,\npasterze grajcie Mu.\nKłaniajcie się królowie,\nnie budźcie Go ze snu.\nJezuniu mój najsłodszy,\nTobie oddaję się.\nO skarbie mój najdroższy,\nRacz wziąć na własność mnie.\nŚpiewajcie aniołowie,\npasterze grajcie Mu.\nKłaniajcie się królowie,\nnie budźcie Go ze snu.\nŚpiewajcie aniołowie,\npasterze grajcie Mu.\nKłaniajcie się królowie,\nnie budźcie Go ze snu."
     },
     {
-      "id": "ss-013",
+      "id": "ss-012",
       "title": "Dalej, dalej pędzą sanie",
       "author": "sł. Jadwiga Has | muz. Seweryn Krajewski | wyk. Czerwone Gitary (1976)",
       "lyrics": "Nadchodzi już Pasterki czas,\nWięc konie zaprzęgajmy - na nas czas!\nIlu nas tu zebranych znów!\nSaniami pojedziemy wraz.\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nPochodni blask, dzwoneczków brzęk,\nGwiazdami z nieba sypie, sypie śnieg.\nA wkoło krąg przyjaznych rąk.\nZ daleka słychać kolęd śpiew.\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nŚpiewamy wam, gdy ktoś jest sam –\nPo niego zajedziemy w kilka sań.\nWięc wyjdź za próg na jedną z dróg,\nZa chwilę już będziemy tam!\nDalej, dalej pędzą sanie.\nPędzą, pędzą w dal. Bis\nHej, kolęda, kolęda!\nHej, kolęda, kolęda!"
     },
     {
-      "id": "ss-014",
+      "id": "ss-013",
       "title": "Dzisiaj w Betlejem",
       "author": "sł. ks. Jan Siedlecki | muz. ks. Jan Siedlecki",
       "lyrics": "Dzisiaj w Betlejem, dzisiaj w Betlejem\nwesoła nowina.\nŻe Panna czysta, że Panna czysta\nporodziła Syna!\nChrystus się rodzi, nas oswobodzi,\nanieli grają króle witają,\npasterze śpiewają, bydlęta klękają,\ncuda, cuda ogłaszają!\nChrystus się rodzi, nas oswobodzi,\nanieli grają króle witają,\npasterze śpiewają, bydlęta klękają,\ncuda, cuda ogłaszają!\nMaryja Panna, Maryja Panna,\ndzieciątko piastuje.\nI Józef święty, i Józef święty\nono pielęgnuje.\nChrystus się rodzi, nas oswobodzi,\nanieli grają króle witają,\npasterze śpiewają, bydlęta klękają,\ncuda, cuda ogłaszają!\nChrystus się rodzi, nas oswobodzi,\nanieli grają króle witają,\npasterze śpiewają, bydlęta klękają,\ncuda, cuda ogłaszają!\nChoć w stajeneczce, choć w stajeneczce,\npanna Syna rodzi.\nPrzecież On wkrótce, przecież On wkrótce\nludzi oswobodzi.\nChrystus się rodzi, nas oswobodzi,\nanieli grają króle witają,\npasterze śpiewają, bydlęta klękają,\ncuda, cuda ogłaszają!\nChrystus się rodzi, nas oswobodzi,\nanieli grają króle witają,\npasterze śpiewają, bydlęta klękają,\ncuda, cuda ogłaszają!\nI trzej królowie, i trzej królowie\nod wschodu przybyli.\nI dary Panu, i dary Panu\nkosztowne złożyli.\nChrystus się rodzi, nas oswobodzi,\nanieli grają króle witają,\npasterze śpiewają, bydlęta klękają,\ncuda, cuda ogłaszają!\nChrystus się rodzi, nas oswobodzi,\nanieli grają króle witają,\npasterze śpiewają, bydlęta klękają,\ncuda, cuda ogłaszają!\nPójdźmy też i my, pójdźmy też i my\nprzywitać Jezusa.\nKróla nad królami, Króla nad królami,\nuwielbić Chrystusa.\nChrystus się rodzi, nas oswobodzi,\nanieli grają króle witają,\npasterze śpiewają, bydlęta klękają,\ncuda, cuda ogłaszają!\nChrystus się rodzi, nas oswobodzi,\nanieli grają króle witają,\npasterze śpiewają, bydlęta klękają,\ncuda, cuda ogłaszają!"
     },
     {
-      "id": "ss-015",
+      "id": "ss-014",
       "title": "Gdy się Chrystus rodzi",
       "author": "sł. tradycyjne | muz. tradycyjna",
       "lyrics": "Gdy się Chrystus rodzi\ni na świat przychodzi,\nciemna noc w jasnościach\npromienistych brodzi.\nAniołowie się radują,\npod niebiosy wyśpiewują:\nGloria, gloria, gloria,\nin excelsis De eo!\nAniołowie się radują,\npod niebiosy wyśpiewują:\nGloria, gloria, gloria,\nin excelsis De eo!\nMówią do pasterzy,\nktórzy trzód swych strzegli,\naby do Betlejem\nczym prędzej pobiegli,\nBo się narodził Zbawiciel,\nwszego świata Odkupiciel,\nGloria, gloria, gloria,\nin excelsis De eo!\nBo się narodził Zbawiciel,\nwszego świata Odkupiciel,\nGloria, gloria, gloria,\nin excelsis De eo!\nO, niebieskie duchy\ni posłowie nieba,\npowiedzcież wyraźniej,\nco nam czynić trzeba,\nBo my nic nie pojmujemy,\nledwo od strachu żyjemy,\nGloria, gloria, gloria,\nin excelsis De eo!\nBo my nic nie pojmujemy,\nledwo od strachu żyjemy,\nGloria, gloria, gloria,\nin excelsis De eo!\nIdźcie do Betlejem,\ngdzie Dziecię zrodzone,\nw pieluszki powite,\nw żłobie położone;\nOddajcie mu pokłon boski,\non osłodzi wasze troski.\nGloria, gloria, gloria,\nin excelsis De eo!\nOddajcie mu pokłon boski,\non osłodzi wasze troski.\nGloria, gloria, gloria,\nin excelsis De eo!"
     },
     {
-      "id": "ss-016",
+      "id": "ss-015",
       "title": "Gdy śliczna Panna",
       "author": "sł. XVIII w. | muz. XVII w | wyk. Magdalena Kupińska",
       "lyrics": "Gdy śliczna Panna Syna kołysała,\nwielkim weselem tak jemu śpiewała:\nLili, lili laj, moje Dzieciąteczko,\nLili, lili laj, śliczne Paniąteczko.\nWszystko stworzenie, śpiewaj Panu swemu,\nPomóż radości wielkiej sercu memu.\nLi li li li laj, wielki królewicu,\nLi li li li laj, niebieski dziedzicu!\nSypcie się z nieba, śliczni aniołowie,\nŚpiewajcie Panu, niebiescy duchowie:\nLi li li li laj, mój wonny kwiateczku,\nLi li li li laj, w ubogim żłobeczku."
     },
     {
-      "id": "ss-017",
+      "id": "ss-016",
       "title": "Gdy ziemię cichym snem",
       "author": "sł. ks. Hieronim Chamski | muz. austriacka | wyk. Chór „Milenium”",
       "lyrics": "Gdy ziemię cichym snem okryła noc\nokazał nam Bóg dobroć swą i moc.\nPrzychodzi Boży Syn i stał się cud,\nŚwiat poznał, że zbawiony ludzki ród.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy Ci się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat.\nW stajence Dziecię śpi, to Boży Syn,\nOn życie dał na okup naszych win.\nMaryjo uproś nam, by Syn Twój Bóg\nOddalał od nas wszelki ból i głód.\nVenite a doremus Dominum!\nVenite a doremus Dominum!\nKłaniamy Ci się Chryste, Panie nasz,\nBo pragniesz zbawić nas i cały świat."
     },
     {
-      "id": "ss-018",
-      "title": "Hej, w dzień narodzenia",
+      "id": "ss-017",
+      "title": "Hej kolęda, kolęda",
       "author": "sł. XVII w. | muz. XVIII w. | wyk. Amelia Sobczyk",
       "lyrics": "Hej, w dzień narodzenia Syna Jedynego.\nOjca przedwiecznego, Boga prawdziwego.\nWesoło śpiewajmy,\nchwałę Bogu Dajmy.\nHej, kolęda, kolęda! (2x)\nPanna porodziła niebieskie Dzieciątko.\nW żłobie położyła małe Pacholątko.\nPasterze śpiewają,\nna multankach grają.\nHej, kolęda, kolęda! (2x)\nSkoro pastuszkowie o tym usłyszeli,\nzaraz do Betlejem czem prędzej bieżeli.\nWitając Dzieciątko,\nmałe Pacholątko.\nHej, kolęda, kolęda! (2x)\nKuba nieboraczek nierychło przybieżał.\nŚpieszno bardzo było, wszystkiego odbieżał.\nPanu nie miał co dać,\nkazali mu śpiewać.\nHej, kolęda, kolęda! (2x)\nDobył tak wdzięcznego głosu baraniego,\nże się Józef stary przestraszył od niego,\nJuż uciekać myśli,\nale drudzy przyszli.\nHej, kolęda, kolęda! (2x)"
     },
     {
-      "id": "ss-019",
+      "id": "ss-018",
       "title": "Jakaż to gwiazda",
       "author": "sł. Julia Goczałkowska | muz. ks. Odelgiewicz | wyk. Irena Santor",
       "lyrics": "Jakaż to gwiazda błyszczy na wschodzie,\ngwiazda nowego imienia?\nMędrcy wołają: ciesz się narodzie,\nto gwiazda twego zbawienia.\nBiegną królowie za jej promieniem,\na za królami tłum ludu,\nbo im ta gwiazda świeci zbawieniem,\nbo im zwiastuje cudów.\nTen, co nam później miał być przykładem\nw miłości i poświęceniu,\ndziś niezgłębionych wyroków śladem\nzrodzon w nędzy, poniżeniu.\nW garstce barłogu skrył świętą głowę,\npalmę światłości, męczeństwa,\nco światu życie miała dać nowe,\nnad błędem odnieść zwycięstwa.\nPanie, ta gwiazda, co mędrców wiodła\ndo Chrystusowej kołyski,\nniech nas do Twego prowadzi źródła,\nświatowe przyćmi połyski.\nDo ostatniego życia zaniku\nBoskiego światła udziela,\nbyśmy tam zaszli po jej promyku,\ndo świętych stóp Zbawiciela."
     },
     {
-      "id": "ss-020",
+      "id": "ss-019",
       "title": "Jakieś światło nad Betlejem",
       "author": "sł. tradycyjne | muz. tradycyjna | wyk. Marzena Pałka",
       "lyrics": "Jakieś światłość nad Betlejem się rozchodzi,\nw środku nocy przerażony świat się budzi.\nDzisiaj Chrystus tutaj właśnie się narodził,\ndo nas przyszedł, bo ukochał wszystkich ludzi.\nTeraz śpij, Dziecino mała.\nTeraz śpij, Dziecino miła.\nZiemia bogactw Ci nie dała,\nbo bez Ciebie biedną była.\nTeraz śpij, Dziecino mała.\nTeraz śpij, Dziecino miła.\nZiemia bogactw Ci nie dała,\nbo bez Ciebie biedną była.\nJuż pasterze, prości ludzie biegną z dala,\nOddać pokłon Tobie, Panu nad panami.\nMówią sobie: jakaż łaska nas spotkała,\nŻe Bóg przyszedł, że chce zostać razem z nami.\nTeraz śpij, Dziecino mała.\nTeraz śpij, Dziecino miła.\nZiemia bogactw Ci nie dała,\nbo bez Ciebie biedną była.\nTeraz śpij, Dziecino mała.\nTeraz śpij, Dziecino miła.\nZiemia bogactw Ci nie dała,\nbo bez Ciebie biedną była.\nZ wschodnich krain przyszli jeszcze Trzej Królowie.\nKażdy myślał coś wielkiego dziś zobaczę.\nLecz zdziwili się ci wielcy monarchowie,\nże ich Król jest malusieńki i że płacze.\nNie płacz już, Dziecino mała.\nNie płacz już, Dziecino miła.\nZiemia tym Cię zasmuciła,\nże tak mocno w grzechu tkwiła.\nNie płacz już, Dziecino mała.\nNie płacz już, Dziecino miła.\nZiemia bogactw Ci nie dała,\nbo bez Ciebie biedną była."
     },
     {
-      "id": "ss-021",
+      "id": "ss-020",
       "title": "Jezus malusieńki",
       "author": "sł. XVIII w. | muz. XVIII w. | wyk. GOLEC uORKIESTRA",
       "lyrics": "Jezus malusieńki\nleży wśród stajenki.\nPłacze z zimna, nie dała mu\nMatusia sukienki.\nPłacze z zimna, nie dała mu\nMatusia sukienki.\nBo uboga była,\nrąbek z głowy zdjęła,\nw który dziecię uwinąwszy,\nsiankiem Je okryła.\nW który dziecię uwinąwszy,\nsiankiem Je okryła.\nNie ma kolebeczki,\nani poduszeczki.\nWe żłobie Mu położyła\nsiana pod główeczki.\nWe żłobie Mu położyła\nsiana pod główeczki.\nGdy dziecina kwili,\npatrzy w każdej chwili,\nna dzieciątko boskie w żłóbku,\noko Jej nie myli.\nNa dzieciątko boskie w żłóbku,\noko Jej nie myli.\nPanienka truchleje,\na mówiąc łzy leje:\no mój synu! Wola Twoja,\nnie moja się dzieje.\nO mój synu! Wola Twoja,\nnie moja się dzieje.\nTylko nie płacz, proszę,\nbo żalu nie zniosę.\nDosyć go mam z męki Twojej,\nktórą w sercu noszę.\nDosyć go mam z męki Twojej,\nktórą w sercu noszę."
     },
     {
-      "id": "ss-022",
+      "id": "ss-021",
       "title": "Jezusa narodzonego",
       "author": "sł. Sz. Keller | muz. Franciszek Walczyński",
       "lyrics": "Jezusa narodzonego wszyscy witajmy;\nJemu po kolędzie dary nasze dajmy.\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\nOddajmy za złoto wiarę, czyniąc wyznanie,\nŻe to Bóg i człowiek prawy leży na sianie;\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\nOddajmy też za kadzidło Panu nadzieję,\nŻe Go będziem widzieć w niebie, mówiąc to śmiele;\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\nOddajmy za mirRę miłość na dowód tego,\nŻe Go nad wszystko kochamy, z serca całego;\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\nPrzyjmij, Jezu, na kolędę te nasze dary,\nPrzyjmij serca, dusze nasze za swe ofiary,\nByśmy kiedyś w niebie posiąść mogli Ciebie,\nPosiąść mogli Ciebie na wieki wieków.\nByśmy kiedyś w niebie posiąść mogli Ciebie,\nPosiąść mogli Ciebie na wieki wieków."
     },
     {
-      "id": "ss-023",
+      "id": "ss-022",
       "title": "Kolęda dla nieobecnych",
       "author": "sł. Zbigniew Preisner | muz. Zbigniew Preisner | wyk. Beata Robotycka",
       "lyrics": "A nadzieja znów wstąpi w nas,\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nw jeszcze jedno Boże Narodzenie.\nI choć przygasł Świąteczny gwar,\nbo zabrakło znów czyjegoś głosu.\nPrzyjdź tu do nas i z nami trwaj,\nW brew tak zwanej ironii losu.\nDaj nam wiarę, że to ma sens,\nże nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są dobrze im jest,\nbo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć.\nI tym razem będą żyć wiecznie.\nPrzyjdź na świat, by wyrównać rachunki strat.\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\ni zapomnieć, że są puste miejsca przy stole.\nA nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzyli kolejny raz,\nw jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nbo zabrakło znów czyjegoś głosu.\nPrzyjdź tu do nas i z nami trwaj,\nwbrew tak zwanej ironii losu.\nPrzyjdź na świat, by wyrównać rachunki strat.\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\ni zapomnieć, że są puste miejsca przy stole.\nPrzyjdź na świat, by wyrównać rachunki strat.\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\ni zapomnieć, że są puste miejsca przy stole."
     },
     {
-      "id": "ss-024",
+      "id": "ss-023",
       "title": "Lulajże Jezuniu",
       "author": "sł. XVIII w. | muz. XVIII w.",
       "lyrics": "Lulajże Jezuniu, moja perełko.\nLulaj ulubione me pieścidełko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nZamknijże znużone płaczem powieczki.\nUtulże zemdlone łkaniem usteczki.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, przyjemna oczom gwiazdeczko.\nLulaj, najśliczniejsze świata słoneczko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nMy z Tobą, tam w niebie, spocząć pragniemy.\nCiebie, tu na ziemi, kochać będziemy.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj."
     },
     {
-      "id": "ss-025",
+      "id": "ss-024",
       "title": "Mędrcy świata",
       "author": "sł. Stefan Bortkiewicz | muz. ks. Zygmunt Odelgiewicz",
       "lyrics": "Mędrcy świata, monarchowie,\ngdzie spiesznie dążycie?\nPowiedzcie nam, trzej królowie,\nchcecie widzieć Dziecię?\nOno w żłobie, nie ma tronu,\nni berła nie dzierży.\nA proroctwo Jego zgonu\njuż się w świecie szerzy.\nMędrcy świata, złość okrutna\ndziecię prześladuje.\nWieść okropna, wieść to smutna,\nHerod spisek knuje.\nNic monarchów nie odstrasza,\ndo Betlejem śpieszą.\nGwiazda Zbawcę im ogłasza,\nnadzieją się cieszą.\nPrzed Maryją stają społem,\nniosą Panu dary.\nPrzed Jezusem biją czołem,\nskładają ofiary.\nTrzykroć szczęśliwi królowie,\nktóż wam nie zazdrości?\nCóż my damy, kto nam powie,\npałając z miłości?\nTak, jak każą nam kapłani,\ndamy dar troisty:\nmodły, pracę niosąc w dani\ni żar serca czysty.\nTo kadzidło, mirrę, złoto\nniesiem, Jezu szczerze.\nCo dajemy Ci z ochotą,\nod nas przyjm w ofierze."
     },
     {
-      "id": "ss-026",
+      "id": "ss-025",
       "title": "Mizerna cicha stajenka licha",
       "author": "sł. XVIII w. | muz. XIX w.",
       "lyrics": "Mizerna, cicha, stajenka licha,\nPełna niebieskiej chwały,\nOto leżący, przed nami śpiący\nW promieniach Jezus mały.\nNad Nim Anieli w locie stanęli\nI pochyleni klęczą\nZ włosy złotymi, z skrzydły białymi,\nPod malowaną tęczą.\nWielkie zdziwienie: wszelkie stworzenie,\nCały świat orzeźwiony;\nMądrość Mądrości, Światłość Światłości,\nBóg-Człowiek tu wcielony.\nI oto mnodzy ludzie ubodzy\nRadzi oglądać Pana,\nPełni natchnienia, pewni zbawienia,\nUpadli na kolana."
     },
     {
-      "id": "ss-027",
+      "id": "ss-026",
       "title": "Nie było miejsca dla Ciebie",
       "author": "sł. XVIII w. | muz. XIX w.",
       "lyrics": "Nie było miejsca dla Ciebie\nw Betlejem w żadnej gospodzie,\ni narodziłeś się, Jezu,\nw stajni, w ubóstwie i chłodzie.\nNie było miejsca, choć zszedłeś\njako Zbawiciel na Ziemię,\nby wyrwać z czarta niewoli\nnieszczęsne Adama plemię.\nNie było miejsca, choć chciałeś\nludzkość przytulić do łona,\ni podać z krzyża grzesznikom\nzbawcze, skrwawione ramiona.\nNie było miejsca choć szedłeś\nogień miłości zapalić,\ni przez swą mękę najdroższą\nświat od zagłady ocalić.\nGdy liszki mają swe jamy\ni ptaszki swoje gniazdeczka,\ndla Ciebie brakło gospody,\nTyś musiał szukać żłóbeczka.\nA dzisiaj czemu wśród ludzi\ntyle łez, jęków, katuszy?\nBo nie ma miejsca dla Ciebie\nw niejednej człowieczej duszy."
     },
     {
-      "id": "ss-028",
+      "id": "ss-027",
       "title": "Oj maluśki, maluśki...",
       "author": "sł. XVIII w. | muz. XIX w.",
       "lyrics": "Oj maluśki, maluśki, maluśki\njako rekawicka,\nalbo li tyz jakoby, jakoby\nkawałecek smycka.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nCy nie lepiej by Tobie, by Tobie\nsiedzieć było w niebie?\nWsak Twój Tatuś kochany, kochany\nnie wyganiał Ciebie.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nTam Ci zawse słuzyły, słuzyły\nprześlicne anioły.\nA tu lezys sam jeden, sam jeden\njako palec goły.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nTam pijałeś ceć jakie, ceć jakie\nsłodkie małmazje.\nTu się Twoja gębusia, gębusia\nłez gorskich napije.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nTam wciornaska wygoda, wygoda,\na tu bieda wsędzie.\nTa Ci teraz dokuca, dokuca,\nta i potem będzie.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nTam Ty miałeś pościółkę, pościółkę\ni mietkie piernatki.\nTu na to Twej nie stanie, nie stanie\nubozuchnej Matki.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nTam kukiołki jadałeś, jadałeś\nz carnuską i miodem.\nTu się tylko zasilać, zasilać\nmusis samym głodem.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nHej, co się więc takiego, takiego\nTobie, Panie stało,\nześ się na ten kiepski świat, kiepski świat\nprzychodzić chciało?\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…"
     },
     {
-      "id": "ss-029",
+      "id": "ss-028",
       "title": "Pójdźmy wszyscy do stajenki",
       "author": "sł. XVIII w. | muz. Piotr Studziński",
       "lyrics": "Pójdźmy wszyscy do stajenki,\ndo Jezusa i Panienki.\nPowitajmy Maleńkiego\ni Maryję, matkę Jego.\nPowitajmy Maleńkiego\ni Maryję, matkę Jego.\nWitaj, Jezu ukochany,\nod Patryarchów czekany.\nOd Proroków ogłoszony,\nod narodów upragniony.\nOd Proroków ogłoszony,\nod narodów upragniony.\nWitaj, Dziecineczko w żłobie,\nwyznajemy Boga w Tobie.\nCoś się narodził tej nocy,\nbyś nas wyrwał z czarta mocy.\nCoś się narodził tej nocy,\nbyś nas wyrwał z czarta mocy.\nWitaj, Jezu nam zjawiony,\nwitaj, dwakroć narodzony.\nRaz z Ojca przed wieków wiekiem,\na teraz z Matki człowiekiem.\nRaz z Ojca przed wieków wiekiem,\na teraz z Matki człowiekiem.\nKtóż to słyszał takie dziwy?\nTyś człowiek i Bóg prawdziwy.\nTy łączysz w Boskiej Osobie\ndwie natury różne sobie.\nTy łączysz w Boskiej Osobie\ndwie natury różne sobie.\nO szczęśliwi pastuszkowie,\nktóż radość waszą wypowie!\nCzego Ojcowie żądali,\nwyście pierwsi oglądali.\nCzego Ojcowie żądali,\nwyście pierwsi oglądali.\nO Jezu, nasze kochanie,\nczemu nad niebios mieszkanie.\nPrzekładasz nędzę, ubóstwo,\ni wyniszczasz swoje Bóstwo?\nPrzekładasz nędzę, ubóstwo,\ni wyniszczasz swoje Bóstwo?\nMiłości to Twojej dzieło\nz miłości początek wzięło.\nByś nas zrównał z Aniołami,\nponiżasz się między nami.\nByś nas zrównał z Aniołami,\nponiżasz się między nami.\nSpraw to, Jezu, Boskie Dziecię.\nNiech Cię kochamy nad życie.\nNiech miłością odwdzięczamy\nmiłość, której doznawamy.\nNiech miłością odwdzięczamy\nMiłość, której doznawamy.\nŚwięta Panno, Twa przyczyna\nniech nam wyjedna u Syna.\nBy to Jego narodzenie\nzapewniło nam zbawienie.\nBy to Jego narodzenie\nzapewniło nam zbawienie."
     },
     {
-      "id": "ss-030",
+      "id": "ss-029",
       "title": "Przybieżeli do Betlejem pasterze",
       "author": "sł.??? | muz. ???",
       "lyrics": "Przybieżeli do Betlejem pasterze,\ngrając skocznie Dzieciąteczku na lirze.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nOddawali swe ukłony w pokorze\nTobie, z serca ochotnego, o Boże!\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nAnioł Pański sam ogłosił te dziwy,\nktórych oni nie słyszeli, jak żywi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nI Anieli gromadami pilnują,\nPanna czysta wraz z Józefem piastują.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nPoznali Go Mesjaszem być prawym,\nnarodzonym dzisiaj Panem łaskawym.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nMy Go także Bogiem, Zbawcą już znamy\ni z całego serca wszyscy kochamy.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi."
     },
     {
-      "id": "ss-031",
+      "id": "ss-030",
       "title": "Triumfy Króla niebieskiego",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Triumfy Króla niebieskiego\nZstąpiły z nieba wysokiego.\nPobudziły pasterzów,\nDobytku swego stróżów,\nŚpiewaniem, śpiewaniem, śpiewaniem.\nChwała bądź Bogu w wysokości,\nA ludziom pokój na niskości.\nNarodził się Zbawiciel,\nDusz ludzkich Odkupiciel,\nNa ziemi, na ziemi, na ziemi.\nZrodziła Maryja Dziewica\nWiecznego Boga bez rodzica,\nBy nas z piekła wybawił,\nA w niebieskich postawił.\nPałacach, pałacach, pałacach.\nPasterze w podziwieniu stają,\nTriumfu przyczynę badają,\nCo się nowego dzieje,\nŻe tak światłość jaśnieje.\nNie wiedzą, nie wiedzą, nie wiedzą.\nŻe to Bóg, gdy się dowiedzieli,\nSwej trzody w polu odbieżeli,\nŚpiesząc na powitanie\nDo Betlejemskiej stajni.\nDzieciątka, Dzieciątka, Dzieciątka.\nNiebieskim światłem oświeceni,\npokornie przed nim uniżeni,\nBogiem Go być prawdziwym\nz serca afektem żywym.\nWyznają, wyznają, wyznają.\nI które mieli z sobą dary\nDzieciątku dają na ofiary:\nprzyjmij, o Narodzony\nnas i dar przyniesiony.\nZ ochotą, z ochotą, z ochotą."
     },
     {
-      "id": "ss-032",
+      "id": "ss-031",
       "title": "W dzień Bożego Narodzenia",
       "author": "sł. tradycyjne | muz. tradycyjna",
       "lyrics": "W dzień Bożego Narodzenia,\nRadość wszelkiego stworzenia\nAniołowie się radują,\nJezusowi wyśpiewują, wyśpiewują.\nNiesłychana to nowina,\nPanna porodziła Syna,\nSyna Jednorodzonego,\nBoga Ojca niebieskiego, niebieskiego.\nTo Anieli oznajmują,\nDo Betlejem pokazują,\nGdzie narodził się Zbawiciel,\nWszego świata Odkupiciel, Odkupiciel.\nGdy pasterze usłyszeli,\nDo stajenki pobieżeli,\nDzieciąteczku się kłaniają,\nPodarunki oddawają, oddawają.\nChwała Bogu niechaj będzie\nW niebie i na ziemi, wszędzie\nZ Aniołami się radujmy,\nJezusowi wyśpiewujmy, wyśpiewujmy"
     },
     {
-      "id": "ss-033",
+      "id": "ss-032",
       "title": "W żłobie leży",
       "author": "sł. ks. Piotr Skarga | muz. XVIII w.",
       "lyrics": "W żłobie leży, któż pobieży\nkolędować Małemu.\nJezusowi Chrystusowi\ndziś do nas zesłanemu?\nPastuszkowie przybywajcie,\njemu wdzięcznie przygrywajcie,\njako Panu swojemu.\nMy zaś sami z piosneczkami\nza wami pośpieszymy.\nA tak tego Maleńkiego\nniech wszyscy zobaczymy.\nJak ubogo narodzony,\npłacze w stajni położony,\nwięc Go dziś ucieszymy.\nNaprzód tedy, niechaj wszędy\nzabrzmi świat w wesołości.\nŻe posłany, nam jest dany\nEmanuel w niskości.\nJego tedy przywitajmy,\nz Aniołami zaśpiewajmy:\n„Chwała na wysokości”.\nWitaj, Panie, cóż się stanie\nże rozkosze niebieskie,\nopuściłeś, a zstąpiłeś\nna te niskości ziemskie.\n„Miłość moja to sprawiła,\nby człowieka wywyższyła,\npod nieba empirejskie”."
     },
     {
-      "id": "ss-034",
+      "id": "ss-033",
       "title": "Wesołą nowinę",
       "author": "sł. tradycyjne | muz. tradycyjna",
       "lyrics": "Wesołą nowinę, bracia, słuchajcie.\nNiebieską Dziecinę ze mną witajcie.\nJak miła ta nowina?\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nBogu chwałę wznosząc na wysokości\npokój ludziom głoszą duchy świętości.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nPanna nam powiła Boskie Dzieciątko\npokłonem uczciła to Niemowlątko.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nKtórego zrodziła, Bogiem uznała\ni panną jak była, Panną została.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nUbodzy pasterze pierwsi przybyli\nJezusowi Panu pokłon złożyli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli."
     },
     {
-      "id": "ss-035",
+      "id": "ss-034",
       "title": "Wśród nocnej ciszy",
       "author": "sł. XVIII w. | muz. XIX w.",
       "lyrics": "Wśród nocnej ciszy,\ngłos się rozchodzi.\nWstańcie pasterze,\nBóg się wam rodzi!\nCzym prędzej się wybierajcie,\ndo Betlejem pospieszajcie,\nprzywitać Pana.\nCzym prędzej się wybierajcie,\ndo Betlejem pospieszajcie,\nprzywitać Pana.\nPoszli, znaleźli\nDzieciątko w żłobie.\nZ wszystkimi znaki,\ndanymi sobie.\nJako Bogu cześć Mu dali,\na witając zawołali,\nz wielkiej radości.\nJako Bogu cześć Mu dali,\na witając zawołali,\nz wielkiej radości.\n„Ach witaj, Zbawco;\nz dawna żądany.\nTyle tysięcy lat\nwyglądany!\nNa Ciebie króle, prorocy,\nczekali, a Tyś tej nocy -\nnam się objawił.\nNa Ciebie króle, prorocy,\nczekali, a Tyś tej nocy -\nnam się objawił.\nI my czekamy\nna Ciebie, Pana.\nA skoro przyjdziesz\nna głos kapłana.\nPadniemy na twarz przed Tobą,\nwierząc, żeś jest pod osłoną,\nchleba i wina.\nPadniemy na twarz przed Tobą,\nwierząc, żeś jest pod osłoną,\nchleba i wina."
+    },
+    {
+      "id": "ss-035",
+      "title": "Z narodzenia Pana",
+      "author": "sł. …. | muz. …. | wyk. Amelia Sobczyk",
+      "lyrics": "Z narodzenia Pana dzień dziś wesoły,\nWyśpiewują chwałę Bogu żywioły!\nRadość ludzi wszędzie słynie,\nAnioł budzi przy dolinie\nPasterzy, co paśli pod borem woły!\nWypada wśród nocy ogień z obłoku!\nDumają pasterze w takim widoku.\nKażdy pyta, co się dzieje,\nCzy nie świta, czy nie dnieje,\nSkąd ta łuna bije, tak miła oku?\nAle gdy anielskie głosy słyszeli,\nZaraz do Betlejem prosto bieżeli.\nTam witali w żłobie Pana,\nPoklękali na kolana\nI oddali dary, co z sobą wzięli.\nPotem wykrzyknęli w głos na przemiany:\n- Żyj, Jezu maleńki, na świat wydany.\nBądź Ci, Panie, od nas chwała\nNieustannie, wiecznie trwała.\nŻyj, żyj, Zbawicielu, z nieba zesłany.\nOdchodzą z Betlejem pełni wesela,\nŻe już Bóg wysłuchał próśb Izraela!\nGdyż tej nocy to widzieli,\nCo prorocy widzieć chcieli,\nW ciele ludzkim Boga i Zbawiciela.\nI my z pastuszkami dziś się radujmy,\nChwałę z aniołami wraz wyśpiewujmy!\nBo ten Jezus, z nieba dany,\nWeźmie nas między niebiany,\nTylko Go z całego serca miłujmy!"
     }
   ]
 }
