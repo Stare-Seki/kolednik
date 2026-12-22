@@ -1,6 +1,6 @@
 {
   "wersja": "2026.1204",
-  "liczba_piosenek": 35,
+  "liczba_piosenek": 37,
   "piosenki": [
     {
       "id": "ss-001",
@@ -4996,6 +4996,408 @@
     },
     {
       "id": "ss-023",
+      "tytul": "Kolęda Starych Sęków",
+      "title": "Kolęda Starych Sęków",
+      "autorzy_i_informacje": [
+        "sł. AI (suno.com)",
+        "muz. AI (suno.com)",
+        "wyk. AI (suno.com)"
+      ],
+      "tekst": "Za oknami cichy śnieg\nprzykrył ścieżki, dachy, drzewa,\nw domu płonie ciepły blask,\na nad stołem kolęda śpiewa.\nStare Sęki znów są tu,\nramię w ramię, jak za dawnych lat,\nŁowyń nosi w sercach nasz\nobozowy, dawny świat.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nNa wyjazdach, pośród dróg,\nprzy rozmowach długich, jasnych,\nkażdy wnosi własny śmiech,\na wspomnienia rosną w nas.\nGenia z Konradem dziś\nzapraszają — stół już czeka,\nbliscy, druhny, druhowie,\na za drzwiami noc daleka.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nW tę magiczną, dobrą noc\nniech przyjaźń trwa przez cały rok,\nStare Sęki, wspólny krąg —\nniech kolęda niesie dom.",
+      "lyrics": "Za oknami cichy śnieg\nprzykrył ścieżki, dachy, drzewa,\nw domu płonie ciepły blask,\na nad stołem kolęda śpiewa.\nStare Sęki znów są tu,\nramię w ramię, jak za dawnych lat,\nŁowyń nosi w sercach nasz\nobozowy, dawny świat.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nNa wyjazdach, pośród dróg,\nprzy rozmowach długich, jasnych,\nkażdy wnosi własny śmiech,\na wspomnienia rosną w nas.\nGenia z Konradem dziś\nzapraszają — stół już czeka,\nbliscy, druhny, druhowie,\na za drzwiami noc daleka.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nW tę magiczną, dobrą noc\nniech przyjaźń trwa przez cały rok,\nStare Sęki, wspólny krąg —\nniech kolęda niesie dom.",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Za oknami cichy śnieg",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "przykrył ścieżki, dachy, drzewa,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "w domu płonie ciepły blask,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "a nad stołem kolęda śpiewa.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Stare Sęki znów są tu,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "ramię w ramię, jak za dawnych lat,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Łowyń nosi w sercach nasz",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "obozowy, dawny świat.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Niech kolęda niesie się,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech życzliwość łączy nas,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "przyjaciele, rodziny —",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech rozjaśni święta czas.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Zaśpiewajmy razem dziś,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech popłynie dobry ton,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Boże Narodzenie jest",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "bliskością serc i ciepłem rąk.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Na wyjazdach, pośród dróg,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "przy rozmowach długich, jasnych,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "każdy wnosi własny śmiech,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "a wspomnienia rosną w nas.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Genia z Konradem dziś",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "zapraszają — stół już czeka,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "bliscy, druhny, druhowie,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "a za drzwiami noc daleka.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Niech kolęda niesie się,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech życzliwość łączy nas,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "przyjaciele, rodziny —",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech rozjaśni święta czas.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Zaśpiewajmy razem dziś,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech popłynie dobry ton,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Boże Narodzenie jest",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "bliskością serc i ciepłem rąk.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W tę magiczną, dobrą noc",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "niech przyjaźń trwa przez cały rok,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Stare Sęki, wspólny krąg —",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "niech kolęda niesie dom.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        }
+      ],
+      "mp3": "koleda-starych-sekow.mp3"
+    },
+    {
+      "id": "ss-024",
+      "tytul": "Kolęda w kręgu ILiM",
+      "title": "Kolęda w kręgu ILiM",
+      "autorzy_i_informacje": [
+        "sł. AI (suno.com)",
+        "muz. AI (suno.com)",
+        "wyk. AI (suno.com)"
+      ],
+      "tekst": "Po latach pracy, pośród ksiąg i dróg,\nInstytut Logistyki znał nasz trud.\nDziś wolny ranek cicho wita dzień,\na w oknach srebrzy się grudniowy cień.\nNiech kolęda niesie się przez dom,\nniech życzliwość zasiądzie z nami w krąg.\nRodzina, przyjaciele, wspólny śpiew—\nBoże Narodzenie rozjaśnia serc nam treść.\nPrzy stole miejsce każdy dla nas ma,\na dawna przyjaźń wciąż ten sam ma blask.\nKrysia zaprasza, znów spotyka nas,\ni dobre słowo płynie pośród nas.\nNiech kolęda niesie się przez dom,\nniech życzliwość zasiądzie z nami w krąg.\nRodzina, przyjaciele, wspólny śpiew—\nBoże Narodzenie rozjaśnia serc nam treść.\nZa oknem płatek tańczy, cichnie świat,\nprzy bliskich każdy dzień ma piękny kształt.\nNiech wspólne chwile płyną, ile tchu,\na dobro wraca do nas znów i znów.\nNiech kolęda niesie się przez dom,\nniech życzliwość zasiądzie z nami w krąg.\nRodzina, przyjaciele, wspólny śpiew—\nBoże Narodzenie rozjaśnia serc nam treść.\nPrzyjaciel przyjacielowi poda dłoń,\nniech ta magiczna noc zostanie z nami wciąż.",
+      "lyrics": "Po latach pracy, pośród ksiąg i dróg,\nInstytut Logistyki znał nasz trud.\nDziś wolny ranek cicho wita dzień,\na w oknach srebrzy się grudniowy cień.\nNiech kolęda niesie się przez dom,\nniech życzliwość zasiądzie z nami w krąg.\nRodzina, przyjaciele, wspólny śpiew—\nBoże Narodzenie rozjaśnia serc nam treść.\nPrzy stole miejsce każdy dla nas ma,\na dawna przyjaźń wciąż ten sam ma blask.\nKrysia zaprasza, znów spotyka nas,\ni dobre słowo płynie pośród nas.\nNiech kolęda niesie się przez dom,\nniech życzliwość zasiądzie z nami w krąg.\nRodzina, przyjaciele, wspólny śpiew—\nBoże Narodzenie rozjaśnia serc nam treść.\nZa oknem płatek tańczy, cichnie świat,\nprzy bliskich każdy dzień ma piękny kształt.\nNiech wspólne chwile płyną, ile tchu,\na dobro wraca do nas znów i znów.\nNiech kolęda niesie się przez dom,\nniech życzliwość zasiądzie z nami w krąg.\nRodzina, przyjaciele, wspólny śpiew—\nBoże Narodzenie rozjaśnia serc nam treść.\nPrzyjaciel przyjacielowi poda dłoń,\nniech ta magiczna noc zostanie z nami wciąż.",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Po latach pracy, pośród ksiąg i dróg,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Instytut Logistyki znał nasz trud.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Dziś wolny ranek cicho wita dzień,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "a w oknach srebrzy się grudniowy cień.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Niech kolęda niesie się przez dom,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech życzliwość zasiądzie z nami w krąg.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Rodzina, przyjaciele, wspólny śpiew—",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Boże Narodzenie rozjaśnia serc nam treść.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Przy stole miejsce każdy dla nas ma,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "a dawna przyjaźń wciąż ten sam ma blask.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Krysia zaprasza, znów spotyka nas,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "i dobre słowo płynie pośród nas.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Niech kolęda niesie się przez dom,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech życzliwość zasiądzie z nami w krąg.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Rodzina, przyjaciele, wspólny śpiew—",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Boże Narodzenie rozjaśnia serc nam treść.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Za oknem płatek tańczy, cichnie świat,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "przy bliskich każdy dzień ma piękny kształt.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Niech wspólne chwile płyną, ile tchu,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "a dobro wraca do nas znów i znów.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Niech kolęda niesie się przez dom,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech życzliwość zasiądzie z nami w krąg.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Rodzina, przyjaciele, wspólny śpiew—",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Boże Narodzenie rozjaśnia serc nam treść.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Przyjaciel przyjacielowi poda dłoń,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "niech ta magiczna noc zostanie z nami wciąż.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        }
+      ],
+      "mp3": "koleda-w-kregu-ilim.mp3"
+    },
+    {
+      "id": "ss-025",
       "tytul": "Lulajże Jezuniu",
       "title": "Lulajże Jezuniu",
       "autorzy_i_informacje": [
@@ -5248,7 +5650,7 @@
       ]
     },
     {
-      "id": "ss-024",
+      "id": "ss-026",
       "tytul": "Mędrcy świata",
       "title": "Mędrcy świata",
       "autorzy_i_informacje": [
@@ -5453,7 +5855,7 @@
       ]
     },
     {
-      "id": "ss-025",
+      "id": "ss-027",
       "tytul": "Mizerna cicha stajenka licha",
       "title": "Mizerna cicha stajenka licha",
       "autorzy_i_informacje": [
@@ -5562,7 +5964,7 @@
       ]
     },
     {
-      "id": "ss-026",
+      "id": "ss-028",
       "tytul": "Nie było miejsca dla Ciebie",
       "title": "Nie było miejsca dla Ciebie",
       "autorzy_i_informacje": [
@@ -5719,7 +6121,7 @@
       ]
     },
     {
-      "id": "ss-027",
+      "id": "ss-029",
       "tytul": "Oj maluśki, maluśki...",
       "title": "Oj maluśki, maluśki...",
       "autorzy_i_informacje": [
@@ -6212,7 +6614,7 @@
       ]
     },
     {
-      "id": "ss-028",
+      "id": "ss-030",
       "tytul": "Pójdźmy wszyscy do stajenki",
       "title": "Pójdźmy wszyscy do stajenki",
       "autorzy_i_informacje": [
@@ -6585,7 +6987,7 @@
       ]
     },
     {
-      "id": "ss-029",
+      "id": "ss-031",
       "tytul": "Przybieżeli do Betlejem pasterze",
       "title": "Przybieżeli do Betlejem pasterze",
       "autorzy_i_informacje": [
@@ -6886,7 +7288,7 @@
       ]
     },
     {
-      "id": "ss-030",
+      "id": "ss-032",
       "tytul": "Triumfy Króla niebieskiego",
       "title": "Triumfy Króla niebieskiego",
       "autorzy_i_informacje": [
@@ -7109,7 +7511,7 @@
       ]
     },
     {
-      "id": "ss-031",
+      "id": "ss-033",
       "tytul": "W dzień Bożego Narodzenia",
       "title": "W dzień Bożego Narodzenia",
       "autorzy_i_informacje": [
@@ -7242,7 +7644,7 @@
       ]
     },
     {
-      "id": "ss-032",
+      "id": "ss-034",
       "tytul": "W żłobie leży",
       "title": "W żłobie leży",
       "autorzy_i_informacje": [
@@ -7423,7 +7825,7 @@
       ]
     },
     {
-      "id": "ss-033",
+      "id": "ss-035",
       "tytul": "Wesołą nowinę",
       "title": "Wesołą nowinę",
       "autorzy_i_informacje": [
@@ -7676,7 +8078,7 @@
       ]
     },
     {
-      "id": "ss-034",
+      "id": "ss-036",
       "tytul": "Wśród nocnej ciszy",
       "title": "Wśród nocnej ciszy",
       "autorzy_i_informacje": [
@@ -7929,7 +8331,7 @@
       ]
     },
     {
-      "id": "ss-035",
+      "id": "ss-037",
       "tytul": "Z narodzenia Pana",
       "title": "Z narodzenia Pana",
       "autorzy_i_informacje": [
@@ -8259,78 +8661,90 @@
     },
     {
       "id": "ss-023",
+      "title": "Kolęda Starych Sęków",
+      "author": "sł. AI (suno.com) | muz. AI (suno.com) | wyk. AI (suno.com)",
+      "lyrics": "Za oknami cichy śnieg\nprzykrył ścieżki, dachy, drzewa,\nw domu płonie ciepły blask,\na nad stołem kolęda śpiewa.\nStare Sęki znów są tu,\nramię w ramię, jak za dawnych lat,\nŁowyń nosi w sercach nasz\nobozowy, dawny świat.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nNa wyjazdach, pośród dróg,\nprzy rozmowach długich, jasnych,\nkażdy wnosi własny śmiech,\na wspomnienia rosną w nas.\nGenia z Konradem dziś\nzapraszają — stół już czeka,\nbliscy, druhny, druhowie,\na za drzwiami noc daleka.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nW tę magiczną, dobrą noc\nniech przyjaźń trwa przez cały rok,\nStare Sęki, wspólny krąg —\nniech kolęda niesie dom."
+    },
+    {
+      "id": "ss-024",
+      "title": "Kolęda w kręgu ILiM",
+      "author": "sł. AI (suno.com) | muz. AI (suno.com) | wyk. AI (suno.com)",
+      "lyrics": "Po latach pracy, pośród ksiąg i dróg,\nInstytut Logistyki znał nasz trud.\nDziś wolny ranek cicho wita dzień,\na w oknach srebrzy się grudniowy cień.\nNiech kolęda niesie się przez dom,\nniech życzliwość zasiądzie z nami w krąg.\nRodzina, przyjaciele, wspólny śpiew—\nBoże Narodzenie rozjaśnia serc nam treść.\nPrzy stole miejsce każdy dla nas ma,\na dawna przyjaźń wciąż ten sam ma blask.\nKrysia zaprasza, znów spotyka nas,\ni dobre słowo płynie pośród nas.\nNiech kolęda niesie się przez dom,\nniech życzliwość zasiądzie z nami w krąg.\nRodzina, przyjaciele, wspólny śpiew—\nBoże Narodzenie rozjaśnia serc nam treść.\nZa oknem płatek tańczy, cichnie świat,\nprzy bliskich każdy dzień ma piękny kształt.\nNiech wspólne chwile płyną, ile tchu,\na dobro wraca do nas znów i znów.\nNiech kolęda niesie się przez dom,\nniech życzliwość zasiądzie z nami w krąg.\nRodzina, przyjaciele, wspólny śpiew—\nBoże Narodzenie rozjaśnia serc nam treść.\nPrzyjaciel przyjacielowi poda dłoń,\nniech ta magiczna noc zostanie z nami wciąż."
+    },
+    {
+      "id": "ss-025",
       "title": "Lulajże Jezuniu",
       "author": "sł. XVIII w. | muz. XVIII w.",
       "lyrics": "Lulajże Jezuniu, moja perełko.\nLulaj ulubione me pieścidełko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nZamknijże znużone płaczem powieczki.\nUtulże zemdlone łkaniem usteczki.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, przyjemna oczom gwiazdeczko.\nLulaj, najśliczniejsze świata słoneczko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nMy z Tobą, tam w niebie, spocząć pragniemy.\nCiebie, tu na ziemi, kochać będziemy.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj."
     },
     {
-      "id": "ss-024",
+      "id": "ss-026",
       "title": "Mędrcy świata",
       "author": "sł. Stefan Bortkiewicz | muz. ks. Zygmunt Odelgiewicz",
       "lyrics": "Mędrcy świata, monarchowie,\ngdzie spiesznie dążycie?\nPowiedzcie nam, trzej królowie,\nchcecie widzieć Dziecię?\nOno w żłobie, nie ma tronu,\nni berła nie dzierży.\nA proroctwo Jego zgonu\njuż się w świecie szerzy.\nMędrcy świata, złość okrutna\ndziecię prześladuje.\nWieść okropna, wieść to smutna,\nHerod spisek knuje.\nNic monarchów nie odstrasza,\ndo Betlejem śpieszą.\nGwiazda Zbawcę im ogłasza,\nnadzieją się cieszą.\nPrzed Maryją stają społem,\nniosą Panu dary.\nPrzed Jezusem biją czołem,\nskładają ofiary.\nTrzykroć szczęśliwi królowie,\nktóż wam nie zazdrości?\nCóż my damy, kto nam powie,\npałając z miłości?\nTak, jak każą nam kapłani,\ndamy dar troisty:\nmodły, pracę niosąc w dani\ni żar serca czysty.\nTo kadzidło, mirrę, złoto\nniesiem, Jezu szczerze.\nCo dajemy Ci z ochotą,\nod nas przyjm w ofierze."
     },
     {
-      "id": "ss-025",
+      "id": "ss-027",
       "title": "Mizerna cicha stajenka licha",
       "author": "sł. XVIII w. | muz. XIX w.",
       "lyrics": "Mizerna, cicha, stajenka licha,\nPełna niebieskiej chwały,\nOto leżący, przed nami śpiący\nW promieniach Jezus mały.\nNad Nim Anieli w locie stanęli\nI pochyleni klęczą\nZ włosy złotymi, z skrzydły białymi,\nPod malowaną tęczą.\nWielkie zdziwienie: wszelkie stworzenie,\nCały świat orzeźwiony;\nMądrość Mądrości, Światłość Światłości,\nBóg-Człowiek tu wcielony.\nI oto mnodzy ludzie ubodzy\nRadzi oglądać Pana,\nPełni natchnienia, pewni zbawienia,\nUpadli na kolana."
     },
     {
-      "id": "ss-026",
+      "id": "ss-028",
       "title": "Nie było miejsca dla Ciebie",
       "author": "sł. XVIII w. | muz. XIX w.",
       "lyrics": "Nie było miejsca dla Ciebie\nw Betlejem w żadnej gospodzie,\ni narodziłeś się, Jezu,\nw stajni, w ubóstwie i chłodzie.\nNie było miejsca, choć zszedłeś\njako Zbawiciel na Ziemię,\nby wyrwać z czarta niewoli\nnieszczęsne Adama plemię.\nNie było miejsca, choć chciałeś\nludzkość przytulić do łona,\ni podać z krzyża grzesznikom\nzbawcze, skrwawione ramiona.\nNie było miejsca choć szedłeś\nogień miłości zapalić,\ni przez swą mękę najdroższą\nświat od zagłady ocalić.\nGdy liszki mają swe jamy\ni ptaszki swoje gniazdeczka,\ndla Ciebie brakło gospody,\nTyś musiał szukać żłóbeczka.\nA dzisiaj czemu wśród ludzi\ntyle łez, jęków, katuszy?\nBo nie ma miejsca dla Ciebie\nw niejednej człowieczej duszy."
     },
     {
-      "id": "ss-027",
+      "id": "ss-029",
       "title": "Oj maluśki, maluśki...",
       "author": "sł. XVIII w. | muz. XIX w.",
       "lyrics": "Oj maluśki, maluśki, maluśki\njako rekawicka,\nalbo li tyz jakoby, jakoby\nkawałecek smycka.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nCy nie lepiej by Tobie, by Tobie\nsiedzieć było w niebie?\nWsak Twój Tatuś kochany, kochany\nnie wyganiał Ciebie.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nTam Ci zawse słuzyły, słuzyły\nprześlicne anioły.\nA tu lezys sam jeden, sam jeden\njako palec goły.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nTam pijałeś ceć jakie, ceć jakie\nsłodkie małmazje.\nTu się Twoja gębusia, gębusia\nłez gorskich napije.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nTam wciornaska wygoda, wygoda,\na tu bieda wsędzie.\nTa Ci teraz dokuca, dokuca,\nta i potem będzie.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nTam Ty miałeś pościółkę, pościółkę\ni mietkie piernatki.\nTu na to Twej nie stanie, nie stanie\nubozuchnej Matki.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nTam kukiołki jadałeś, jadałeś\nz carnuską i miodem.\nTu się tylko zasilać, zasilać\nmusis samym głodem.\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nHej, co się więc takiego, takiego\nTobie, Panie stało,\nześ się na ten kiepski świat, kiepski świat\nprzychodzić chciało?\nLililililaj, lililaj, lililaj\nalbo:\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…"
     },
     {
-      "id": "ss-028",
+      "id": "ss-030",
       "title": "Pójdźmy wszyscy do stajenki",
       "author": "sł. XVIII w. | muz. Piotr Studziński",
       "lyrics": "Pójdźmy wszyscy do stajenki,\ndo Jezusa i Panienki.\nPowitajmy Maleńkiego\ni Maryję, matkę Jego.\nPowitajmy Maleńkiego\ni Maryję, matkę Jego.\nWitaj, Jezu ukochany,\nod Patryarchów czekany.\nOd Proroków ogłoszony,\nod narodów upragniony.\nOd Proroków ogłoszony,\nod narodów upragniony.\nWitaj, Dziecineczko w żłobie,\nwyznajemy Boga w Tobie.\nCoś się narodził tej nocy,\nbyś nas wyrwał z czarta mocy.\nCoś się narodził tej nocy,\nbyś nas wyrwał z czarta mocy.\nWitaj, Jezu nam zjawiony,\nwitaj, dwakroć narodzony.\nRaz z Ojca przed wieków wiekiem,\na teraz z Matki człowiekiem.\nRaz z Ojca przed wieków wiekiem,\na teraz z Matki człowiekiem.\nKtóż to słyszał takie dziwy?\nTyś człowiek i Bóg prawdziwy.\nTy łączysz w Boskiej Osobie\ndwie natury różne sobie.\nTy łączysz w Boskiej Osobie\ndwie natury różne sobie.\nO szczęśliwi pastuszkowie,\nktóż radość waszą wypowie!\nCzego Ojcowie żądali,\nwyście pierwsi oglądali.\nCzego Ojcowie żądali,\nwyście pierwsi oglądali.\nO Jezu, nasze kochanie,\nczemu nad niebios mieszkanie.\nPrzekładasz nędzę, ubóstwo,\ni wyniszczasz swoje Bóstwo?\nPrzekładasz nędzę, ubóstwo,\ni wyniszczasz swoje Bóstwo?\nMiłości to Twojej dzieło\nz miłości początek wzięło.\nByś nas zrównał z Aniołami,\nponiżasz się między nami.\nByś nas zrównał z Aniołami,\nponiżasz się między nami.\nSpraw to, Jezu, Boskie Dziecię.\nNiech Cię kochamy nad życie.\nNiech miłością odwdzięczamy\nmiłość, której doznawamy.\nNiech miłością odwdzięczamy\nMiłość, której doznawamy.\nŚwięta Panno, Twa przyczyna\nniech nam wyjedna u Syna.\nBy to Jego narodzenie\nzapewniło nam zbawienie.\nBy to Jego narodzenie\nzapewniło nam zbawienie."
     },
     {
-      "id": "ss-029",
+      "id": "ss-031",
       "title": "Przybieżeli do Betlejem pasterze",
       "author": "sł.??? | muz. ???",
       "lyrics": "Przybieżeli do Betlejem pasterze,\ngrając skocznie Dzieciąteczku na lirze.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nOddawali swe ukłony w pokorze\nTobie, z serca ochotnego, o Boże!\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nAnioł Pański sam ogłosił te dziwy,\nktórych oni nie słyszeli, jak żywi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nI Anieli gromadami pilnują,\nPanna czysta wraz z Józefem piastują.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nPoznali Go Mesjaszem być prawym,\nnarodzonym dzisiaj Panem łaskawym.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nMy Go także Bogiem, Zbawcą już znamy\ni z całego serca wszyscy kochamy.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi."
     },
     {
-      "id": "ss-030",
+      "id": "ss-032",
       "title": "Triumfy Króla niebieskiego",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Triumfy Króla niebieskiego\nZstąpiły z nieba wysokiego.\nPobudziły pasterzów,\nDobytku swego stróżów,\nŚpiewaniem, śpiewaniem, śpiewaniem.\nChwała bądź Bogu w wysokości,\nA ludziom pokój na niskości.\nNarodził się Zbawiciel,\nDusz ludzkich Odkupiciel,\nNa ziemi, na ziemi, na ziemi.\nZrodziła Maryja Dziewica\nWiecznego Boga bez rodzica,\nBy nas z piekła wybawił,\nA w niebieskich postawił.\nPałacach, pałacach, pałacach.\nPasterze w podziwieniu stają,\nTriumfu przyczynę badają,\nCo się nowego dzieje,\nŻe tak światłość jaśnieje.\nNie wiedzą, nie wiedzą, nie wiedzą.\nŻe to Bóg, gdy się dowiedzieli,\nSwej trzody w polu odbieżeli,\nŚpiesząc na powitanie\nDo Betlejemskiej stajni.\nDzieciątka, Dzieciątka, Dzieciątka.\nNiebieskim światłem oświeceni,\npokornie przed nim uniżeni,\nBogiem Go być prawdziwym\nz serca afektem żywym.\nWyznają, wyznają, wyznają.\nI które mieli z sobą dary\nDzieciątku dają na ofiary:\nprzyjmij, o Narodzony\nnas i dar przyniesiony.\nZ ochotą, z ochotą, z ochotą."
     },
     {
-      "id": "ss-031",
+      "id": "ss-033",
       "title": "W dzień Bożego Narodzenia",
       "author": "sł. tradycyjne | muz. tradycyjna",
       "lyrics": "W dzień Bożego Narodzenia,\nRadość wszelkiego stworzenia\nAniołowie się radują,\nJezusowi wyśpiewują, wyśpiewują.\nNiesłychana to nowina,\nPanna porodziła Syna,\nSyna Jednorodzonego,\nBoga Ojca niebieskiego, niebieskiego.\nTo Anieli oznajmują,\nDo Betlejem pokazują,\nGdzie narodził się Zbawiciel,\nWszego świata Odkupiciel, Odkupiciel.\nGdy pasterze usłyszeli,\nDo stajenki pobieżeli,\nDzieciąteczku się kłaniają,\nPodarunki oddawają, oddawają.\nChwała Bogu niechaj będzie\nW niebie i na ziemi, wszędzie\nZ Aniołami się radujmy,\nJezusowi wyśpiewujmy, wyśpiewujmy"
     },
     {
-      "id": "ss-032",
+      "id": "ss-034",
       "title": "W żłobie leży",
       "author": "sł. ks. Piotr Skarga | muz. XVIII w.",
       "lyrics": "W żłobie leży, któż pobieży\nkolędować Małemu.\nJezusowi Chrystusowi\ndziś do nas zesłanemu?\nPastuszkowie przybywajcie,\njemu wdzięcznie przygrywajcie,\njako Panu swojemu.\nMy zaś sami z piosneczkami\nza wami pośpieszymy.\nA tak tego Maleńkiego\nniech wszyscy zobaczymy.\nJak ubogo narodzony,\npłacze w stajni położony,\nwięc Go dziś ucieszymy.\nNaprzód tedy, niechaj wszędy\nzabrzmi świat w wesołości.\nŻe posłany, nam jest dany\nEmanuel w niskości.\nJego tedy przywitajmy,\nz Aniołami zaśpiewajmy:\n„Chwała na wysokości”.\nWitaj, Panie, cóż się stanie\nże rozkosze niebieskie,\nopuściłeś, a zstąpiłeś\nna te niskości ziemskie.\n„Miłość moja to sprawiła,\nby człowieka wywyższyła,\npod nieba empirejskie”."
     },
     {
-      "id": "ss-033",
+      "id": "ss-035",
       "title": "Wesołą nowinę",
       "author": "sł. tradycyjne | muz. tradycyjna",
       "lyrics": "Wesołą nowinę, bracia, słuchajcie.\nNiebieską Dziecinę ze mną witajcie.\nJak miła ta nowina?\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nBogu chwałę wznosząc na wysokości\npokój ludziom głoszą duchy świętości.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nPanna nam powiła Boskie Dzieciątko\npokłonem uczciła to Niemowlątko.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nKtórego zrodziła, Bogiem uznała\ni panną jak była, Panną została.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nUbodzy pasterze pierwsi przybyli\nJezusowi Panu pokłon złożyli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli."
     },
     {
-      "id": "ss-034",
+      "id": "ss-036",
       "title": "Wśród nocnej ciszy",
       "author": "sł. XVIII w. | muz. XIX w.",
       "lyrics": "Wśród nocnej ciszy,\ngłos się rozchodzi.\nWstańcie pasterze,\nBóg się wam rodzi!\nCzym prędzej się wybierajcie,\ndo Betlejem pospieszajcie,\nprzywitać Pana.\nCzym prędzej się wybierajcie,\ndo Betlejem pospieszajcie,\nprzywitać Pana.\nPoszli, znaleźli\nDzieciątko w żłobie.\nZ wszystkimi znaki,\ndanymi sobie.\nJako Bogu cześć Mu dali,\na witając zawołali,\nz wielkiej radości.\nJako Bogu cześć Mu dali,\na witając zawołali,\nz wielkiej radości.\n„Ach witaj, Zbawco;\nz dawna żądany.\nTyle tysięcy lat\nwyglądany!\nNa Ciebie króle, prorocy,\nczekali, a Tyś tej nocy -\nnam się objawił.\nNa Ciebie króle, prorocy,\nczekali, a Tyś tej nocy -\nnam się objawił.\nI my czekamy\nna Ciebie, Pana.\nA skoro przyjdziesz\nna głos kapłana.\nPadniemy na twarz przed Tobą,\nwierząc, żeś jest pod osłoną,\nchleba i wina.\nPadniemy na twarz przed Tobą,\nwierząc, żeś jest pod osłoną,\nchleba i wina."
     },
     {
-      "id": "ss-035",
+      "id": "ss-037",
       "title": "Z narodzenia Pana",
       "author": "sł. …. | muz. …. | wyk. Amelia Sobczyk",
       "lyrics": "Z narodzenia Pana dzień dziś wesoły,\nWyśpiewują chwałę Bogu żywioły!\nRadość ludzi wszędzie słynie,\nAnioł budzi przy dolinie\nPasterzy, co paśli pod borem woły!\nWypada wśród nocy ogień z obłoku!\nDumają pasterze w takim widoku.\nKażdy pyta, co się dzieje,\nCzy nie świta, czy nie dnieje,\nSkąd ta łuna bije, tak miła oku?\nAle gdy anielskie głosy słyszeli,\nZaraz do Betlejem prosto bieżeli.\nTam witali w żłobie Pana,\nPoklękali na kolana\nI oddali dary, co z sobą wzięli.\nPotem wykrzyknęli w głos na przemiany:\n- Żyj, Jezu maleńki, na świat wydany.\nBądź Ci, Panie, od nas chwała\nNieustannie, wiecznie trwała.\nŻyj, żyj, Zbawicielu, z nieba zesłany.\nOdchodzą z Betlejem pełni wesela,\nŻe już Bóg wysłuchał próśb Izraela!\nGdyż tej nocy to widzieli,\nCo prorocy widzieć chcieli,\nW ciele ludzkim Boga i Zbawiciela.\nI my z pastuszkami dziś się radujmy,\nChwałę z aniołami wraz wyśpiewujmy!\nBo ten Jezus, z nieba dany,\nWeźmie nas między niebiany,\nTylko Go z całego serca miłujmy!"
