@@ -1,5 +1,5 @@
 {
-  "wersja": "2026.1204",
+  "wersja": "2026.1223",
   "liczba_piosenek": 38,
   "piosenki": [
     {
@@ -4765,8 +4765,8 @@
     },
     {
       "id": "ss-022",
-      "tytul": "Kolęda dla Nieobecnych",
-      "title": "Kolęda dla Nieobecnych",
+      "tytul": "Kolęda dla nieobecnych",
+      "title": "Kolęda dla nieobecnych",
       "autorzy_i_informacje": [
         "sł. Zbigniew Preisner",
         "muz. Zbigniew Preisner",
@@ -5573,7 +5573,8 @@
       "title": "Lulajże Jezuniu",
       "autorzy_i_informacje": [
         "sł. XVIII w.",
-        "muz. XVIII w."
+        "muz. XVIII w.",
+        "wyk. Krzysztof Krawczyk"
       ],
       "tekst": "Lulajże Jezuniu, moja perełko.\nLulaj ulubione me pieścidełko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nZamknijże znużone płaczem powieczki.\nUtulże zemdlone łkaniem usteczki.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, przyjemna oczom gwiazdeczko.\nLulaj, najśliczniejsze świata słoneczko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nMy z Tobą, tam w niebie, spocząć pragniemy.\nCiebie, tu na ziemi, kochać będziemy.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.",
       "lyrics": "Lulajże Jezuniu, moja perełko.\nLulaj ulubione me pieścidełko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nZamknijże znużone płaczem powieczki.\nUtulże zemdlone łkaniem usteczki.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, przyjemna oczom gwiazdeczko.\nLulaj, najśliczniejsze świata słoneczko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nMy z Tobą, tam w niebie, spocząć pragniemy.\nCiebie, tu na ziemi, kochać będziemy.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.",
@@ -5818,7 +5819,8 @@
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         }
-      ]
+      ],
+      "mp3": "lulajze-jezuniu.mp3"
     },
     {
       "id": "ss-027",
@@ -8826,7 +8828,7 @@
     },
     {
       "id": "ss-022",
-      "title": "Kolęda dla Nieobecnych",
+      "title": "Kolęda dla nieobecnych",
       "author": "sł. Zbigniew Preisner | muz. Zbigniew Preisner | wyk. Beata Robotycka",
       "lyrics": "A nadzieja znów wstąpi w nas,\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nw jeszcze jedno Boże Narodzenie.\nI choć przygasł Świąteczny gwar,\nbo zabrakło znów czyjegoś głosu.\nPrzyjdź tu do nas i z nami trwaj,\nW brew tak zwanej ironii losu.\nDaj nam wiarę, że to ma sens,\nże nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są dobrze im jest,\nbo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć.\nI tym razem będą żyć wiecznie.\nPrzyjdź na świat, by wyrównać rachunki strat.\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\ni zapomnieć, że są puste miejsca przy stole.\nA nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzyli kolejny raz,\nw jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nbo zabrakło znów czyjegoś głosu.\nPrzyjdź tu do nas i z nami trwaj,\nwbrew tak zwanej ironii losu.\nPrzyjdź na świat, by wyrównać rachunki strat.\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\ni zapomnieć, że są puste miejsca przy stole.\nPrzyjdź na świat, by wyrównać rachunki strat.\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\ni zapomnieć, że są puste miejsca przy stole."
     },
@@ -8851,7 +8853,7 @@
     {
       "id": "ss-026",
       "title": "Lulajże Jezuniu",
-      "author": "sł. XVIII w. | muz. XVIII w.",
+      "author": "sł. XVIII w. | muz. XVIII w. | wyk. Krzysztof Krawczyk",
       "lyrics": "Lulajże Jezuniu, moja perełko.\nLulaj ulubione me pieścidełko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nZamknijże znużone płaczem powieczki.\nUtulże zemdlone łkaniem usteczki.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, przyjemna oczom gwiazdeczko.\nLulaj, najśliczniejsze świata słoneczko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nMy z Tobą, tam w niebie, spocząć pragniemy.\nCiebie, tu na ziemi, kochać będziemy.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj."
     },
     {
