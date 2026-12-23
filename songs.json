@@ -1,6 +1,6 @@
 {
   "wersja": "2026.1223",
-  "liczba_piosenek": 38,
+  "liczba_piosenek": 41,
   "piosenki": [
     {
       "id": "ss-001",
@@ -5571,6 +5571,372 @@
     },
     {
       "id": "ss-026",
+      "tytul": "Kołysanka dla Okruszka",
+      "title": "Kołysanka dla Okruszka",
+      "autorzy_i_informacje": [
+        "sł. Agnieszka Osiecka",
+        "muz. Seweryn Krajewski",
+        "wyk. Seweryn Krajewski – Czerwone Gitary"
+      ],
+      "tekst": "Królu mój Ty śpij, Ty śpij, a ja\nkrólu mój nie będę dzisiaj spał,\nKiedyś tam będziesz miał dorosłą duszę,\nkiedyś tam, kiedyś tam...\nAle dziś jesteś mały jak okruszek,\nktóry los rzucił nam.\nSkarbie mój Ty śpij, Ty śpij, a ja,\nskarbie mój do snu Ci będę grał.\nKiedyś tam będziesz spodnie miał na szelkach,\nkiedyś tam, kiedyś tam...\nAle dziś jesteś mały jak muszelka,\nktórą los rzucił nam.\nKiedyś tam będziesz miał dorosłą duszę,\nkiedyś tam, kiedyś tam...\nAle dziś jesteś mały jak okruszek\nKtóry los rzucił nam.",
+      "lyrics": "Królu mój Ty śpij, Ty śpij, a ja\nkrólu mój nie będę dzisiaj spał,\nKiedyś tam będziesz miał dorosłą duszę,\nkiedyś tam, kiedyś tam...\nAle dziś jesteś mały jak okruszek,\nktóry los rzucił nam.\nSkarbie mój Ty śpij, Ty śpij, a ja,\nskarbie mój do snu Ci będę grał.\nKiedyś tam będziesz spodnie miał na szelkach,\nkiedyś tam, kiedyś tam...\nAle dziś jesteś mały jak muszelka,\nktórą los rzucił nam.\nKiedyś tam będziesz miał dorosłą duszę,\nkiedyś tam, kiedyś tam...\nAle dziś jesteś mały jak okruszek\nKtóry los rzucił nam.",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Królu mój Ty śpij, Ty śpij, a ja",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "królu mój nie będę dzisiaj spał,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Kiedyś tam będziesz miał dorosłą duszę,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "kiedyś tam, kiedyś tam...",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Ale dziś jesteś mały jak okruszek,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "który los rzucił nam.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Skarbie mój Ty śpij, Ty śpij, a ja,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "skarbie mój do snu Ci będę grał.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Kiedyś tam będziesz spodnie miał na szelkach,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "kiedyś tam, kiedyś tam...",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Ale dziś jesteś mały jak muszelka,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "którą los rzucił nam.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Kiedyś tam będziesz miał dorosłą duszę,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "kiedyś tam, kiedyś tam...",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Ale dziś jesteś mały jak okruszek",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Który los rzucił nam.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        }
+      ],
+      "mp3": "kolysanka-dla-okruszka.mp3"
+    },
+    {
+      "id": "ss-027",
+      "tytul": "Leć kolędo, leć",
+      "title": "Leć kolędo, leć",
+      "autorzy_i_informacje": [
+        "sł. Janusz Kondratowicz",
+        "muz. Seweryn Krajewski",
+        "wyk. Czerwone Gitary"
+      ],
+      "tekst": "Spłoszony ptak, spłoszony dzień,\nGrudniowy szron na szkle.\nPodchodzi noc pod ciepłą sień\nI śniegiem w oczy dmie.\nOpada w dół zawiei ćma,\nW zamknięte bije drzwi,\nA w dali dzwon - kolęda gra\nI konie krzeszą skry.\nHej, kolędo, leć!\nHej, kolędo, leć!\nLeć nad światem ośnieżonym,\nSyp iskrami z gwiazd.\nHej, kolędo, leć!\nHej, kolędo, leć!\nObudź serca, otwórz domy,\nPopatrz ludziom w twarz.\nJuż tańczy noc, trzaskają drwa,\nPrzy stole miejsca dość.\nNie tylko dziś - każdego dnia\nWejdź, gościu! Przy nas siądź!\nHej, kolędo, leć!\nHej, kolędo, leć!\nLeć nad światem ośnieżonym,\nSyp iskrami z gwiazd.\nHej, kolędo, leć!\nHej, kolędo, leć!\nObudź serca, otwórz domy,\nPopatrz ludziom w twarz.\nSpotkania rąk w półmroku świec,\nDzień dawno padł bez tchu.\nTak rodzi się serdeczność serc,\nPogoda jasnych słów.\nHej, kolędo, leć!\nHej, kolędo, leć!\nLeć nad światem ośnieżonym,\nSyp iskrami z gwiazd.\nHej, kolędo, leć!\nHej, kolędo, leć!\nObudź serca, otwórz domy,\nPopatrz ludziom w twarz.",
+      "lyrics": "Spłoszony ptak, spłoszony dzień,\nGrudniowy szron na szkle.\nPodchodzi noc pod ciepłą sień\nI śniegiem w oczy dmie.\nOpada w dół zawiei ćma,\nW zamknięte bije drzwi,\nA w dali dzwon - kolęda gra\nI konie krzeszą skry.\nHej, kolędo, leć!\nHej, kolędo, leć!\nLeć nad światem ośnieżonym,\nSyp iskrami z gwiazd.\nHej, kolędo, leć!\nHej, kolędo, leć!\nObudź serca, otwórz domy,\nPopatrz ludziom w twarz.\nJuż tańczy noc, trzaskają drwa,\nPrzy stole miejsca dość.\nNie tylko dziś - każdego dnia\nWejdź, gościu! Przy nas siądź!\nHej, kolędo, leć!\nHej, kolędo, leć!\nLeć nad światem ośnieżonym,\nSyp iskrami z gwiazd.\nHej, kolędo, leć!\nHej, kolędo, leć!\nObudź serca, otwórz domy,\nPopatrz ludziom w twarz.\nSpotkania rąk w półmroku świec,\nDzień dawno padł bez tchu.\nTak rodzi się serdeczność serc,\nPogoda jasnych słów.\nHej, kolędo, leć!\nHej, kolędo, leć!\nLeć nad światem ośnieżonym,\nSyp iskrami z gwiazd.\nHej, kolędo, leć!\nHej, kolędo, leć!\nObudź serca, otwórz domy,\nPopatrz ludziom w twarz.",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Spłoszony ptak, spłoszony dzień,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Grudniowy szron na szkle.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Podchodzi noc pod ciepłą sień",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I śniegiem w oczy dmie.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Opada w dół zawiei ćma,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W zamknięte bije drzwi,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "A w dali dzwon - kolęda gra",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "I konie krzeszą skry.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Leć nad światem ośnieżonym,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Syp iskrami z gwiazd.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Obudź serca, otwórz domy,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Popatrz ludziom w twarz.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Już tańczy noc, trzaskają drwa,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Przy stole miejsca dość.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nie tylko dziś - każdego dnia",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Wejdź, gościu! Przy nas siądź!",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Leć nad światem ośnieżonym,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Syp iskrami z gwiazd.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Obudź serca, otwórz domy,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Popatrz ludziom w twarz.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Spotkania rąk w półmroku świec,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Dzień dawno padł bez tchu.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Tak rodzi się serdeczność serc,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Pogoda jasnych słów.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Leć nad światem ośnieżonym,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Syp iskrami z gwiazd.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej, kolędo, leć!",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Obudź serca, otwórz domy,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Popatrz ludziom w twarz.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        }
+      ],
+      "mp3": "lec-koledo-lec.mp3"
+    },
+    {
+      "id": "ss-028",
       "tytul": "Lulajże Jezuniu",
       "title": "Lulajże Jezuniu",
       "autorzy_i_informacje": [
@@ -5825,7 +6191,7 @@
       "mp3": "lulajze-jezuniu.mp3"
     },
     {
-      "id": "ss-027",
+      "id": "ss-029",
       "tytul": "Mędrcy świata",
       "title": "Mędrcy świata",
       "autorzy_i_informacje": [
@@ -6032,7 +6398,190 @@
       "mp3": "medrcy-swiata-monarchowie.mp3"
     },
     {
-      "id": "ss-028",
+      "id": "ss-030",
+      "tytul": "Mija rok",
+      "title": "Mija rok",
+      "autorzy_i_informacje": [
+        "sł. Krzysztof Dzikowski",
+        "muz. Seweryn Krajewski",
+        "wyk. Czerwone Gitary"
+      ],
+      "tekst": "Tyle darów rok nam przyniósł:\nPszczołom łąki kwiatów pełne,\nLudziom dał łany zbóż,\nZbożom dał pełen kłos,\nPrzykrył pola płachtą śniegu,\nAby zimą odpoczęły.\nMyślisz ty, myślę ja,\nCo nam rok miniony dał.\nTo był rok, dobry rok.\nZ żalem dziś żegnam go.\nMiejsce da nowym dniom\nStary rok, dobry rok.\nMija dla nas dniem szczęśliwym,\nW którym znów jesteśmy razem.\nNieraz nam smutek niósł,\nNieraz nam radość niósł.\nPierwszej gwiazdy dziś zapytaj,\nCo następny rok przyniesie.\nCzekam ja, czekasz ty ...\nPółnoc już - zegar zaczął bić.\nMija rok, dobry rok.\nZ żalem dziś żegnam go.\nMiejsce da nowym dniom\nStary rok, dobry rok.\nTo był rok, dobry rok.\nZ żalem dziś żegnam go.\nMiejsce da nowym dniom\nStary rok, dobry rok.",
+      "lyrics": "Tyle darów rok nam przyniósł:\nPszczołom łąki kwiatów pełne,\nLudziom dał łany zbóż,\nZbożom dał pełen kłos,\nPrzykrył pola płachtą śniegu,\nAby zimą odpoczęły.\nMyślisz ty, myślę ja,\nCo nam rok miniony dał.\nTo był rok, dobry rok.\nZ żalem dziś żegnam go.\nMiejsce da nowym dniom\nStary rok, dobry rok.\nMija dla nas dniem szczęśliwym,\nW którym znów jesteśmy razem.\nNieraz nam smutek niósł,\nNieraz nam radość niósł.\nPierwszej gwiazdy dziś zapytaj,\nCo następny rok przyniesie.\nCzekam ja, czekasz ty ...\nPółnoc już - zegar zaczął bić.\nMija rok, dobry rok.\nZ żalem dziś żegnam go.\nMiejsce da nowym dniom\nStary rok, dobry rok.\nTo był rok, dobry rok.\nZ żalem dziś żegnam go.\nMiejsce da nowym dniom\nStary rok, dobry rok.",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Tyle darów rok nam przyniósł:",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Pszczołom łąki kwiatów pełne,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Ludziom dał łany zbóż,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Zbożom dał pełen kłos,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Przykrył pola płachtą śniegu,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Aby zimą odpoczęły.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Myślisz ty, myślę ja,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Co nam rok miniony dał.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "To był rok, dobry rok.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Z żalem dziś żegnam go.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Miejsce da nowym dniom",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Stary rok, dobry rok.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Mija dla nas dniem szczęśliwym,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W którym znów jesteśmy razem.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nieraz nam smutek niósł,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nieraz nam radość niósł.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Pierwszej gwiazdy dziś zapytaj,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Co następny rok przyniesie.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Czekam ja, czekasz ty ...",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Północ już - zegar zaczął bić.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Mija rok, dobry rok.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Z żalem dziś żegnam go.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Miejsce da nowym dniom",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Stary rok, dobry rok.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "To był rok, dobry rok.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Z żalem dziś żegnam go.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Miejsce da nowym dniom",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Stary rok, dobry rok.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        }
+      ],
+      "mp3": "mija-rok.mp3"
+    },
+    {
+      "id": "ss-031",
       "tytul": "Mizerna cicha stajenka licha",
       "title": "Mizerna cicha stajenka licha",
       "autorzy_i_informacje": [
@@ -6143,7 +6692,7 @@
       "mp3": "mizerna-cicha.mp3"
     },
     {
-      "id": "ss-029",
+      "id": "ss-032",
       "tytul": "Nie było miejsca dla Ciebie",
       "title": "Nie było miejsca dla Ciebie",
       "autorzy_i_informacje": [
@@ -6302,7 +6851,7 @@
       "mp3": "nie-bylo-miejsca-dla-ciebie.mp3"
     },
     {
-      "id": "ss-030",
+      "id": "ss-033",
       "tytul": "Oj maluśki, maluśki...",
       "title": "Oj maluśki, maluśki...",
       "autorzy_i_informacje": [
@@ -6701,7 +7250,7 @@
       "mp3": "oj-maluski-maluski.mp3"
     },
     {
-      "id": "ss-031",
+      "id": "ss-034",
       "tytul": "Pójdźmy wszyscy do stajenki",
       "title": "Pójdźmy wszyscy do stajenki",
       "autorzy_i_informacje": [
@@ -7076,7 +7625,7 @@
       "mp3": "pojdzmy-wszyscy-do-stajenki.mp3"
     },
     {
-      "id": "ss-032",
+      "id": "ss-035",
       "tytul": "Przybieżeli do Betlejem pasterze",
       "title": "Przybieżeli do Betlejem pasterze",
       "autorzy_i_informacje": [
@@ -7379,7 +7928,7 @@
       "mp3": "przybiezeli-do-betlejem.mp3"
     },
     {
-      "id": "ss-033",
+      "id": "ss-036",
       "tytul": "Triumfy Króla niebieskiego",
       "title": "Triumfy Króla niebieskiego",
       "autorzy_i_informacje": [
@@ -7602,7 +8151,7 @@
       ]
     },
     {
-      "id": "ss-034",
+      "id": "ss-037",
       "tytul": "W dzień Bożego Narodzenia",
       "title": "W dzień Bożego Narodzenia",
       "autorzy_i_informacje": [
@@ -7735,7 +8284,7 @@
       ]
     },
     {
-      "id": "ss-035",
+      "id": "ss-038",
       "tytul": "W żłobie leży",
       "title": "W żłobie leży",
       "autorzy_i_informacje": [
@@ -7916,7 +8465,7 @@
       ]
     },
     {
-      "id": "ss-036",
+      "id": "ss-039",
       "tytul": "Wesołą nowinę",
       "title": "Wesołą nowinę",
       "autorzy_i_informacje": [
@@ -8169,7 +8718,7 @@
       ]
     },
     {
-      "id": "ss-037",
+      "id": "ss-040",
       "tytul": "Wśród nocnej ciszy",
       "title": "Wśród nocnej ciszy",
       "autorzy_i_informacje": [
@@ -8422,7 +8971,7 @@
       ]
     },
     {
-      "id": "ss-038",
+      "id": "ss-041",
       "tytul": "Z narodzenia Pana",
       "title": "Z narodzenia Pana",
       "autorzy_i_informacje": [
@@ -8770,78 +9319,96 @@
     },
     {
       "id": "ss-026",
+      "title": "Kołysanka dla Okruszka",
+      "author": "sł. Agnieszka Osiecka | muz. Seweryn Krajewski | wyk. Seweryn Krajewski – Czerwone Gitary",
+      "lyrics": "Królu mój Ty śpij, Ty śpij, a ja\nkrólu mój nie będę dzisiaj spał,\nKiedyś tam będziesz miał dorosłą duszę,\nkiedyś tam, kiedyś tam...\nAle dziś jesteś mały jak okruszek,\nktóry los rzucił nam.\nSkarbie mój Ty śpij, Ty śpij, a ja,\nskarbie mój do snu Ci będę grał.\nKiedyś tam będziesz spodnie miał na szelkach,\nkiedyś tam, kiedyś tam...\nAle dziś jesteś mały jak muszelka,\nktórą los rzucił nam.\nKiedyś tam będziesz miał dorosłą duszę,\nkiedyś tam, kiedyś tam...\nAle dziś jesteś mały jak okruszek\nKtóry los rzucił nam."
+    },
+    {
+      "id": "ss-027",
+      "title": "Leć kolędo, leć",
+      "author": "sł. Janusz Kondratowicz | muz. Seweryn Krajewski | wyk. Czerwone Gitary",
+      "lyrics": "Spłoszony ptak, spłoszony dzień,\nGrudniowy szron na szkle.\nPodchodzi noc pod ciepłą sień\nI śniegiem w oczy dmie.\nOpada w dół zawiei ćma,\nW zamknięte bije drzwi,\nA w dali dzwon - kolęda gra\nI konie krzeszą skry.\nHej, kolędo, leć!\nHej, kolędo, leć!\nLeć nad światem ośnieżonym,\nSyp iskrami z gwiazd.\nHej, kolędo, leć!\nHej, kolędo, leć!\nObudź serca, otwórz domy,\nPopatrz ludziom w twarz.\nJuż tańczy noc, trzaskają drwa,\nPrzy stole miejsca dość.\nNie tylko dziś - każdego dnia\nWejdź, gościu! Przy nas siądź!\nHej, kolędo, leć!\nHej, kolędo, leć!\nLeć nad światem ośnieżonym,\nSyp iskrami z gwiazd.\nHej, kolędo, leć!\nHej, kolędo, leć!\nObudź serca, otwórz domy,\nPopatrz ludziom w twarz.\nSpotkania rąk w półmroku świec,\nDzień dawno padł bez tchu.\nTak rodzi się serdeczność serc,\nPogoda jasnych słów.\nHej, kolędo, leć!\nHej, kolędo, leć!\nLeć nad światem ośnieżonym,\nSyp iskrami z gwiazd.\nHej, kolędo, leć!\nHej, kolędo, leć!\nObudź serca, otwórz domy,\nPopatrz ludziom w twarz."
+    },
+    {
+      "id": "ss-028",
       "title": "Lulajże Jezuniu",
       "author": "sł. XVIII w. | muz. XVIII w. | wyk. Krzysztof Krawczyk",
       "lyrics": "Lulajże Jezuniu, moja perełko.\nLulaj ulubione me pieścidełko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nZamknijże znużone płaczem powieczki.\nUtulże zemdlone łkaniem usteczki.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, przyjemna oczom gwiazdeczko.\nLulaj, najśliczniejsze świata słoneczko.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nMy z Tobą, tam w niebie, spocząć pragniemy.\nCiebie, tu na ziemi, kochać będziemy.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj.\nLulajże, Jezuniu,\nlulajże lulaj.\nA Ty Go Matulu\nw płaczu utulaj."
     },
     {
-      "id": "ss-027",
+      "id": "ss-029",
       "title": "Mędrcy świata",
       "author": "sł. Stefan Bortkiewicz | muz. ks. Zygmunt Odelgiewicz | wyk. Krzysztof Krawczyk",
       "lyrics": "Mędrcy świata, monarchowie,\ngdzie spiesznie dążycie?\nPowiedzcie nam, trzej królowie,\nchcecie widzieć Dziecię?\nOno w żłobie, nie ma tronu,\nni berła nie dzierży.\nA proroctwo Jego zgonu\njuż się w świecie szerzy.\nMędrcy świata, złość okrutna\ndziecię prześladuje.\nWieść okropna, wieść to smutna,\nHerod spisek knuje.\nNic monarchów nie odstrasza,\ndo Betlejem śpieszą.\nGwiazda Zbawcę im ogłasza,\nnadzieją się cieszą.\nPrzed Maryją stają społem,\nniosą Panu dary.\nPrzed Jezusem biją czołem,\nskładają ofiary.\nTrzykroć szczęśliwi królowie,\nktóż wam nie zazdrości?\nCóż my damy, kto nam powie,\npałając z miłości?\nTak, jak każą nam kapłani,\ndamy dar troisty:\nmodły, pracę niosąc w dani\ni żar serca czysty.\nTo kadzidło, mirrę, złoto\nniesiem, Jezu szczerze.\nCo dajemy Ci z ochotą,\nod nas przyjm w ofierze."
     },
     {
-      "id": "ss-028",
+      "id": "ss-030",
+      "title": "Mija rok",
+      "author": "sł. Krzysztof Dzikowski | muz. Seweryn Krajewski | wyk. Czerwone Gitary",
+      "lyrics": "Tyle darów rok nam przyniósł:\nPszczołom łąki kwiatów pełne,\nLudziom dał łany zbóż,\nZbożom dał pełen kłos,\nPrzykrył pola płachtą śniegu,\nAby zimą odpoczęły.\nMyślisz ty, myślę ja,\nCo nam rok miniony dał.\nTo był rok, dobry rok.\nZ żalem dziś żegnam go.\nMiejsce da nowym dniom\nStary rok, dobry rok.\nMija dla nas dniem szczęśliwym,\nW którym znów jesteśmy razem.\nNieraz nam smutek niósł,\nNieraz nam radość niósł.\nPierwszej gwiazdy dziś zapytaj,\nCo następny rok przyniesie.\nCzekam ja, czekasz ty ...\nPółnoc już - zegar zaczął bić.\nMija rok, dobry rok.\nZ żalem dziś żegnam go.\nMiejsce da nowym dniom\nStary rok, dobry rok.\nTo był rok, dobry rok.\nZ żalem dziś żegnam go.\nMiejsce da nowym dniom\nStary rok, dobry rok."
+    },
+    {
+      "id": "ss-031",
       "title": "Mizerna cicha stajenka licha",
       "author": "sł. XVIII w. | muz. XIX w. | wyk. Czerwone Gitary",
       "lyrics": "Mizerna, cicha, stajenka licha,\nPełna niebieskiej chwały,\nOto leżący, przed nami śpiący\nW promieniach Jezus mały.\nNad Nim Anieli w locie stanęli\nI pochyleni klęczą\nZ włosy złotymi, z skrzydły białymi,\nPod malowaną tęczą.\nWielkie zdziwienie: wszelkie stworzenie,\nCały świat orzeźwiony;\nMądrość Mądrości, Światłość Światłości,\nBóg-Człowiek tu wcielony.\nI oto mnodzy ludzie ubodzy\nRadzi oglądać Pana,\nPełni natchnienia, pewni zbawienia,\nUpadli na kolana."
     },
     {
-      "id": "ss-029",
+      "id": "ss-032",
       "title": "Nie było miejsca dla Ciebie",
       "author": "sł. XVIII w. | muz. XIX w. | wyk. Piotr Mazurek",
       "lyrics": "Nie było miejsca dla Ciebie\nw Betlejem w żadnej gospodzie,\ni narodziłeś się, Jezu,\nw stajni, w ubóstwie i chłodzie.\nNie było miejsca, choć zszedłeś\njako Zbawiciel na Ziemię,\nby wyrwać z czarta niewoli\nnieszczęsne Adama plemię.\nNie było miejsca, choć chciałeś\nludzkość przytulić do łona,\ni podać z krzyża grzesznikom\nzbawcze, skrwawione ramiona.\nNie było miejsca choć szedłeś\nogień miłości zapalić,\ni przez swą mękę najdroższą\nświat od zagłady ocalić.\nGdy liszki mają swe jamy\ni ptaszki swoje gniazdeczka,\ndla Ciebie brakło gospody,\nTyś musiał szukać żłóbeczka.\nA dzisiaj czemu wśród ludzi\ntyle łez, jęków, katuszy?\nBo nie ma miejsca dla Ciebie\nw niejednej człowieczej duszy."
     },
     {
-      "id": "ss-030",
+      "id": "ss-033",
       "title": "Oj maluśki, maluśki...",
       "author": "sł. XVIII w. | muz. XIX w. | wyk. Michał Górski",
       "lyrics": "Oj maluśki, maluśki, maluśki\njako rekawicka,\nalbo li tyz jakoby, jakoby\nkawałecek smycka.\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nŚpiewajmy i grajmy mu,\nmałemu, małemu…\nCy nie lepiej by Tobie, by Tobie\nsiedzieć było w niebie?\nWsak Twój Tatuś kochany, kochany\nnie wyganiał Ciebie.\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nTam wciornaska wygoda, wygoda,\na tu bieda wsędzie.\nTa Ci teraz dokuca, dokuca,\nta i potem będzie.\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nTam Ci zawse słuzyły, słuzyły\nprześlicne anioły.\nA tu lezys sam jeden, sam jeden\njako palec goły.\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nTam pijałeś ceć jakie, ceć jakie\nsłodkie małmazje.\nTu się Twoja gębusia, gębusia\nłez gorskich napije.\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nTam Ty miałeś pościółkę, pościółkę\ni mietkie piernatki.\nTu na to Twej nie stanie, nie stanie\nubozuchnej Matki.\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nTam kukiołki jadałeś, jadałeś\nz carnuską i miodem.\nTu się tylko zasilać, zasilać\nmusis samym głodem.\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nHej, co się więc takiego, takiego\nTobie, Panie stało,\nześ się na ten kiepski świat, kiepski świat\nprzychodzić chciało?\nŚpiewajcie i grajcie mu,\nmałemu, małemu…\nŚpiewajcie i grajcie mu,\nmałemu, małemu…"
     },
     {
-      "id": "ss-031",
+      "id": "ss-034",
       "title": "Pójdźmy wszyscy do stajenki",
       "author": "sł. XVIII w. | muz. Piotr Studziński | wyk. Eleni",
       "lyrics": "Pójdźmy wszyscy do stajenki,\ndo Jezusa i Panienki.\nPowitajmy Maleńkiego\ni Maryję, matkę Jego.\nPowitajmy Maleńkiego\ni Maryję, matkę Jego.\nWitaj, Jezu ukochany,\nod Patryarchów czekany.\nOd Proroków ogłoszony,\nod narodów upragniony.\nOd Proroków ogłoszony,\nod narodów upragniony.\nWitaj, Dziecineczko w żłobie,\nwyznajemy Boga w Tobie.\nCoś się narodził tej nocy,\nbyś nas wyrwał z czarta mocy.\nCoś się narodził tej nocy,\nbyś nas wyrwał z czarta mocy.\nWitaj, Jezu nam zjawiony,\nwitaj, dwakroć narodzony.\nRaz z Ojca przed wieków wiekiem,\na teraz z Matki człowiekiem.\nRaz z Ojca przed wieków wiekiem,\na teraz z Matki człowiekiem.\nKtóż to słyszał takie dziwy?\nTyś człowiek i Bóg prawdziwy.\nTy łączysz w Boskiej Osobie\ndwie natury różne sobie.\nTy łączysz w Boskiej Osobie\ndwie natury różne sobie.\nO szczęśliwi pastuszkowie,\nktóż radość waszą wypowie!\nCzego Ojcowie żądali,\nwyście pierwsi oglądali.\nCzego Ojcowie żądali,\nwyście pierwsi oglądali.\nO Jezu, nasze kochanie,\nczemu nad niebios mieszkanie.\nPrzekładasz nędzę, ubóstwo,\ni wyniszczasz swoje Bóstwo?\nPrzekładasz nędzę, ubóstwo,\ni wyniszczasz swoje Bóstwo?\nMiłości to Twojej dzieło\nz miłości początek wzięło.\nByś nas zrównał z Aniołami,\nponiżasz się między nami.\nByś nas zrównał z Aniołami,\nponiżasz się między nami.\nSpraw to, Jezu, Boskie Dziecię.\nNiech Cię kochamy nad życie.\nNiech miłością odwdzięczamy\nmiłość, której doznawamy.\nNiech miłością odwdzięczamy\nMiłość, której doznawamy.\nŚwięta Panno, Twa przyczyna\nniech nam wyjedna u Syna.\nBy to Jego narodzenie\nzapewniło nam zbawienie.\nBy to Jego narodzenie\nzapewniło nam zbawienie."
     },
     {
-      "id": "ss-032",
+      "id": "ss-035",
       "title": "Przybieżeli do Betlejem pasterze",
       "author": "sł.??? | muz. ??? | wyk. Ryszard Rynkowski",
       "lyrics": "Przybieżeli do Betlejem pasterze,\ngrając skocznie Dzieciąteczku na lirze.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nOddawali swe ukłony w pokorze\nTobie, z serca ochotnego, o Boże!\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nAnioł Pański sam ogłosił te dziwy,\nktórych oni nie słyszeli, jak żywi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nI Anieli gromadami pilnują,\nPanna czysta wraz z Józefem piastują.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nPoznali Go Mesjaszem być prawym,\nnarodzonym dzisiaj Panem łaskawym.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nMy Go także Bogiem, Zbawcą już znamy\ni z całego serca wszyscy kochamy.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi.\nChwała na wysokości,\nchwała na wysokości,\na pokój na ziemi."
     },
     {
-      "id": "ss-033",
+      "id": "ss-036",
       "title": "Triumfy Króla niebieskiego",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Triumfy Króla niebieskiego\nZstąpiły z nieba wysokiego.\nPobudziły pasterzów,\nDobytku swego stróżów,\nŚpiewaniem, śpiewaniem, śpiewaniem.\nChwała bądź Bogu w wysokości,\nA ludziom pokój na niskości.\nNarodził się Zbawiciel,\nDusz ludzkich Odkupiciel,\nNa ziemi, na ziemi, na ziemi.\nZrodziła Maryja Dziewica\nWiecznego Boga bez rodzica,\nBy nas z piekła wybawił,\nA w niebieskich postawił.\nPałacach, pałacach, pałacach.\nPasterze w podziwieniu stają,\nTriumfu przyczynę badają,\nCo się nowego dzieje,\nŻe tak światłość jaśnieje.\nNie wiedzą, nie wiedzą, nie wiedzą.\nŻe to Bóg, gdy się dowiedzieli,\nSwej trzody w polu odbieżeli,\nŚpiesząc na powitanie\nDo Betlejemskiej stajni.\nDzieciątka, Dzieciątka, Dzieciątka.\nNiebieskim światłem oświeceni,\npokornie przed nim uniżeni,\nBogiem Go być prawdziwym\nz serca afektem żywym.\nWyznają, wyznają, wyznają.\nI które mieli z sobą dary\nDzieciątku dają na ofiary:\nprzyjmij, o Narodzony\nnas i dar przyniesiony.\nZ ochotą, z ochotą, z ochotą."
     },
     {
-      "id": "ss-034",
+      "id": "ss-037",
       "title": "W dzień Bożego Narodzenia",
       "author": "sł. tradycyjne | muz. tradycyjna",
       "lyrics": "W dzień Bożego Narodzenia,\nRadość wszelkiego stworzenia\nAniołowie się radują,\nJezusowi wyśpiewują, wyśpiewują.\nNiesłychana to nowina,\nPanna porodziła Syna,\nSyna Jednorodzonego,\nBoga Ojca niebieskiego, niebieskiego.\nTo Anieli oznajmują,\nDo Betlejem pokazują,\nGdzie narodził się Zbawiciel,\nWszego świata Odkupiciel, Odkupiciel.\nGdy pasterze usłyszeli,\nDo stajenki pobieżeli,\nDzieciąteczku się kłaniają,\nPodarunki oddawają, oddawają.\nChwała Bogu niechaj będzie\nW niebie i na ziemi, wszędzie\nZ Aniołami się radujmy,\nJezusowi wyśpiewujmy, wyśpiewujmy"
     },
     {
-      "id": "ss-035",
+      "id": "ss-038",
       "title": "W żłobie leży",
       "author": "sł. ks. Piotr Skarga | muz. XVIII w.",
       "lyrics": "W żłobie leży, któż pobieży\nkolędować Małemu.\nJezusowi Chrystusowi\ndziś do nas zesłanemu?\nPastuszkowie przybywajcie,\njemu wdzięcznie przygrywajcie,\njako Panu swojemu.\nMy zaś sami z piosneczkami\nza wami pośpieszymy.\nA tak tego Maleńkiego\nniech wszyscy zobaczymy.\nJak ubogo narodzony,\npłacze w stajni położony,\nwięc Go dziś ucieszymy.\nNaprzód tedy, niechaj wszędy\nzabrzmi świat w wesołości.\nŻe posłany, nam jest dany\nEmanuel w niskości.\nJego tedy przywitajmy,\nz Aniołami zaśpiewajmy:\n„Chwała na wysokości”.\nWitaj, Panie, cóż się stanie\nże rozkosze niebieskie,\nopuściłeś, a zstąpiłeś\nna te niskości ziemskie.\n„Miłość moja to sprawiła,\nby człowieka wywyższyła,\npod nieba empirejskie”."
     },
     {
-      "id": "ss-036",
+      "id": "ss-039",
       "title": "Wesołą nowinę",
       "author": "sł. tradycyjne | muz. tradycyjna",
       "lyrics": "Wesołą nowinę, bracia, słuchajcie.\nNiebieską Dziecinę ze mną witajcie.\nJak miła ta nowina?\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nBogu chwałę wznosząc na wysokości\npokój ludziom głoszą duchy świętości.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nPanna nam powiła Boskie Dzieciątko\npokłonem uczciła to Niemowlątko.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nKtórego zrodziła, Bogiem uznała\ni panną jak była, Panną została.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nUbodzy pasterze pierwsi przybyli\nJezusowi Panu pokłon złożyli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli."
     },
     {
-      "id": "ss-037",
+      "id": "ss-040",
       "title": "Wśród nocnej ciszy",
       "author": "sł. XVIII w. | muz. XIX w.",
       "lyrics": "Wśród nocnej ciszy,\ngłos się rozchodzi.\nWstańcie pasterze,\nBóg się wam rodzi!\nCzym prędzej się wybierajcie,\ndo Betlejem pospieszajcie,\nprzywitać Pana.\nCzym prędzej się wybierajcie,\ndo Betlejem pospieszajcie,\nprzywitać Pana.\nPoszli, znaleźli\nDzieciątko w żłobie.\nZ wszystkimi znaki,\ndanymi sobie.\nJako Bogu cześć Mu dali,\na witając zawołali,\nz wielkiej radości.\nJako Bogu cześć Mu dali,\na witając zawołali,\nz wielkiej radości.\n„Ach witaj, Zbawco;\nz dawna żądany.\nTyle tysięcy lat\nwyglądany!\nNa Ciebie króle, prorocy,\nczekali, a Tyś tej nocy -\nnam się objawił.\nNa Ciebie króle, prorocy,\nczekali, a Tyś tej nocy -\nnam się objawił.\nI my czekamy\nna Ciebie, Pana.\nA skoro przyjdziesz\nna głos kapłana.\nPadniemy na twarz przed Tobą,\nwierząc, żeś jest pod osłoną,\nchleba i wina.\nPadniemy na twarz przed Tobą,\nwierząc, żeś jest pod osłoną,\nchleba i wina."
     },
     {
-      "id": "ss-038",
+      "id": "ss-041",
       "title": "Z narodzenia Pana",
       "author": "sł. …. | muz. …. | wyk. Amelia Sobczyk",
       "lyrics": "Z narodzenia Pana dzień dziś wesoły,\nWyśpiewują chwałę Bogu żywioły!\nRadość ludzi wszędzie słynie,\nAnioł budzi przy dolinie\nPasterzy, co paśli pod borem woły!\nWypada wśród nocy ogień z obłoku!\nDumają pasterze w takim widoku.\nKażdy pyta, co się dzieje,\nCzy nie świta, czy nie dnieje,\nSkąd ta łuna bije, tak miła oku?\nAle gdy anielskie głosy słyszeli,\nZaraz do Betlejem prosto bieżeli.\nTam witali w żłobie Pana,\nPoklękali na kolana\nI oddali dary, co z sobą wzięli.\nPotem wykrzyknęli w głos na przemiany:\n- Żyj, Jezu maleńki, na świat wydany.\nBądź Ci, Panie, od nas chwała\nNieustannie, wiecznie trwała.\nŻyj, żyj, Zbawicielu, z nieba zesłany.\nOdchodzą z Betlejem pełni wesela,\nŻe już Bóg wysłuchał próśb Izraela!\nGdyż tej nocy to widzieli,\nCo prorocy widzieć chcieli,\nW ciele ludzkim Boga i Zbawiciela.\nI my z pastuszkami dziś się radujmy,\nChwałę z aniołami wraz wyśpiewujmy!\nBo ten Jezus, z nieba dany,\nWeźmie nas między niebiany,\nTylko Go z całego serca miłujmy!"
