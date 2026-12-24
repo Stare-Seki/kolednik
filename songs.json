@@ -1,6 +1,6 @@
 {
   "wersja": "2026.1223",
-  "liczba_piosenek": 46,
+  "liczba_piosenek": 49,
   "piosenki": [
     {
       "id": "ss-001",
@@ -8343,6 +8343,92 @@
     },
     {
       "id": "ss-038",
+      "tytul": "To już pora na Wigilię",
+      "title": "To już pora na Wigilię",
+      "autorzy_i_informacje": [
+        "sł. Wanda Chotomska",
+        "muz. Zbigniew Preisner",
+        "wyk. Zespół Góralski Zakopiany"
+      ],
+      "tekst": "Tô juz pôra na Wilijom, tô juz cas,\na tu jesce ftôsi chybio pôśrōd nos.\nA tu jesce ftôsi ku nom môze przỳjść,\nbô przỳ stôlē wôlne miejsce ceko dziś.\nGwiozdo Betlejymsko prowodź gô bez świat,\ncôby razym s nami przỳ tym stôlē siod.\nPrzỳwiydź gô tu dô nos s tyk dalekik drōg,\ncôby razym s nami kôlyndōwać mōg.\nDej mu światłō, bô tak łatwō zmylić ślad,\ndej nadziejē, kie mu w ôcỳ dujē wiatr.\nStrudzonymu, zmynconymu pômōz iś,\nbô samiućki nik ni môze ôstać dziś",
+      "lyrics": "Tô juz pôra na Wilijom, tô juz cas,\na tu jesce ftôsi chybio pôśrōd nos.\nA tu jesce ftôsi ku nom môze przỳjść,\nbô przỳ stôlē wôlne miejsce ceko dziś.\nGwiozdo Betlejymsko prowodź gô bez świat,\ncôby razym s nami przỳ tym stôlē siod.\nPrzỳwiydź gô tu dô nos s tyk dalekik drōg,\ncôby razym s nami kôlyndōwać mōg.\nDej mu światłō, bô tak łatwō zmylić ślad,\ndej nadziejē, kie mu w ôcỳ dujē wiatr.\nStrudzonymu, zmynconymu pômōz iś,\nbô samiućki nik ni môze ôstać dziś",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Tô juz pôra na Wilijom, tô juz cas,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "a tu jesce ftôsi chybio pôśrōd nos.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "A tu jesce ftôsi ku nom môze przỳjść,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "bô przỳ stôlē wôlne miejsce ceko dziś.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Gwiozdo Betlejymsko prowodź gô bez świat,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "côby razym s nami przỳ tym stôlē siod.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Przỳwiydź gô tu dô nos s tyk dalekik drōg,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "côby razym s nami kôlyndōwać mōg.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Dej mu światłō, bô tak łatwō zmylić ślad,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "dej nadziejē, kie mu w ôcỳ dujē wiatr.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Strudzonymu, zmynconymu pômōz iś,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "bô samiućki nik ni môze ôstać dziś",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        }
+      ]
+    },
+    {
+      "id": "ss-039",
       "tytul": "Tryumfy Króla niebieskiego",
       "title": "Tryumfy Króla niebieskiego",
       "autorzy_i_informacje": [
@@ -8567,7 +8653,7 @@
       "mp3": "tryumfy-krola-niebieskiego.mp3"
     },
     {
-      "id": "ss-039",
+      "id": "ss-040",
       "tytul": "Uśnij, chociaż lęk zagłusza",
       "title": "Uśnij, chociaż lęk zagłusza",
       "autorzy_i_informacje": [
@@ -8642,7 +8728,7 @@
       "mp3": "usnij-chociaz-lek-zaglusza.mp3"
     },
     {
-      "id": "ss-040",
+      "id": "ss-041",
       "tytul": "W dzień Bożego Narodzenia",
       "title": "W dzień Bożego Narodzenia",
       "autorzy_i_informacje": [
@@ -8777,7 +8863,7 @@
       "mp3": "w-dzien-bozego-narodzenia.mp3"
     },
     {
-      "id": "ss-041",
+      "id": "ss-042",
       "tytul": "W żłobie leży",
       "title": "W żłobie leży",
       "autorzy_i_informacje": [
@@ -8960,7 +9046,7 @@
       "mp3": "w-zlobie-lezy.mp3"
     },
     {
-      "id": "ss-042",
+      "id": "ss-043",
       "tytul": "Wesołą nowinę",
       "title": "Wesołą nowinę",
       "autorzy_i_informacje": [
@@ -9215,7 +9301,7 @@
       "mp3": "wesola-nowine.mp3"
     },
     {
-      "id": "ss-043",
+      "id": "ss-044",
       "tytul": "Wigilia Świata",
       "title": "Wigilia Świata",
       "autorzy_i_informacje": [
@@ -9374,7 +9460,7 @@
       "mp3": "wigilia-swiata.mp3"
     },
     {
-      "id": "ss-044",
+      "id": "ss-045",
       "tytul": "Wśród nocnej ciszy",
       "title": "Wśród nocnej ciszy",
       "autorzy_i_informacje": [
@@ -9629,7 +9715,118 @@
       "mp3": "wsrod-nocnej-ciszy.mp3"
     },
     {
-      "id": "ss-045",
+      "id": "ss-046",
+      "tytul": "Z tego będzie cud",
+      "title": "Z tego będzie cud",
+      "autorzy_i_informacje": [
+        "sł. Szymon Mucha",
+        "muz. Zbigniew Preisner",
+        "wyk. E. Towarnicka"
+      ],
+      "tekst": "Tak tu biednie, tak ubogo,\nże aż płyną z żalu łzy.\nToś ty matką jest niebogo,\ntu spełniły się twoje sny.\nToś Ty ojcem jest biedaku\ntej drobiny której głos\nlotem poszybował ptaka\nponad ciemną ludzką noc.\nJest nadzieja – tylko tyle,\nże się zdarzy jakiś cud.\nWiara płocha jak motyle\ni jest głód – miłości głód.\nKażde dziecko tą nadzieją,\nod zarania aż po kres.\nWiarą, że się człowiek zmieni,\nże osuszy źródła łez.",
+      "lyrics": "Tak tu biednie, tak ubogo,\nże aż płyną z żalu łzy.\nToś ty matką jest niebogo,\ntu spełniły się twoje sny.\nToś Ty ojcem jest biedaku\ntej drobiny której głos\nlotem poszybował ptaka\nponad ciemną ludzką noc.\nJest nadzieja – tylko tyle,\nże się zdarzy jakiś cud.\nWiara płocha jak motyle\ni jest głód – miłości głód.\nKażde dziecko tą nadzieją,\nod zarania aż po kres.\nWiarą, że się człowiek zmieni,\nże osuszy źródła łez.",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Tak tu biednie, tak ubogo,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "że aż płyną z żalu łzy.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Toś ty matką jest niebogo,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "tu spełniły się twoje sny.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Toś Ty ojcem jest biedaku",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "tej drobiny której głos",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "lotem poszybował ptaka",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "ponad ciemną ludzką noc.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Jest nadzieja – tylko tyle,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "że się zdarzy jakiś cud.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Wiara płocha jak motyle",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "i jest głód – miłości głód.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Każde dziecko tą nadzieją,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "od zarania aż po kres.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Wiarą, że się człowiek zmieni,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "że osuszy źródła łez.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        }
+      ],
+      "mp3": "z-tego-bedzie-cud.mp3"
+    },
+    {
+      "id": "ss-047",
       "tytul": "Z narodzenia Pana",
       "title": "Z narodzenia Pana",
       "autorzy_i_informacje": [
@@ -9824,7 +10021,238 @@
       "mp3": "hej-w-dzien-narodzenia.mp3"
     },
     {
-      "id": "ss-046",
+      "id": "ss-048",
+      "tytul": "Zima w Betlejem",
+      "title": "Zima w Betlejem",
+      "autorzy_i_informacje": [
+        "sł. Agata Miklaszewska",
+        "muz. Zbigniew Preisner",
+        "wyk. Beata Rybotycka"
+      ],
+      "tekst": "W ciemną noc padał śnieg na Betlejem.\nW ciemną noc biały śnieg.\nNikt nie znajdzie Małego\nw takiej śnieżnej zawiei.\nNa stajence kołderką leży śnieg.\nNikt nie znajdzie Małego\nw takiej śnieżnej pościeli.\nNa stajence kołderką leży śnieg\nTrochę siana schowanego\nprzez pasterzy na zimę.\nOkruch chleba na stole,\nślady wosku po świeczce.\nJózef dłońmi osłania\npłomyk lampki oliwnej.\nMatka Boska klęcząca nad dzieckiem.\nW ciemną noc padał śnieg na Betlejem.\nW ciemną noc biały śnieg.\nPierwsza gwiazda prowadzi\nbłyskiem światła po niebie.\nDo Jezusa w stajence poprzez śnieg.\nPierwsza gwiazda prowadzi\nbłyskiem światła po niebie.\nDo Jezusa w stajence poprzez śnieg.\nTrzej królowie niosą dary,\npogodzeni na chwilę.\nŚlady zwierząt na śniegu,\nbo wiedziały już wcześniej.\nPastuszkowie zdziwieni,\nże to stało się u nich.\nŻe sam Bóg wybrał sobie stajenkę.\nNikt nie znajdzie Małego\nw takiej śnieżnej zawiei.\nNa stajence kołderką leży śnieg.\nNikt nie znajdzie Małego\nw takiej śnieżnej pościeli.\nNa stajence kołderką leży śnieg.",
+      "lyrics": "W ciemną noc padał śnieg na Betlejem.\nW ciemną noc biały śnieg.\nNikt nie znajdzie Małego\nw takiej śnieżnej zawiei.\nNa stajence kołderką leży śnieg.\nNikt nie znajdzie Małego\nw takiej śnieżnej pościeli.\nNa stajence kołderką leży śnieg\nTrochę siana schowanego\nprzez pasterzy na zimę.\nOkruch chleba na stole,\nślady wosku po świeczce.\nJózef dłońmi osłania\npłomyk lampki oliwnej.\nMatka Boska klęcząca nad dzieckiem.\nW ciemną noc padał śnieg na Betlejem.\nW ciemną noc biały śnieg.\nPierwsza gwiazda prowadzi\nbłyskiem światła po niebie.\nDo Jezusa w stajence poprzez śnieg.\nPierwsza gwiazda prowadzi\nbłyskiem światła po niebie.\nDo Jezusa w stajence poprzez śnieg.\nTrzej królowie niosą dary,\npogodzeni na chwilę.\nŚlady zwierząt na śniegu,\nbo wiedziały już wcześniej.\nPastuszkowie zdziwieni,\nże to stało się u nich.\nŻe sam Bóg wybrał sobie stajenkę.\nNikt nie znajdzie Małego\nw takiej śnieżnej zawiei.\nNa stajence kołderką leży śnieg.\nNikt nie znajdzie Małego\nw takiej śnieżnej pościeli.\nNa stajence kołderką leży śnieg.",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "W ciemną noc padał śnieg na Betlejem.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W ciemną noc biały śnieg.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nikt nie znajdzie Małego",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "w takiej śnieżnej zawiei.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Na stajence kołderką leży śnieg.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nikt nie znajdzie Małego",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "w takiej śnieżnej pościeli.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Na stajence kołderką leży śnieg",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Trochę siana schowanego",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "przez pasterzy na zimę.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Okruch chleba na stole,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "ślady wosku po świeczce.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Józef dłońmi osłania",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "płomyk lampki oliwnej.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Matka Boska klęcząca nad dzieckiem.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W ciemną noc padał śnieg na Betlejem.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W ciemną noc biały śnieg.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Pierwsza gwiazda prowadzi",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "błyskiem światła po niebie.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Do Jezusa w stajence poprzez śnieg.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Pierwsza gwiazda prowadzi",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "błyskiem światła po niebie.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Do Jezusa w stajence poprzez śnieg.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Trzej królowie niosą dary,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "pogodzeni na chwilę.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Ślady zwierząt na śniegu,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "bo wiedziały już wcześniej.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Pastuszkowie zdziwieni,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "że to stało się u nich.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Że sam Bóg wybrał sobie stajenkę.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nikt nie znajdzie Małego",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "w takiej śnieżnej zawiei.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Na stajence kołderką leży śnieg.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Nikt nie znajdzie Małego",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "w takiej śnieżnej pościeli.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Na stajence kołderką leży śnieg.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        }
+      ],
+      "mp3": "zima-w-betlejem.mp3"
+    },
+    {
+      "id": "ss-049",
       "tytul": "Zima, zima, śnieg",
       "title": "Zima, zima, śnieg",
       "autorzy_i_informacje": [
@@ -10160,54 +10588,72 @@
     },
     {
       "id": "ss-038",
+      "title": "To już pora na Wigilię",
+      "author": "sł. Wanda Chotomska | muz. Zbigniew Preisner | wyk. Zespół Góralski Zakopiany",
+      "lyrics": "Tô juz pôra na Wilijom, tô juz cas,\na tu jesce ftôsi chybio pôśrōd nos.\nA tu jesce ftôsi ku nom môze przỳjść,\nbô przỳ stôlē wôlne miejsce ceko dziś.\nGwiozdo Betlejymsko prowodź gô bez świat,\ncôby razym s nami przỳ tym stôlē siod.\nPrzỳwiydź gô tu dô nos s tyk dalekik drōg,\ncôby razym s nami kôlyndōwać mōg.\nDej mu światłō, bô tak łatwō zmylić ślad,\ndej nadziejē, kie mu w ôcỳ dujē wiatr.\nStrudzonymu, zmynconymu pômōz iś,\nbô samiućki nik ni môze ôstać dziś"
+    },
+    {
+      "id": "ss-039",
       "title": "Tryumfy Króla niebieskiego",
       "author": "sł. ??? | muz. ??? | wyk. Mateusz Ziółko",
       "lyrics": "Tryumfy Króla niebieskiego.\nZstąpiły z nieba wysokiego.\nPobudziły pasterzów,\ndobytku swego stróżów.\nŚpiewaniem, śpiewaniem, śpiewaniem.\nChwała bądź Bogu w wysokości,\na ludziom pokój na niskości.\nNarodził się Zbawiciel,\ndusz ludzkich Odkupiciel.\nNa ziemi, na ziemi, na ziemi.\nZrodziła Maryja Dziewica\nwiecznego Boga bez rodzica.\nBy nas z piekła wybawił,\na w niebieskich postawił.\nPałacach, pałacach, pałacach.\nPasterze w podziwieniu stają.\nTryumfu przyczynę badają.\nCo się nowego dzieje,\nże tak światłość jaśnieje.\nNie wiedzą, nie wiedzą, nie wiedzą.\nŻe to Bóg, gdy się dowiedzieli.\nSwej trzody w polu odbieżeli.\nŚpiesząc na powitanie\ndo Betlejemskiej stajni.\nDzieciątka, Dzieciątka, Dzieciątka.\nNiebieskim światłem oświeceni,\npokornie przed nim uniżeni.\nBogiem Go być prawdziwym\nz serca afektem żywym.\nWyznają, wyznają, wyznają.\nI które mieli z sobą dary\ndzieciątku dają na ofiary:\nprzyjmij, o Narodzony\nnas i dar przyniesiony.\nZ ochotą, z ochotą, z ochotą."
     },
     {
-      "id": "ss-039",
+      "id": "ss-040",
       "title": "Uśnij, chociaż lęk zagłusza",
       "author": "sł. ??? | muz. Zbigniew Preisner | wyk. Edyta Krzemień",
       "lyrics": "Uśnij, chociaż lęk zagłusza to, co ma się stać,\nnie ma żłobka ani domu, noc zaciera ślad.\nUśnij, chociaż zawierucha, zardzewiały wiatr,\nżycie - gałązeczka krucha z listeczkami lat.\nUśnij, chociaż w niebie susza i anioła krzyk,\nzagubiona bratnia dusza, której nie zna nikt.\nUśnij, może świat już w drodze i nadziei znak,\nczarny orzeł ku przestrodze nadchodzących lat.\nUśnij, zegareczek tyka jeszcze trochę lat,\nniechaj uśpi nas muzyka, niechaj uśpi nas."
     },
     {
-      "id": "ss-040",
+      "id": "ss-041",
       "title": "W dzień Bożego Narodzenia",
       "author": "sł. tradycyjne | muz. tradycyjna | wyk. Natalia Szroeder",
       "lyrics": "W dzień Bożego Narodzenia,\nRadość wszelkiego stworzenia\nAniołowie się radują,\nJezusowi wyśpiewują, wyśpiewują.\nNiesłychana to nowina,\nPanna porodziła Syna,\nSyna Jednorodzonego,\nBoga Ojca niebieskiego, niebieskiego.\nTo Anieli oznajmują,\nDo Betlejem pokazują,\nGdzie narodził się Zbawiciel,\nWszego świata Odkupiciel, Odkupiciel.\nGdy pasterze usłyszeli,\nDo stajenki pobieżeli,\nDzieciąteczku się kłaniają,\nPodarunki oddawają, oddawają.\nChwała Bogu niechaj będzie\nW niebie i na ziemi, wszędzie\nZ Aniołami się radujmy,\nJezusowi wyśpiewujmy, wyśpiewujmy"
     },
     {
-      "id": "ss-041",
+      "id": "ss-042",
       "title": "W żłobie leży",
       "author": "sł. ks. Piotr Skarga | muz. XVIII w. | wyk. Cleo",
       "lyrics": "W żłobie leży, któż pobieży\nkolędować Małemu.\nJezusowi Chrystusowi\ndziś do nas zesłanemu?\nPastuszkowie przybywajcie,\njemu wdzięcznie przygrywajcie,\njako Panu swojemu.\nMy zaś sami z piosneczkami\nza wami pośpieszymy.\nA tak tego Maleńkiego\nniech wszyscy zobaczymy.\nJak ubogo narodzony,\npłacze w stajni położony,\nwięc Go dziś ucieszymy.\nNaprzód tedy, niechaj wszędy\nzabrzmi świat w wesołości.\nŻe posłany, nam jest dany\nEmanuel w niskości.\nJego tedy przywitajmy,\nz Aniołami zaśpiewajmy:\n„Chwała na wysokości”.\nWitaj, Panie, cóż się stanie\nże rozkosze niebieskie,\nopuściłeś, a zstąpiłeś\nna te niskości ziemskie.\n„Miłość moja to sprawiła,\nby człowieka wywyższyła,\npod nieba empirejskie”."
     },
     {
-      "id": "ss-042",
+      "id": "ss-043",
       "title": "Wesołą nowinę",
       "author": "sł. tradycyjne | muz. tradycyjna | wyk. Pectus",
       "lyrics": "Wesołą nowinę, bracia, słuchajcie.\nNiebieską Dziecinę ze mną witajcie.\nJak miła ta nowina?\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nBogu chwałę wznosząc na wysokości\npokój ludziom głoszą duchy świętości.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nPanna nam powiła Boskie Dzieciątko\npokłonem uczciła to Niemowlątko.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nKtórego zrodziła, Bogiem uznała\ni panną jak była, Panną została.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nUbodzy pasterze pierwsi przybyli\nJezusowi Panu pokłon złożyli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli.\nJak miła ta nowina?e\nMów gdzie jest ta dziecina\nbyśmy tam pobieżeli i ujrzeli."
     },
     {
-      "id": "ss-043",
+      "id": "ss-044",
       "title": "Wigilia Świata",
       "author": "sł. Bogusław Choiński | muz. Seweryn Krajewski/Tomasz Bielski | wyk. Czerwone Gitary",
       "lyrics": "Zejdź na morza brzeg.\nCicha noc, święta noc ...\nCisza nad wodami.\nKsiężycowy, złoty most ...\nWschodzi spośród gwiazd\ngwiazda, co wiedzie nas.\nMost nad przepaściami\ngłębin, które dzielą świat.\nKto serce twe\ni żar jego wzmógł.\nByś szedł przez rozkołysane\nzwierciadło wód?\nW polu ostaw pług,\nzboża ruń, wełny trzód.\nTroski, gniew i zawiść\nporzuć wszystko w onym dniu.\nWśród morza łez\nczyj głos woła mnie.\nPrzez łez morza, morza cierpień\nna drugi brzeg?\nWięc wstań, już czas!\nKto żyw - w drogę czas!\nBy most stał się nad przepaścią,\nco dzieli nas."
     },
     {
-      "id": "ss-044",
+      "id": "ss-045",
       "title": "Wśród nocnej ciszy",
       "author": "sł. XVIII w. | muz. XIX w. | wyk. Budka Suflera",
       "lyrics": "Wśród nocnej ciszy,\ngłos się rozchodzi.\nWstańcie pasterze,\nBóg się wam rodzi!\nCzym prędzej się wybierajcie,\ndo Betlejem pospieszajcie,\nprzywitać Pana.\nCzym prędzej się wybierajcie,\ndo Betlejem pospieszajcie,\nprzywitać Pana.\nPoszli, znaleźli\nDzieciątko w żłobie.\nZ wszystkimi znaki,\ndanymi sobie.\nJako Bogu cześć Mu dali,\na witając zawołali,\nz wielkiej radości.\nJako Bogu cześć Mu dali,\na witając zawołali,\nz wielkiej radości.\n„Ach witaj, Zbawco;\nz dawna żądany.\nTyle tysięcy lat\nwyglądany!\nNa Ciebie króle, prorocy,\nczekali, a Tyś tej nocy -\nnam się objawił.\nNa Ciebie króle, prorocy,\nczekali, a Tyś tej nocy -\nnam się objawił.\nI my czekamy\nna Ciebie, Pana.\nA skoro przyjdziesz\nna głos kapłana.\nPadniemy na twarz przed Tobą,\nwierząc, żeś jest pod osłoną,\nchleba i wina.\nPadniemy na twarz przed Tobą,\nwierząc, żeś jest pod osłoną,\nchleba i wina."
     },
     {
-      "id": "ss-045",
+      "id": "ss-046",
+      "title": "Z tego będzie cud",
+      "author": "sł. Szymon Mucha | muz. Zbigniew Preisner | wyk. E. Towarnicka",
+      "lyrics": "Tak tu biednie, tak ubogo,\nże aż płyną z żalu łzy.\nToś ty matką jest niebogo,\ntu spełniły się twoje sny.\nToś Ty ojcem jest biedaku\ntej drobiny której głos\nlotem poszybował ptaka\nponad ciemną ludzką noc.\nJest nadzieja – tylko tyle,\nże się zdarzy jakiś cud.\nWiara płocha jak motyle\ni jest głód – miłości głód.\nKażde dziecko tą nadzieją,\nod zarania aż po kres.\nWiarą, że się człowiek zmieni,\nże osuszy źródła łez."
+    },
+    {
+      "id": "ss-047",
       "title": "Z narodzenia Pana",
       "author": "sł. …. | muz. …. | wyk. Amelia Sobczyk",
       "lyrics": "Z narodzenia Pana dzień dziś wesoły,\nWyśpiewują chwałę Bogu żywioły!\nRadość ludzi wszędzie słynie,\nAnioł budzi przy dolinie\nPasterzy, co paśli pod borem woły!\nWypada wśród nocy ogień z obłoku!\nDumają pasterze w takim widoku.\nKażdy pyta, co się dzieje,\nCzy nie świta, czy nie dnieje,\nSkąd ta łuna bije, tak miła oku?\nAle gdy anielskie głosy słyszeli,\nZaraz do Betlejem prosto bieżeli.\nTam witali w żłobie Pana,\nPoklękali na kolana\nI oddali dary, co z sobą wzięli.\nPotem wykrzyknęli w głos na przemiany:\n- Żyj, Jezu maleńki, na świat wydany.\nBądź Ci, Panie, od nas chwała\nNieustannie, wiecznie trwała.\nŻyj, żyj, Zbawicielu, z nieba zesłany.\nOdchodzą z Betlejem pełni wesela,\nŻe już Bóg wysłuchał próśb Izraela!\nGdyż tej nocy to widzieli,\nCo prorocy widzieć chcieli,\nW ciele ludzkim Boga i Zbawiciela.\nI my z pastuszkami dziś się radujmy,\nChwałę z aniołami wraz wyśpiewujmy!\nBo ten Jezus, z nieba dany,\nWeźmie nas między niebiany,\nTylko Go z całego serca miłujmy!"
     },
     {
-      "id": "ss-046",
+      "id": "ss-048",
+      "title": "Zima w Betlejem",
+      "author": "sł. Agata Miklaszewska | muz. Zbigniew Preisner | wyk. Beata Rybotycka",
+      "lyrics": "W ciemną noc padał śnieg na Betlejem.\nW ciemną noc biały śnieg.\nNikt nie znajdzie Małego\nw takiej śnieżnej zawiei.\nNa stajence kołderką leży śnieg.\nNikt nie znajdzie Małego\nw takiej śnieżnej pościeli.\nNa stajence kołderką leży śnieg\nTrochę siana schowanego\nprzez pasterzy na zimę.\nOkruch chleba na stole,\nślady wosku po świeczce.\nJózef dłońmi osłania\npłomyk lampki oliwnej.\nMatka Boska klęcząca nad dzieckiem.\nW ciemną noc padał śnieg na Betlejem.\nW ciemną noc biały śnieg.\nPierwsza gwiazda prowadzi\nbłyskiem światła po niebie.\nDo Jezusa w stajence poprzez śnieg.\nPierwsza gwiazda prowadzi\nbłyskiem światła po niebie.\nDo Jezusa w stajence poprzez śnieg.\nTrzej królowie niosą dary,\npogodzeni na chwilę.\nŚlady zwierząt na śniegu,\nbo wiedziały już wcześniej.\nPastuszkowie zdziwieni,\nże to stało się u nich.\nŻe sam Bóg wybrał sobie stajenkę.\nNikt nie znajdzie Małego\nw takiej śnieżnej zawiei.\nNa stajence kołderką leży śnieg.\nNikt nie znajdzie Małego\nw takiej śnieżnej pościeli.\nNa stajence kołderką leży śnieg."
+    },
+    {
+      "id": "ss-049",
       "title": "Zima, zima, śnieg",
       "author": "sł. Dariusz Michalski | muz. Seweryn Krajewski | wyk. Czerwone Gitary",
       "lyrics": "Zima, zima - śnieg, śnieg, śnieg.\nZ nieba, z nieba sypie się.\nGdzie nie spojrzysz - biało.\nWszystko pojaśniało.\nZima, zima - śnieg, śnieg, śnieg.\nZasnął dawno cichy las.\nRadość, spokój w każdym z nas.\nBarwne świece błyszczą,\nZimne ognie iskrzą:\nWilii, Wilii nadszedł czas.\nBielą strojne każde z drzew.\nZ każdej izby płynie śpiew.\nŚwiece już pogasły,\nW sercach naszych jaśniej:\nWilia, Wilia kończy się ...\nWilia, Wilia kończy się ..."
